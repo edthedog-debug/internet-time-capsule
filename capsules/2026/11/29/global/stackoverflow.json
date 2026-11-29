@@ -1,0 +1,247 @@
+[
+  {
+    "title": "Subject: Hosting site &quot;velvet-tz&quot; — TLS handshake hangs/fails consistently (not an ISP/regional issue)",
+    "score": -6,
+    "views": 18,
+    "answers": 0,
+    "tags": [
+      "firebase",
+      "ssl",
+      "hosting",
+      "firebase-hosting"
+    ],
+    "link": "https://stackoverflow.com/questions/80019280/subject-hosting-site-velvet-tz-tls-handshake-hangs-fails-consistently-not"
+  },
+  {
+    "title": "Error with wheel while trying to install pygame",
+    "score": 2,
+    "views": 49,
+    "answers": 3,
+    "tags": [
+      "python",
+      "windows",
+      "pip",
+      "pygame",
+      "setuptools"
+    ],
+    "link": "https://stackoverflow.com/questions/80019268/error-with-wheel-while-trying-to-install-pygame"
+  },
+  {
+    "title": "how to find record-breaking max temperatures with numpy masking",
+    "score": 1,
+    "views": 31,
+    "answers": 0,
+    "tags": [
+      "numpy"
+    ],
+    "link": "https://stackoverflow.com/questions/80019272/how-to-find-record-breaking-max-temperatures-with-numpy-masking"
+  },
+  {
+    "title": "How can I launch a GUI child process as the original interactive Windows user from an elevated Node.js process?",
+    "score": -1,
+    "views": 36,
+    "answers": 0,
+    "tags": [
+      "node.js",
+      "windows",
+      "child-process",
+      "named-pipes",
+      "windows-security"
+    ],
+    "link": "https://stackoverflow.com/questions/80019265/how-can-i-launch-a-gui-child-process-as-the-original-interactive-windows-user-fr"
+  },
+  {
+    "title": "Google Calendar API v3 — Secondary calendar returns an owner ACL matching its own resource ID",
+    "score": -4,
+    "views": 35,
+    "answers": 0,
+    "tags": [
+      "google-calendar-api",
+      "google-workspace"
+    ],
+    "link": "https://stackoverflow.com/questions/80019264/google-calendar-api-v3-secondary-calendar-returns-an-owner-acl-matching-its-ow"
+  },
+  {
+    "title": "Gas Molecular Dynamics Particle Annihilation Despite 1fs and 0.5fs Timesteps",
+    "score": 1,
+    "views": 75,
+    "answers": 0,
+    "tags": [
+      "python",
+      "numpy",
+      "pytorch",
+      "physics",
+      "chemistry"
+    ],
+    "link": "https://stackoverflow.com/questions/80019241/gas-molecular-dynamics-particle-annihilation-despite-1fs-and-0-5fs-timesteps"
+  },
+  {
+    "title": "Apache can&#39;t follow symlink it has access to",
+    "score": -7,
+    "views": 40,
+    "answers": 0,
+    "tags": [
+      "linux",
+      "permissions",
+      "filesystems",
+      "apache2",
+      "symlink"
+    ],
+    "link": "https://stackoverflow.com/questions/80019254/apache-cant-follow-symlink-it-has-access-to"
+  },
+  {
+    "title": "Is it undefined behavior if const member function changes *this through its argument?",
+    "score": 8,
+    "views": 430,
+    "answers": 4,
+    "tags": [
+      "c++",
+      "language-lawyer",
+      "member-functions"
+    ],
+    "link": "https://stackoverflow.com/questions/80019008/is-it-undefined-behavior-if-const-member-function-changes-this-through-its-argu"
+  },
+  {
+    "title": "C++ error: no matching function for call to ‘construct_at",
+    "score": -4,
+    "views": 128,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "game-engine"
+    ],
+    "link": "https://stackoverflow.com/questions/80019233/c-error-no-matching-function-for-call-to-construct-at"
+  },
+  {
+    "title": "Trying to write a console app in Kotlin, getting errors",
+    "score": -7,
+    "views": 63,
+    "answers": 1,
+    "tags": [
+      "android-studio"
+    ],
+    "link": "https://stackoverflow.com/questions/80019231/trying-to-write-a-console-app-in-kotlin-getting-errors"
+  },
+  {
+    "title": "AADSTS700213 &quot;No matching federated identity record found&quot; in GitHub Actions azure/login – which subject does GitHub send?",
+    "score": -3,
+    "views": 52,
+    "answers": 1,
+    "tags": [
+      "azure",
+      "azure-active-directory",
+      "github-actions",
+      "openid-connect",
+      "azure-cli"
+    ],
+    "link": "https://stackoverflow.com/questions/80019248/aadsts700213-no-matching-federated-identity-record-found-in-github-actions-azu"
+  },
+  {
+    "title": "Generic-Type Linked Lists with void Pointers and memcpy",
+    "score": 1,
+    "views": 145,
+    "answers": 3,
+    "tags": [
+      "c",
+      "pointers",
+      "linked-list",
+      "game-development",
+      "game-engine"
+    ],
+    "link": "https://stackoverflow.com/questions/80019187/generic-type-linked-lists-with-void-pointers-and-memcpy"
+  },
+  {
+    "title": "Why can I not git-ignore &quot;androidTestResultsUserPreferences.xml&quot;?",
+    "score": -6,
+    "views": 60,
+    "answers": 0,
+    "tags": [
+      "android-studio"
+    ],
+    "link": "https://stackoverflow.com/questions/80019247/why-can-i-not-git-ignore-androidtestresultsuserpreferences-xml"
+  },
+  {
+    "title": "Is it possible to get a pointer to the current function using a macro in C?",
+    "score": 7,
+    "views": 430,
+    "answers": 4,
+    "tags": [
+      "c",
+      "function",
+      "macros"
+    ],
+    "link": "https://stackoverflow.com/questions/80019118/is-it-possible-to-get-a-pointer-to-the-current-function-using-a-macro-in-c"
+  },
+  {
+    "title": "Why do my training and testing DataFrames have different columns after using pd.get_dummies()?",
+    "score": 2,
+    "views": 74,
+    "answers": 1,
+    "tags": [
+      "python",
+      "pandas",
+      "machine-learning",
+      "scikit-learn"
+    ],
+    "link": "https://stackoverflow.com/questions/80019232/why-do-my-training-and-testing-dataframes-have-different-columns-after-using-pd"
+  },
+  {
+    "title": "Which is the best way to use Google Sans on my Android Compose app?",
+    "score": -1,
+    "views": 45,
+    "answers": 0,
+    "tags": [
+      "android",
+      "material-ui",
+      "fonts",
+      "android-jetpack-compose",
+      "material-design"
+    ],
+    "link": "https://stackoverflow.com/questions/80019200/which-is-the-best-way-to-use-google-sans-on-my-android-compose-app"
+  },
+  {
+    "title": "defineSitemapSchema Loop Image Error Nuxt Content, Nuxt Seo",
+    "score": 1,
+    "views": 29,
+    "answers": 1,
+    "tags": [
+      "nuxt.js",
+      "nuxt-content"
+    ],
+    "link": "https://stackoverflow.com/questions/80019213/definesitemapschema-loop-image-error-nuxt-content-nuxt-seo"
+  },
+  {
+    "title": "How to `git revert` with a dirty tree/unstaged changes?",
+    "score": -4,
+    "views": 51,
+    "answers": 0,
+    "tags": [
+      "git",
+      "git-revert"
+    ],
+    "link": "https://stackoverflow.com/questions/80019229/how-to-git-revert-with-a-dirty-tree-unstaged-changes"
+  },
+  {
+    "title": "CreateProcessWithTokenW fails with Access Denied",
+    "score": 0,
+    "views": 64,
+    "answers": 1,
+    "tags": [
+      "winapi",
+      "impersonation",
+      "createprocess"
+    ],
+    "link": "https://stackoverflow.com/questions/80019185/createprocesswithtokenw-fails-with-access-denied"
+  },
+  {
+    "title": "How to make an element ignore overflow:hidden property of a higher-level ancestor",
+    "score": 0,
+    "views": 80,
+    "answers": 2,
+    "tags": [
+      "html",
+      "css"
+    ],
+    "link": "https://stackoverflow.com/questions/80019216/how-to-make-an-element-ignore-overflowhidden-property-of-a-higher-level-ancesto"
+  }
+]
