@@ -1,0 +1,171 @@
+{
+"Buenos_Aires": {"temp":0,"humidity":0,"wind":0,"code":0}
+,
+"Toronto": {
+  "temp": 7.4,
+  "humidity": 95,
+  "wind": 2.9,
+  "code": 55
+}
+,
+"Singapore": {
+  "temp": 27.9,
+  "humidity": 91,
+  "wind": 1.3,
+  "code": 80
+}
+,
+"New_York": {
+  "temp": 10.9,
+  "humidity": 81,
+  "wind": 19.1,
+  "code": 3
+}
+,
+"Cairo": {
+  "temp": 16.0,
+  "humidity": 71,
+  "wind": 10.4,
+  "code": 1
+}
+,
+"Paris": {
+  "temp": 3.2,
+  "humidity": 100,
+  "wind": 7.2,
+  "code": 45
+}
+,
+"Seoul": {
+  "temp": 14.3,
+  "humidity": 75,
+  "wind": 8.1,
+  "code": 1
+}
+,
+"Nairobi": {
+  "temp": 21.3,
+  "humidity": 66,
+  "wind": 12.0,
+  "code": 3
+}
+,
+"Berlin": {
+  "temp": -1.2,
+  "humidity": 83,
+  "wind": 7.8,
+  "code": 3
+}
+,
+"Lima": {
+  "temp": 24.7,
+  "humidity": 83,
+  "wind": 11.2,
+  "code": 3
+}
+,
+"Moscow": {
+  "temp": -4.4,
+  "humidity": 81,
+  "wind": 9.4,
+  "code": 2
+}
+,
+"Tokyo": {
+  "temp": 13.9,
+  "humidity": 57,
+  "wind": 3.1,
+  "code": 0
+}
+,
+"Istanbul": {
+  "temp": 7.1,
+  "humidity": 78,
+  "wind": 27.5,
+  "code": 61
+}
+,
+"Dubai": {
+  "temp": 26.6,
+  "humidity": 60,
+  "wind": 9.9,
+  "code": 0
+}
+,
+"Sao_Paulo": {
+  "temp": 18.6,
+  "humidity": 96,
+  "wind": 6.0,
+  "code": 3
+}
+,
+"London": {
+  "temp": 9.3,
+  "humidity": 95,
+  "wind": 9.7,
+  "code": 3
+}
+,
+"Lagos": {
+  "temp": 26.9,
+  "humidity": 94,
+  "wind": 6.9,
+  "code": 1
+}
+,
+"Rome": {
+  "temp": 4.4,
+  "humidity": 82,
+  "wind": 4.3,
+  "code": 2
+}
+,
+"Mumbai": {
+  "temp": 32.5,
+  "humidity": 34,
+  "wind": 4.9,
+  "code": 3
+}
+,
+"Cape_Town": {
+  "temp": 19.5,
+  "humidity": 58,
+  "wind": 19.2,
+  "code": 0
+}
+,
+"Mexico_City": {
+  "temp": 9.4,
+  "humidity": 83,
+  "wind": 8.0,
+  "code": 0
+}
+,
+"Shanghai": {
+  "temp": 21.1,
+  "humidity": 42,
+  "wind": 9.2,
+  "code": 0
+}
+,
+"Jakarta": {
+  "temp": 28.6,
+  "humidity": 78,
+  "wind": 4.9,
+  "code": 51
+}
+,
+"Sydney": {
+  "temp": 20.3,
+  "humidity": 59,
+  "wind": 19.0,
+  "code": 2
+}
+,
+"Bangkok": {
+  "temp": 32.8,
+  "humidity": 49,
+  "wind": 7.1,
+  "code": 3
+}
+}
