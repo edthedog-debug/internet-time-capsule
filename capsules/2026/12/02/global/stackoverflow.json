@@ -1,0 +1,235 @@
+[
+  {
+    "title": "Way to clear all text above",
+    "score": -1,
+    "views": 43,
+    "answers": 0,
+    "tags": [
+      "c#",
+      "console-application"
+    ],
+    "link": "https://stackoverflow.com/questions/80019948/way-to-clear-all-text-above"
+  },
+  {
+    "title": "Docker issue on fedora 45",
+    "score": -4,
+    "views": 32,
+    "answers": 0,
+    "tags": [
+      "docker-compose",
+      "fedora"
+    ],
+    "link": "https://stackoverflow.com/questions/80019945/docker-issue-on-fedora-45"
+  },
+  {
+    "title": "How does VS Code Remote-SSH resolve all Host entries across Included config files, and can I replicate this with a shell command?",
+    "score": 1,
+    "views": 28,
+    "answers": 0,
+    "tags": [
+      "vs-code",
+      "ssh"
+    ],
+    "link": "https://stackoverflow.com/questions/80019946/how-does-vs-code-remote-ssh-resolve-all-host-entries-across-included-config-file"
+  },
+  {
+    "title": "FMX TEdit styling",
+    "score": 0,
+    "views": 25,
+    "answers": 0,
+    "tags": [
+      "firemonkey",
+      "firemonkey-style"
+    ],
+    "link": "https://stackoverflow.com/questions/80019951/fmx-tedit-styling"
+  },
+  {
+    "title": "how to build ADLC agent skill",
+    "score": -4,
+    "views": 47,
+    "answers": 0,
+    "tags": [
+      "best-practices"
+    ],
+    "link": "https://stackoverflow.com/questions/80019926/how-to-build-adlc-agent-skill"
+  },
+  {
+    "title": "OkHttp throws IOException on second API call in Google Play review environment after first POST request succeeds (verified via server tcpdump)",
+    "score": 0,
+    "views": 44,
+    "answers": 0,
+    "tags": [
+      "android",
+      "okhttp",
+      "google-play-console",
+      "ipv6",
+      "firebase-remote-config"
+    ],
+    "link": "https://stackoverflow.com/questions/80019935/okhttp-throws-ioexception-on-second-api-call-in-google-play-review-environment-a"
+  },
+  {
+    "title": "What does the word &quot;impl&quot; mean at the end of the filenames in a codebase?",
+    "score": 0,
+    "views": 107,
+    "answers": 0,
+    "tags": [
+      "java"
+    ],
+    "link": "https://stackoverflow.com/questions/80019930/what-does-the-word-impl-mean-at-the-end-of-the-filenames-in-a-codebase"
+  },
+  {
+    "title": "Link in Angular application is not active except when hovering on its padding",
+    "score": 1,
+    "views": 68,
+    "answers": 1,
+    "tags": [
+      "html",
+      "css",
+      "angular"
+    ],
+    "link": "https://stackoverflow.com/questions/80019907/link-in-angular-application-is-not-active-except-when-hovering-on-its-padding"
+  },
+  {
+    "title": "Laravel installer does not ask to whether install laravel with php or rust",
+    "score": 1,
+    "views": 39,
+    "answers": 1,
+    "tags": [
+      "php",
+      "laravel",
+      "rust",
+      "composer-php"
+    ],
+    "link": "https://stackoverflow.com/questions/80019928/laravel-installer-does-not-ask-to-whether-install-laravel-with-php-or-rust"
+  },
+  {
+    "title": "Why do I have to use match instead of if-else when dealing with enums in Rust?",
+    "score": -1,
+    "views": 39,
+    "answers": 0,
+    "tags": [
+      "rust",
+      "enums",
+      "match"
+    ],
+    "link": "https://stackoverflow.com/questions/80019901/why-do-i-have-to-use-match-instead-of-if-else-when-dealing-with-enums-in-rust"
+  },
+  {
+    "title": "Azure Functions: &quot;Error syncing triggers (InternalServerError)&quot; - host logs &quot;Name or service not known (myapp.azurewebsites.net:443)&quot;",
+    "score": 0,
+    "views": 35,
+    "answers": 1,
+    "tags": [
+      "azure-functions",
+      "azure-virtual-network",
+      "azure-private-link",
+      "azure-dns"
+    ],
+    "link": "https://stackoverflow.com/questions/80019923/azure-functions-error-syncing-triggers-internalservererror-host-logs-nam"
+  },
+  {
+    "title": "Get All SMB shares with permissions and security access as well (Groups and Users)",
+    "score": 0,
+    "views": 58,
+    "answers": 1,
+    "tags": [
+      "windows",
+      "powershell"
+    ],
+    "link": "https://stackoverflow.com/questions/80019929/get-all-smb-shares-with-permissions-and-security-access-as-well-groups-and-user"
+  },
+  {
+    "title": "How to use Git with files I&#39;m not the owner of / I don&#39;t have permissions for?",
+    "score": 0,
+    "views": 140,
+    "answers": 1,
+    "tags": [
+      "best-practices",
+      "git",
+      "permissions",
+      "file-permissions",
+      "remote-access"
+    ],
+    "link": "https://stackoverflow.com/questions/80019884/how-to-use-git-with-files-im-not-the-owner-of-i-dont-have-permissions-for"
+  },
+  {
+    "title": "How to detect and remove PolinRider malware from GitHub repositories that are automatically committing malicious changes?",
+    "score": -5,
+    "views": 61,
+    "answers": 0,
+    "tags": [
+      "reactjs",
+      "git",
+      "github",
+      "security",
+      "malware"
+    ],
+    "link": "https://stackoverflow.com/questions/80019919/how-to-detect-and-remove-polinrider-malware-from-github-repositories-that-are-au"
+  },
+  {
+    "title": "Previously working system tests breaking: invalid argument: * is not a valid URL",
+    "score": 3,
+    "views": 101,
+    "answers": 1,
+    "tags": [
+      "ruby-on-rails",
+      "selenium-webdriver"
+    ],
+    "link": "https://stackoverflow.com/questions/80019902/previously-working-system-tests-breaking-invalid-argument-is-not-a-valid-url"
+  },
+  {
+    "title": "Two values populating the div element at the same time . Duplicate output. I am looking for single digit per button click",
+    "score": 0,
+    "views": 288,
+    "answers": 3,
+    "tags": [
+      "reactjs"
+    ],
+    "link": "https://stackoverflow.com/questions/80019798/two-values-populating-the-div-element-at-the-same-time-duplicate-output-i-am"
+  },
+  {
+    "title": "How to guarantee memory dump consistency",
+    "score": 0,
+    "views": 162,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "debugging",
+      "dump"
+    ],
+    "link": "https://stackoverflow.com/questions/80019888/how-to-guarantee-memory-dump-consistency"
+  },
+  {
+    "title": "Horizonal floating bar width narrows after adding line data to new y-axis in Chart.js v4",
+    "score": 2,
+    "views": 73,
+    "answers": 1,
+    "tags": [
+      "chart.js"
+    ],
+    "link": "https://stackoverflow.com/questions/80019879/horizonal-floating-bar-width-narrows-after-adding-line-data-to-new-y-axis-in-cha"
+  },
+  {
+    "title": "Tuple vs. list in Python",
+    "score": -2,
+    "views": 138,
+    "answers": 0,
+    "tags": [
+      "python",
+      "list",
+      "tuples"
+    ],
+    "link": "https://stackoverflow.com/questions/80019877/tuple-vs-list-in-python"
+  },
+  {
+    "title": "Issue with LEFT OUTER JOIN in SQL SELECT statement",
+    "score": -4,
+    "views": 103,
+    "answers": 0,
+    "tags": [
+      "sql",
+      "join"
+    ],
+    "link": "https://stackoverflow.com/questions/80019882/issue-with-left-outer-join-in-sql-select-statement"
+  }
+]
