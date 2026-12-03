@@ -1,0 +1,2218 @@
+[
+  {
+    "place": "5 km WNW of Cobb, CA",
+    "magnitude": 1.16,
+    "time": 1796340834590,
+    "depth": 1.9099999666214,
+    "significance": 21,
+    "alert": "none"
+  },
+  {
+    "place": "132 km SE of McCarthy, Alaska",
+    "magnitude": 1.9,
+    "time": 1796339950890,
+    "depth": 18,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "20 km ENE of Little Lake, CA",
+    "magnitude": 0.77,
+    "time": 1796339766180,
+    "depth": 1.89,
+    "significance": 9,
+    "alert": "none"
+  },
+  {
+    "place": "2 km NE of The Geysers, CA",
+    "magnitude": 1.3,
+    "time": 1796339456140,
+    "depth": 1.3400000333786,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "266 km ESE of Attu Station, Alaska",
+    "magnitude": 3.9,
+    "time": 1796339247442,
+    "depth": 13.8,
+    "significance": 234,
+    "alert": "none"
+  },
+  {
+    "place": "35 km W of Skwentna, Alaska",
+    "magnitude": 2.1,
+    "time": 1796339170798,
+    "depth": 112.5,
+    "significance": 68,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 0.99,
+    "time": 1796338803570,
+    "depth": 12.2,
+    "significance": 15,
+    "alert": "none"
+  },
+  {
+    "place": "94 km NW of Aleneva, Alaska",
+    "magnitude": 1.8,
+    "time": 1796338606632,
+    "depth": 98.1,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "8 km WSW of Hermosa Beach, CA",
+    "magnitude": 1.71,
+    "time": 1796338089840,
+    "depth": 12.16,
+    "significance": 45,
+    "alert": "none"
+  },
+  {
+    "place": "10 km WNW of The Geysers, CA",
+    "magnitude": 0.75,
+    "time": 1796338039840,
+    "depth": 2.24000000953674,
+    "significance": 9,
+    "alert": "none"
+  },
+  {
+    "place": "10 km WNW of The Geysers, CA",
+    "magnitude": 0.83,
+    "time": 1796337974950,
+    "depth": 2.55999994277954,
+    "significance": 11,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ocotillo, CA",
+    "magnitude": 2.12,
+    "time": 1796337959060,
+    "depth": 10.26,
+    "significance": 69,
+    "alert": "none"
+  },
+  {
+    "place": "14 km NNE of Milford, Utah",
+    "magnitude": 1.31,
+    "time": 1796337057030,
+    "depth": 3.11,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.08,
+    "time": 1796336965600,
+    "depth": 12.13,
+    "significance": 18,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.1,
+    "time": 1796336864130,
+    "depth": 11.39,
+    "significance": 19,
+    "alert": "none"
+  },
+  {
+    "place": "10 km NE of Pāhala, Hawaii",
+    "magnitude": 1.88,
+    "time": 1796336154110,
+    "depth": 39.5299987792969,
+    "significance": 54,
+    "alert": "none"
+  },
+  {
+    "place": "22 km SW of Jal, New Mexico",
+    "magnitude": 3,
+    "time": 1796335677085,
+    "depth": 7.2278,
+    "significance": 138,
+    "alert": "none"
+  },
+  {
+    "place": "8 km SSW of Virginia City, Nevada",
+    "magnitude": 1.43,
+    "time": 1796335209983,
+    "depth": 0.4562,
+    "significance": 31,
+    "alert": "none"
+  },
+  {
+    "place": "8 km SE of Valle Vista, CA",
+    "magnitude": 0.91,
+    "time": 1796335017710,
+    "depth": 14.15,
+    "significance": 13,
+    "alert": "none"
+  },
+  {
+    "place": "17 km SSE of Guánica, Puerto Rico",
+    "magnitude": 2.11,
+    "time": 1796334082870,
+    "depth": 13.54,
+    "significance": 68,
+    "alert": "none"
+  },
+  {
+    "place": "275 km ESE of Attu Station, Alaska",
+    "magnitude": 4.9,
+    "time": 1796333875568,
+    "depth": 10,
+    "significance": 369,
+    "alert": "none"
+  },
+  {
+    "place": "11 km ESE of North Shore, CA",
+    "magnitude": 1.29,
+    "time": 1796333097450,
+    "depth": 6.89,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "8 km W of Cobb, CA",
+    "magnitude": 1.07,
+    "time": 1796332626000,
+    "depth": 2.16000008583069,
+    "significance": 18,
+    "alert": "none"
+  },
+  {
+    "place": "13 km ESE of Point Possession, Alaska",
+    "magnitude": 2,
+    "time": 1796332351024,
+    "depth": 55.8,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "45 km W of Karluk, Alaska",
+    "magnitude": 1.8,
+    "time": 1796332082060,
+    "depth": 37.5,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.29,
+    "time": 1796331863500,
+    "depth": 12.07,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.29,
+    "time": 1796331576350,
+    "depth": 11.88,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ocotillo, CA",
+    "magnitude": 2.2,
+    "time": 1796331517880,
+    "depth": 10.34,
+    "significance": 76,
+    "alert": "none"
+  },
+  {
+    "place": "19 km SSW of Point Possession, Alaska",
+    "magnitude": 2.1,
+    "time": 1796331503262,
+    "depth": 29.4,
+    "significance": 68,
+    "alert": "none"
+  },
+  {
+    "place": "20 km SSW of Jal, New Mexico",
+    "magnitude": 2.6,
+    "time": 1796331413150,
+    "depth": 5,
+    "significance": 104,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ocotillo, CA",
+    "magnitude": 3.37,
+    "time": 1796331402400,
+    "depth": 10.54,
+    "significance": 175,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.62,
+    "time": 1796331304900,
+    "depth": 12.12,
+    "significance": 40,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ocotillo, CA",
+    "magnitude": 2.29,
+    "time": 1796331261480,
+    "depth": 9.92,
+    "significance": 81,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ocotillo, CA",
+    "magnitude": 2.23,
+    "time": 1796331234730,
+    "depth": 10.37,
+    "significance": 77,
+    "alert": "none"
+  },
+  {
+    "place": "0 km W of Riverdale, Utah",
+    "magnitude": 1.4,
+    "time": 1796331201270,
+    "depth": 14.93,
+    "significance": 30,
+    "alert": "none"
+  },
+  {
+    "place": "5 km SSW of Anza, CA",
+    "magnitude": 0.69,
+    "time": 1796330933710,
+    "depth": 13.64,
+    "significance": 7,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.96,
+    "time": 1796330688900,
+    "depth": 11.5,
+    "significance": 59,
+    "alert": "none"
+  },
+  {
+    "place": "4 km S of Molalla, Oregon",
+    "magnitude": 1.82,
+    "time": 1796330648900,
+    "depth": -0.65,
+    "significance": 51,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ocotillo, CA",
+    "magnitude": 2.81,
+    "time": 1796330642880,
+    "depth": 10.04,
+    "significance": 121,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ocotillo, CA",
+    "magnitude": 2.62,
+    "time": 1796330100790,
+    "depth": 11.19,
+    "significance": 106,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.85,
+    "time": 1796329799400,
+    "depth": 11.18,
+    "significance": 53,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 0.93,
+    "time": 1796329736420,
+    "depth": 14.25,
+    "significance": 13,
+    "alert": "none"
+  },
+  {
+    "place": "3 km W of Cobb, CA",
+    "magnitude": 0.71,
+    "time": 1796329658950,
+    "depth": 2.3199999332428,
+    "significance": 8,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.66,
+    "time": 1796329633440,
+    "depth": 11.34,
+    "significance": 42,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 1.59,
+    "time": 1796329534410,
+    "depth": 11.67,
+    "significance": 39,
+    "alert": "none"
+  },
+  {
+    "place": "8 km WSW of Manhattan Beach, CA",
+    "magnitude": 2.54,
+    "time": 1796329468240,
+    "depth": 11.3,
+    "significance": 125,
+    "alert": "none"
+  },
+  {
+    "place": "26 km NW of Ocotillo, CA",
+    "magnitude": 2.18,
+    "time": 1796329431550,
+    "depth": 12.25,
+    "significance": 75,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ocotillo, CA",
+    "magnitude": 3.77,
+    "time": 1796329344340,
+    "depth": 10.83,
+    "significance": 219,
+    "alert": "none"
+  },
+  {
+    "place": "8 km WSW of Manhattan Beach, CA",
+    "magnitude": 2.12,
+    "time": 1796328843750,
+    "depth": 12.94,
+    "significance": 73,
+    "alert": "none"
+  },
+  {
+    "place": "263 km WSW of Adak, Alaska",
+    "magnitude": 3.1,
+    "time": 1796328665302,
+    "depth": 15.4,
+    "significance": 148,
+    "alert": "none"
+  },
+  {
+    "place": "114 km ESE of Akutan, Alaska",
+    "magnitude": 3.9,
+    "time": 1796328504819,
+    "depth": 13.3,
+    "significance": 234,
+    "alert": "none"
+  },
+  {
+    "place": "7 km WSW of Manhattan Beach, CA",
+    "magnitude": 4.01,
+    "time": 1796328350510,
+    "depth": 12.7,
+    "significance": 657,
+    "alert": "none"
+  },
+  {
+    "place": "22 km SW of Jal, New Mexico",
+    "magnitude": 1.8,
+    "time": 1796327429577,
+    "depth": 6.4972,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "48 km ENE of Independence, California",
+    "magnitude": 1.74,
+    "time": 1796327337349,
+    "depth": 1.3367,
+    "significance": 47,
+    "alert": "none"
+  },
+  {
+    "place": "22 km SW of Jal, New Mexico",
+    "magnitude": 1.8,
+    "time": 1796327326341,
+    "depth": 6.5997,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "22 km SW of Jal, New Mexico",
+    "magnitude": 1.8,
+    "time": 1796326983102,
+    "depth": 7.7917,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "22 km SW of Jal, New Mexico",
+    "magnitude": 1.7,
+    "time": 1796326948720,
+    "depth": 6.7535,
+    "significance": 44,
+    "alert": "none"
+  },
+  {
+    "place": "9 km NW of Pinnacles, CA",
+    "magnitude": 2.52,
+    "time": 1796326613170,
+    "depth": 6.26999998092651,
+    "significance": 98,
+    "alert": "none"
+  },
+  {
+    "place": "66 km WNW of Happy Valley, Alaska",
+    "magnitude": 2.4,
+    "time": 1796326446908,
+    "depth": 126.4,
+    "significance": 89,
+    "alert": "none"
+  },
+  {
+    "place": "288 km ESE of Attu Station, Alaska",
+    "magnitude": 3.7,
+    "time": 1796326445031,
+    "depth": 1.2,
+    "significance": 211,
+    "alert": "none"
+  },
+  {
+    "place": "125 km SSW of False Pass, Alaska",
+    "magnitude": 2.8,
+    "time": 1796326300645,
+    "depth": 20,
+    "significance": 121,
+    "alert": "none"
+  },
+  {
+    "place": "5 km SW of Pinon Hills, CA",
+    "magnitude": 1.09,
+    "time": 1796326293880,
+    "depth": 3.57,
+    "significance": 18,
+    "alert": "none"
+  },
+  {
+    "place": "48 km SSW of Nanwalek, Alaska",
+    "magnitude": 2.5,
+    "time": 1796326136632,
+    "depth": 56.2,
+    "significance": 96,
+    "alert": "none"
+  },
+  {
+    "place": "234 km WSW of Adak, Alaska",
+    "magnitude": 3.1,
+    "time": 1796326107362,
+    "depth": 2,
+    "significance": 148,
+    "alert": "none"
+  },
+  {
+    "place": "72 km WSW of Buala, Solomon Islands",
+    "magnitude": 4.7,
+    "time": 1796325914899,
+    "depth": 95.74,
+    "significance": 340,
+    "alert": "none"
+  },
+  {
+    "place": "4 km NW of The Geysers, CA",
+    "magnitude": 0.86,
+    "time": 1796325628580,
+    "depth": 0.0399999991059303,
+    "significance": 11,
+    "alert": "none"
+  },
+  {
+    "place": "60 km S of Whites City, New Mexico",
+    "magnitude": 1.5,
+    "time": 1796325589635,
+    "depth": 7.1252,
+    "significance": 35,
+    "alert": "none"
+  },
+  {
+    "place": "67 km SE of Adak, Alaska",
+    "magnitude": 2.6,
+    "time": 1796325221509,
+    "depth": 33.4,
+    "significance": 104,
+    "alert": "none"
+  },
+  {
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "magnitude": 3.5,
+    "time": 1796325164224,
+    "depth": 22.6,
+    "significance": 188,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NW of Ninilchik, Alaska",
+    "magnitude": 2.3,
+    "time": 1796325113749,
+    "depth": 72,
+    "significance": 81,
+    "alert": "none"
+  },
+  {
+    "place": "3 km W of Cobb, CA",
+    "magnitude": 1.68,
+    "time": 1796324947610,
+    "depth": 1.62999999523163,
+    "significance": 43,
+    "alert": "none"
+  },
+  {
+    "place": "42 km W of Ninilchik, Alaska",
+    "magnitude": 2.2,
+    "time": 1796324909194,
+    "depth": 83.4,
+    "significance": 74,
+    "alert": "none"
+  },
+  {
+    "place": "4 km NW of Orinda, CA",
+    "magnitude": 1.38,
+    "time": 1796324680820,
+    "depth": 4.82999992370605,
+    "significance": 29,
+    "alert": "none"
+  },
+  {
+    "place": "6 km SE of Sunnyside, Utah",
+    "magnitude": 1.53,
+    "time": 1796324461260,
+    "depth": -1.5,
+    "significance": 36,
+    "alert": "none"
+  },
+  {
+    "place": "4 km NW of The Geysers, CA",
+    "magnitude": 0.76,
+    "time": 1796324316160,
+    "depth": 0.109999999403954,
+    "significance": 9,
+    "alert": "none"
+  },
+  {
+    "place": "122 km SSW of False Pass, Alaska",
+    "magnitude": 3.1,
+    "time": 1796324060751,
+    "depth": 14.2,
+    "significance": 148,
+    "alert": "none"
+  },
+  {
+    "place": "6 km WNW of The Geysers, CA",
+    "magnitude": 0.25,
+    "time": 1796322688010,
+    "depth": 7.90000009536743,
+    "significance": 1,
+    "alert": "none"
+  },
+  {
+    "place": "9 km WNW of Cobb, CA",
+    "magnitude": 1.29,
+    "time": 1796321875110,
+    "depth": 1.63999998569489,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "18 km ESE of Balmorhea, Texas",
+    "magnitude": 1.7,
+    "time": 1796321859078,
+    "depth": 8.8171,
+    "significance": 44,
+    "alert": "none"
+  },
+  {
+    "place": "75 km SW of Unalaska, Alaska",
+    "magnitude": 2.8,
+    "time": 1796321779672,
+    "depth": 4.4,
+    "significance": 121,
+    "alert": "none"
+  },
+  {
+    "place": "6 km WNW of The Geysers, CA",
+    "magnitude": 0.76,
+    "time": 1796321540000,
+    "depth": 3.47000002861023,
+    "significance": 9,
+    "alert": "none"
+  },
+  {
+    "place": "23 km SW of Jal, New Mexico",
+    "magnitude": 1.3,
+    "time": 1796321481541,
+    "depth": 6.0999,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "263 km ESE of Attu Station, Alaska",
+    "magnitude": 3.9,
+    "time": 1796321411295,
+    "depth": 8.1,
+    "significance": 234,
+    "alert": "none"
+  },
+  {
+    "place": "7 km WNW of The Geysers, CA",
+    "magnitude": 0.77,
+    "time": 1796321237090,
+    "depth": 1.35000002384186,
+    "significance": 9,
+    "alert": "none"
+  },
+  {
+    "place": "4 km NW of The Geysers, CA",
+    "magnitude": 1.15,
+    "time": 1796321189480,
+    "depth": 0.180000007152557,
+    "significance": 20,
+    "alert": "none"
+  },
+  {
+    "place": "4 km NW of The Geysers, CA",
+    "magnitude": 1.36,
+    "time": 1796320848290,
+    "depth": -0.189999997615814,
+    "significance": 28,
+    "alert": "none"
+  },
+  {
+    "place": "4 km NW of The Geysers, CA",
+    "magnitude": 1.81,
+    "time": 1796320845060,
+    "depth": 0.189999997615814,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "8 km ENE of Aromas, CA",
+    "magnitude": 0.81,
+    "time": 1796320458740,
+    "depth": 4.34999990463257,
+    "significance": 10,
+    "alert": "none"
+  },
+  {
+    "place": "8 km NE of Aromas, CA",
+    "magnitude": 0.78,
+    "time": 1796320450720,
+    "depth": 3.21000003814697,
+    "significance": 9,
+    "alert": "none"
+  },
+  {
+    "place": "121 km SSW of False Pass, Alaska",
+    "magnitude": 2.9,
+    "time": 1796319780690,
+    "depth": 18.2,
+    "significance": 129,
+    "alert": "none"
+  },
+  {
+    "place": "7 km WNW of Tonosí, Panama",
+    "magnitude": 5,
+    "time": 1796319772208,
+    "depth": 10,
+    "significance": 392,
+    "alert": "none"
+  },
+  {
+    "place": "34 km NNW of Susitna, Alaska",
+    "magnitude": 2,
+    "time": 1796319251093,
+    "depth": 66.6,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "21 km NW of Nikiski, Alaska",
+    "magnitude": 1.9,
+    "time": 1796318984660,
+    "depth": 73.1,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "62 km S of Whites City, New Mexico",
+    "magnitude": 1.6,
+    "time": 1796318622815,
+    "depth": 8.407,
+    "significance": 39,
+    "alert": "none"
+  },
+  {
+    "place": "88 km SE of King Salmon, Alaska",
+    "magnitude": 1,
+    "time": 1796317668481,
+    "depth": 10,
+    "significance": 15,
+    "alert": "none"
+  },
+  {
+    "place": "10 km ESE of West Yellowstone, Montana",
+    "magnitude": 0.13,
+    "time": 1796316218140,
+    "depth": 8.63,
+    "significance": 0,
+    "alert": "none"
+  },
+  {
+    "place": "105 km E of Nikolski, Alaska",
+    "magnitude": 2.6,
+    "time": 1796316049331,
+    "depth": 32.8,
+    "significance": 104,
+    "alert": "none"
+  },
+  {
+    "place": "62 km WNW of Toyah, Texas",
+    "magnitude": 1.6,
+    "time": 1796315932472,
+    "depth": 8.7659,
+    "significance": 39,
+    "alert": "none"
+  },
+  {
+    "place": "196 km NW of Oula Xiuma, China",
+    "magnitude": 4.2,
+    "time": 1796315823844,
+    "depth": 10,
+    "significance": 271,
+    "alert": "none"
+  },
+  {
+    "place": "84 km NNW of Karluk, Alaska",
+    "magnitude": 1.1,
+    "time": 1796315247574,
+    "depth": 10,
+    "significance": 19,
+    "alert": "none"
+  },
+  {
+    "place": "8 km ENE of Duvall, Washington",
+    "magnitude": 1.33,
+    "time": 1796314999940,
+    "depth": 12.55,
+    "significance": 27,
+    "alert": "none"
+  },
+  {
+    "place": "48 km WNW of Ninilchik, Alaska",
+    "magnitude": 2.2,
+    "time": 1796314622355,
+    "depth": 98.3,
+    "significance": 74,
+    "alert": "none"
+  },
+  {
+    "place": "22 km WSW of Patterson, CA",
+    "magnitude": 2.54,
+    "time": 1796314557750,
+    "depth": -0.400000005960464,
+    "significance": 100,
+    "alert": "none"
+  },
+  {
+    "place": "8 km WNW of Cobb, CA",
+    "magnitude": 1.3,
+    "time": 1796314377200,
+    "depth": 1.60000002384186,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "45 km SE of Naalehu, Hawaii",
+    "magnitude": 1.78,
+    "time": 1796314153330,
+    "depth": 16.4400005340576,
+    "significance": 49,
+    "alert": "none"
+  },
+  {
+    "place": "54 km NNW of Glacier View, Alaska",
+    "magnitude": 2.3,
+    "time": 1796313961251,
+    "depth": 1.3,
+    "significance": 81,
+    "alert": "none"
+  },
+  {
+    "place": "Tonga region",
+    "magnitude": 4.9,
+    "time": 1796313791090,
+    "depth": 10,
+    "significance": 369,
+    "alert": "none"
+  },
+  {
+    "place": "8 km W of Cobb, CA",
+    "magnitude": 1.02,
+    "time": 1796313726540,
+    "depth": 1.97000002861023,
+    "significance": 16,
+    "alert": "none"
+  },
+  {
+    "place": "34 km SSW of Los Ybanez, Texas",
+    "magnitude": 1.1,
+    "time": 1796313453181,
+    "depth": 8.1299,
+    "significance": 19,
+    "alert": "none"
+  },
+  {
+    "place": "south of the Fiji Islands",
+    "magnitude": 4.4,
+    "time": 1796313189723,
+    "depth": 520.496,
+    "significance": 298,
+    "alert": "none"
+  },
+  {
+    "place": "281 km ESE of Attu Station, Alaska",
+    "magnitude": 3.4,
+    "time": 1796313096207,
+    "depth": 19.5,
+    "significance": 178,
+    "alert": "none"
+  },
+  {
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "magnitude": 4.2,
+    "time": 1796312841736,
+    "depth": 27,
+    "significance": 271,
+    "alert": "none"
+  },
+  {
+    "place": "23 km SW of Jal, New Mexico",
+    "magnitude": 1.6,
+    "time": 1796312615475,
+    "depth": 6.651,
+    "significance": 39,
+    "alert": "none"
+  },
+  {
+    "place": "109 km SE of Ugashik, Alaska",
+    "magnitude": 2.6,
+    "time": 1796312277205,
+    "depth": 26.5,
+    "significance": 104,
+    "alert": "none"
+  },
+  {
+    "place": "4 km ESE of Badger, Alaska",
+    "magnitude": 1.3,
+    "time": 1796311742565,
+    "depth": 16.4,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "5 km NNW of The Geysers, CA",
+    "magnitude": 1.08,
+    "time": 1796311615460,
+    "depth": 1.49000000953674,
+    "significance": 18,
+    "alert": "none"
+  },
+  {
+    "place": "48 km WNW of Happy Valley, Alaska",
+    "magnitude": 1.8,
+    "time": 1796311510494,
+    "depth": 103.9,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "23 km NNE of Carrizales, Puerto Rico",
+    "magnitude": 2.97,
+    "time": 1796311507440,
+    "depth": 68.75,
+    "significance": 136,
+    "alert": "none"
+  },
+  {
+    "place": "47 km W of Petrolia, CA",
+    "magnitude": 3.47,
+    "time": 1796311339830,
+    "depth": 10.75,
+    "significance": 185,
+    "alert": "none"
+  },
+  {
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "magnitude": 3.6,
+    "time": 1796310817320,
+    "depth": 3.8,
+    "significance": 199,
+    "alert": "none"
+  },
+  {
+    "place": "61 km S of Whites City, New Mexico",
+    "magnitude": 1.8,
+    "time": 1796310798457,
+    "depth": 7.1252,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "243 km W of Adak, Alaska",
+    "magnitude": 3,
+    "time": 1796310405270,
+    "depth": 25.8,
+    "significance": 138,
+    "alert": "none"
+  },
+  {
+    "place": "9 km ENE of Fox, Alaska",
+    "magnitude": 1.7,
+    "time": 1796310096986,
+    "depth": 9,
+    "significance": 44,
+    "alert": "none"
+  },
+  {
+    "place": "43 km W of Petrolia, CA",
+    "magnitude": 3.29,
+    "time": 1796309854100,
+    "depth": 16.1000003814697,
+    "significance": 167,
+    "alert": "none"
+  },
+  {
+    "place": "25 km N of Trout Lake, Washington",
+    "magnitude": 1.12,
+    "time": 1796309283310,
+    "depth": -0.05,
+    "significance": 19,
+    "alert": "none"
+  },
+  {
+    "place": "60 km S of Whites City, New Mexico",
+    "magnitude": 2,
+    "time": 1796308799285,
+    "depth": 6.0999,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "magnitude": 3.4,
+    "time": 1796308781169,
+    "depth": 13.2,
+    "significance": 178,
+    "alert": "none"
+  },
+  {
+    "place": "52 km W of Adak, Alaska",
+    "magnitude": 1.9,
+    "time": 1796307780862,
+    "depth": 15.6,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "northern Mid-Atlantic Ridge",
+    "magnitude": 4.7,
+    "time": 1796307306366,
+    "depth": 10,
+    "significance": 340,
+    "alert": "none"
+  },
+  {
+    "place": "68 km NNW of Karluk, Alaska",
+    "magnitude": 1.2,
+    "time": 1796307184630,
+    "depth": 11.6,
+    "significance": 22,
+    "alert": "none"
+  },
+  {
+    "place": "26 km W of Volcano, Hawaii",
+    "magnitude": 1.73,
+    "time": 1796307119300,
+    "depth": 2.53999996185303,
+    "significance": 46,
+    "alert": "none"
+  },
+  {
+    "place": "2 km W of Indios, Puerto Rico",
+    "magnitude": 2.02,
+    "time": 1796306855580,
+    "depth": 11.78,
+    "significance": 63,
+    "alert": "none"
+  },
+  {
+    "place": "4 km WSW of Anza, CA",
+    "magnitude": 0.7,
+    "time": 1796306822490,
+    "depth": 7.47,
+    "significance": 8,
+    "alert": "none"
+  },
+  {
+    "place": "1 km NE of Loma Linda, CA",
+    "magnitude": 1.07,
+    "time": 1796306810090,
+    "depth": 13.43,
+    "significance": 18,
+    "alert": "none"
+  },
+  {
+    "place": "268 km WSW of Adak, Alaska",
+    "magnitude": 3.4,
+    "time": 1796306708648,
+    "depth": 15.1,
+    "significance": 178,
+    "alert": "none"
+  },
+  {
+    "place": "274 km SE of Chignik, Alaska",
+    "magnitude": 3.5,
+    "time": 1796306488849,
+    "depth": 20,
+    "significance": 188,
+    "alert": "none"
+  },
+  {
+    "place": "37 km SW of Ludlow, CA",
+    "magnitude": 1.3,
+    "time": 1796306354260,
+    "depth": 1.2,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "85 km NNW of Karluk, Alaska",
+    "magnitude": 1,
+    "time": 1796303962741,
+    "depth": 1,
+    "significance": 15,
+    "alert": "none"
+  },
+  {
+    "place": "7 km NW of The Geysers, CA",
+    "magnitude": 0.93,
+    "time": 1796303957660,
+    "depth": 1.48000001907349,
+    "significance": 13,
+    "alert": "none"
+  },
+  {
+    "place": "291 km ESE of Attu Station, Alaska",
+    "magnitude": 3.6,
+    "time": 1796303919909,
+    "depth": 11.1,
+    "significance": 199,
+    "alert": "none"
+  },
+  {
+    "place": "14 km S of Volcano, Hawaii",
+    "magnitude": 2,
+    "time": 1796302784040,
+    "depth": 2.77,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "5 km NW of The Geysers, CA",
+    "magnitude": 1.45,
+    "time": 1796302782160,
+    "depth": 3.15000009536743,
+    "significance": 32,
+    "alert": "none"
+  },
+  {
+    "place": "27 km NNE of Trona, CA",
+    "magnitude": 1,
+    "time": 1796302683350,
+    "depth": 3.75,
+    "significance": 15,
+    "alert": "none"
+  },
+  {
+    "place": "76 km NE of Tonopah, Nevada",
+    "magnitude": 1.87,
+    "time": 1796302582899,
+    "depth": 0.7938,
+    "significance": 54,
+    "alert": "none"
+  },
+  {
+    "place": "56 km SW of Cordova, Alaska",
+    "magnitude": 3.1,
+    "time": 1796302452918,
+    "depth": 27.1,
+    "significance": 148,
+    "alert": "none"
+  },
+  {
+    "place": "56 km S of Glacier View, Alaska",
+    "magnitude": 1.9,
+    "time": 1796302307958,
+    "depth": 9.5,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "15 km SW of Toms Place, CA",
+    "magnitude": 1.48,
+    "time": 1796302228210,
+    "depth": 7.40999984741211,
+    "significance": 34,
+    "alert": "none"
+  },
+  {
+    "place": "2 km NNW of The Geysers, CA",
+    "magnitude": 0.71,
+    "time": 1796302078240,
+    "depth": 3.82999992370605,
+    "significance": 8,
+    "alert": "none"
+  },
+  {
+    "place": "10 km S of San Lucas, CA",
+    "magnitude": 0.96,
+    "time": 1796302045160,
+    "depth": 6.57999992370605,
+    "significance": 14,
+    "alert": "none"
+  },
+  {
+    "place": "267 km WSW of Adak, Alaska",
+    "magnitude": 3.4,
+    "time": 1796302038226,
+    "depth": 18.7,
+    "significance": 178,
+    "alert": "none"
+  },
+  {
+    "place": "37 km NW of Beluga, Alaska",
+    "magnitude": 1.6,
+    "time": 1796301989358,
+    "depth": 83.7,
+    "significance": 39,
+    "alert": "none"
+  },
+  {
+    "place": "74 km WNW of Aleneva, Alaska",
+    "magnitude": 2.2,
+    "time": 1796301774985,
+    "depth": 80.9,
+    "significance": 74,
+    "alert": "none"
+  },
+  {
+    "place": "85 km SW of Adak, Alaska",
+    "magnitude": 2.3,
+    "time": 1796301481662,
+    "depth": 22.6,
+    "significance": 81,
+    "alert": "none"
+  },
+  {
+    "place": "7 km WSW of Hermosa Beach, CA",
+    "magnitude": 1.94,
+    "time": 1796301271630,
+    "depth": 13.81,
+    "significance": 59,
+    "alert": "none"
+  },
+  {
+    "place": "1 km SE of La Parguera, Puerto Rico",
+    "magnitude": 2.02,
+    "time": 1796301022920,
+    "depth": 38.65,
+    "significance": 63,
+    "alert": "none"
+  },
+  {
+    "place": "264 km WSW of Adak, Alaska",
+    "magnitude": 3,
+    "time": 1796300736200,
+    "depth": 10.8,
+    "significance": 138,
+    "alert": "none"
+  },
+  {
+    "place": "23 km W of Petersville, Alaska",
+    "magnitude": 2,
+    "time": 1796300584897,
+    "depth": 86.3,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "20 km NE of Beluga, Alaska",
+    "magnitude": 1.7,
+    "time": 1796300239985,
+    "depth": 61.3,
+    "significance": 44,
+    "alert": "none"
+  },
+  {
+    "place": "10 km E of Pāhala, Hawaii",
+    "magnitude": 1.71,
+    "time": 1796299364800,
+    "depth": 30.1399993896484,
+    "significance": 45,
+    "alert": "none"
+  },
+  {
+    "place": "21 km ESE of Tosya, Turkey",
+    "magnitude": 5.4,
+    "time": 1796299301826,
+    "depth": 10,
+    "significance": 454,
+    "alert": "green"
+  },
+  {
+    "place": "265 km WSW of Adak, Alaska",
+    "magnitude": 4.1,
+    "time": 1796298408339,
+    "depth": 2.4,
+    "significance": 259,
+    "alert": "none"
+  },
+  {
+    "place": "50 km WSW of Denali Park, Alaska",
+    "magnitude": 2.1,
+    "time": 1796298061478,
+    "depth": 126.5,
+    "significance": 68,
+    "alert": "none"
+  },
+  {
+    "place": "64 km NNW of Ende, Indonesia",
+    "magnitude": 5.3,
+    "time": 1796297528646,
+    "depth": 10,
+    "significance": 432,
+    "alert": "none"
+  },
+  {
+    "place": "266 km WSW of Adak, Alaska",
+    "magnitude": 3.7,
+    "time": 1796296660247,
+    "depth": 16,
+    "significance": 211,
+    "alert": "none"
+  },
+  {
+    "place": "4 km SSW of Pāhala, Hawaii",
+    "magnitude": 1.78,
+    "time": 1796296331550,
+    "depth": 26.6599998474121,
+    "significance": 49,
+    "alert": "none"
+  },
+  {
+    "place": "3 km SW of Quilcene, Washington",
+    "magnitude": 1.23,
+    "time": 1796296009700,
+    "depth": 21.3,
+    "significance": 23,
+    "alert": "none"
+  },
+  {
+    "place": "60 km S of Whites City, New Mexico",
+    "magnitude": 1.7,
+    "time": 1796295792764,
+    "depth": 7.843,
+    "significance": 44,
+    "alert": "none"
+  },
+  {
+    "place": "262 km WSW of Adak, Alaska",
+    "magnitude": 5.7,
+    "time": 1796295588966,
+    "depth": 17.966,
+    "significance": 500,
+    "alert": "green"
+  },
+  {
+    "place": "89 km SSE of King Cove, Alaska",
+    "magnitude": 2.8,
+    "time": 1796295041417,
+    "depth": 6.7,
+    "significance": 121,
+    "alert": "none"
+  },
+  {
+    "place": "2 km ENE of The Geysers, CA",
+    "magnitude": 0.76,
+    "time": 1796293848060,
+    "depth": 1.36000001430511,
+    "significance": 9,
+    "alert": "none"
+  },
+  {
+    "place": "1 km E of The Geysers, CA",
+    "magnitude": 0.29,
+    "time": 1796293242660,
+    "depth": 2,
+    "significance": 1,
+    "alert": "none"
+  },
+  {
+    "place": "23 km NW of Ludlow, CA",
+    "magnitude": 1.76,
+    "time": 1796292315440,
+    "depth": 2.41,
+    "significance": 48,
+    "alert": "none"
+  },
+  {
+    "place": "28 km SE of Lowell Point, Alaska",
+    "magnitude": 2,
+    "time": 1796291669158,
+    "depth": 14.7,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "288 km ESE of Attu Station, Alaska",
+    "magnitude": 3.7,
+    "time": 1796291352066,
+    "depth": 5.9,
+    "significance": 211,
+    "alert": "none"
+  },
+  {
+    "place": "147 km WSW of Puerto Madero, Mexico",
+    "magnitude": 4.8,
+    "time": 1796290872195,
+    "depth": 10,
+    "significance": 354,
+    "alert": "none"
+  },
+  {
+    "place": "14 km SSE of Pearsall, Texas",
+    "magnitude": 1.5,
+    "time": 1796290693177,
+    "depth": 7.601,
+    "significance": 35,
+    "alert": "none"
+  },
+  {
+    "place": "62 km S of Whites City, New Mexico",
+    "magnitude": 1.6,
+    "time": 1796289450012,
+    "depth": 8.9325,
+    "significance": 39,
+    "alert": "none"
+  },
+  {
+    "place": "14 km SSW of Petersville, Alaska",
+    "magnitude": 2.4,
+    "time": 1796289066545,
+    "depth": 74.1,
+    "significance": 89,
+    "alert": "none"
+  },
+  {
+    "place": "Mariana Islands region",
+    "magnitude": 4.9,
+    "time": 1796288082853,
+    "depth": 63.345,
+    "significance": 369,
+    "alert": "none"
+  },
+  {
+    "place": "12 km SSE of Fern Forest, Hawaii",
+    "magnitude": 1.83,
+    "time": 1796288024390,
+    "depth": 7.54,
+    "significance": 52,
+    "alert": "none"
+  },
+  {
+    "place": "25 km E of Ashland, Oregon",
+    "magnitude": 1.02,
+    "time": 1796287291450,
+    "depth": 12.66,
+    "significance": 16,
+    "alert": "none"
+  },
+  {
+    "place": "62 km S of Whites City, New Mexico",
+    "magnitude": 1.6,
+    "time": 1796287144366,
+    "depth": 8.6633,
+    "significance": 39,
+    "alert": "none"
+  },
+  {
+    "place": "17 km SE of Silver Springs, Nevada",
+    "magnitude": 1.52,
+    "time": 1796287043014,
+    "depth": 7.8638,
+    "significance": 36,
+    "alert": "none"
+  },
+  {
+    "place": "7 km SE of Valle Vista, CA",
+    "magnitude": 0.43,
+    "time": 1796286769580,
+    "depth": 2.98,
+    "significance": 3,
+    "alert": "none"
+  },
+  {
+    "place": "28 km SW of Cantwell, Alaska",
+    "magnitude": 2,
+    "time": 1796286128385,
+    "depth": 86.8,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "14 km ENE of Pāhala, Hawaii",
+    "magnitude": 2.03,
+    "time": 1796286047400,
+    "depth": 29.1100006103516,
+    "significance": 63,
+    "alert": "none"
+  },
+  {
+    "place": "8 km NW of The Geysers, CA",
+    "magnitude": 0.6,
+    "time": 1796285794100,
+    "depth": 1.69000005722046,
+    "significance": 6,
+    "alert": "none"
+  },
+  {
+    "place": "28 km NW of Nikiski, Alaska",
+    "magnitude": 1.8,
+    "time": 1796285648849,
+    "depth": 81.4,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "48 km NW of Tatitlek, Alaska",
+    "magnitude": 1.9,
+    "time": 1796285487500,
+    "depth": 1.9,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "21 km SE of Chickaloon, Alaska",
+    "magnitude": 1.1,
+    "time": 1796285033073,
+    "depth": 25.7,
+    "significance": 19,
+    "alert": "none"
+  },
+  {
+    "place": "88 km SSW of False Pass, Alaska",
+    "magnitude": 2.6,
+    "time": 1796284015543,
+    "depth": 64.2,
+    "significance": 104,
+    "alert": "none"
+  },
+  {
+    "place": "58 km N of Charlotte Amalie, U.S. Virgin Islands",
+    "magnitude": 3.21,
+    "time": 1796283840520,
+    "depth": 23.77,
+    "significance": 159,
+    "alert": "none"
+  },
+  {
+    "place": "4 km S of Volcano, Hawaii",
+    "magnitude": 2.47,
+    "time": 1796283836890,
+    "depth": 37.4099998474121,
+    "significance": 94,
+    "alert": "none"
+  },
+  {
+    "place": "299 km ESE of Attu Station, Alaska",
+    "magnitude": 3.5,
+    "time": 1796283537951,
+    "depth": 18,
+    "significance": 188,
+    "alert": "none"
+  },
+  {
+    "place": "95 km SSW of Urakawa, Japan",
+    "magnitude": 4.4,
+    "time": 1796283463410,
+    "depth": 10,
+    "significance": 298,
+    "alert": "none"
+  },
+  {
+    "place": "109 km E of Chignik, Alaska",
+    "magnitude": 2.8,
+    "time": 1796282855038,
+    "depth": 9.8,
+    "significance": 121,
+    "alert": "none"
+  },
+  {
+    "place": "10 km NE of Pāhala, Hawaii",
+    "magnitude": 2.24,
+    "time": 1796282852920,
+    "depth": 29.1599998474121,
+    "significance": 77,
+    "alert": "none"
+  },
+  {
+    "place": "59 km E of Sand Point, Alaska",
+    "magnitude": 2.9,
+    "time": 1796282578358,
+    "depth": 1.1,
+    "significance": 129,
+    "alert": "none"
+  },
+  {
+    "place": "234 km WSW of Adak, Alaska",
+    "magnitude": 2.9,
+    "time": 1796281579394,
+    "depth": 13.9,
+    "significance": 129,
+    "alert": "none"
+  },
+  {
+    "place": "241 km WSW of Adak, Alaska",
+    "magnitude": 3,
+    "time": 1796281435624,
+    "depth": 20,
+    "significance": 138,
+    "alert": "none"
+  },
+  {
+    "place": "21 km WNW of Kalaoa, Hawaii",
+    "magnitude": 1.85,
+    "time": 1796281293220,
+    "depth": 14.8400001525879,
+    "significance": 53,
+    "alert": "none"
+  },
+  {
+    "place": "11 km NW of Pinnacles, CA",
+    "magnitude": 2.09,
+    "time": 1796281283730,
+    "depth": 5.57999992370605,
+    "significance": 67,
+    "alert": "none"
+  },
+  {
+    "place": "11 km SW of Big Lake, Alaska",
+    "magnitude": 2,
+    "time": 1796280929090,
+    "depth": 35.2,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "148 km SW of Nikolski, Alaska",
+    "magnitude": 3.2,
+    "time": 1796280877229,
+    "depth": 49,
+    "significance": 158,
+    "alert": "none"
+  },
+  {
+    "place": "235 km WSW of Adak, Alaska",
+    "magnitude": 3,
+    "time": 1796280805224,
+    "depth": 4,
+    "significance": 138,
+    "alert": "none"
+  },
+  {
+    "place": "11 km NW of Pinnacles, CA",
+    "magnitude": 2.08,
+    "time": 1796280734260,
+    "depth": 5.42999982833862,
+    "significance": 67,
+    "alert": "none"
+  },
+  {
+    "place": "31 km W of Ester, Alaska",
+    "magnitude": 1.4,
+    "time": 1796280062523,
+    "depth": 6.9,
+    "significance": 30,
+    "alert": "none"
+  },
+  {
+    "place": "7 km SE of Maria Antonia, Puerto Rico",
+    "magnitude": 1.96,
+    "time": 1796279869740,
+    "depth": 12.38,
+    "significance": 59,
+    "alert": "none"
+  },
+  {
+    "place": "138 km S of Unalaska, Alaska",
+    "magnitude": 3.4,
+    "time": 1796279669689,
+    "depth": 1.7,
+    "significance": 178,
+    "alert": "none"
+  },
+  {
+    "place": "5 km SW of Manhattan Beach, CA",
+    "magnitude": 1.64,
+    "time": 1796278879470,
+    "depth": 14.17,
+    "significance": 41,
+    "alert": "none"
+  },
+  {
+    "place": "68 km NW of Eureka Roadhouse, Alaska",
+    "magnitude": 1.8,
+    "time": 1796278138585,
+    "depth": 51.4,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "7 km WSW of Garden City, Utah",
+    "magnitude": 1.19,
+    "time": 1796277912690,
+    "depth": 4.91,
+    "significance": 22,
+    "alert": "none"
+  },
+  {
+    "place": "30 km WNW of Bayview, CA",
+    "magnitude": 1.8,
+    "time": 1796277651810,
+    "depth": 17,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "4 km NNW of The Geysers, CA",
+    "magnitude": 0.4,
+    "time": 1796277225120,
+    "depth": 0.0199999995529652,
+    "significance": 2,
+    "alert": "none"
+  },
+  {
+    "place": "6 km WSW of Manhattan Beach, CA",
+    "magnitude": 1.69,
+    "time": 1796277036900,
+    "depth": 10.73,
+    "significance": 44,
+    "alert": "none"
+  },
+  {
+    "place": "24 km SW of Trapper Creek, Alaska",
+    "magnitude": 2.1,
+    "time": 1796276920400,
+    "depth": 9.8,
+    "significance": 68,
+    "alert": "none"
+  },
+  {
+    "place": "92 km SSE of Sand Point, Alaska",
+    "magnitude": 2.9,
+    "time": 1796276446979,
+    "depth": 5.5,
+    "significance": 129,
+    "alert": "none"
+  },
+  {
+    "place": "9 km WNW of The Geysers, CA",
+    "magnitude": 0.81,
+    "time": 1796276288260,
+    "depth": 2.20000004768372,
+    "significance": 10,
+    "alert": "none"
+  },
+  {
+    "place": "22 km SE of Joseph, Oregon",
+    "magnitude": 1.55,
+    "time": 1796276257780,
+    "depth": 2.18,
+    "significance": 37,
+    "alert": "none"
+  },
+  {
+    "place": "1 km WNW of South Van Horn, Alaska",
+    "magnitude": 1,
+    "time": 1796275693855,
+    "depth": 20.1,
+    "significance": 15,
+    "alert": "none"
+  },
+  {
+    "place": "236 km WSW of Adak, Alaska",
+    "magnitude": 3.7,
+    "time": 1796275067962,
+    "depth": 4.3,
+    "significance": 211,
+    "alert": "none"
+  },
+  {
+    "place": "38 km SW of Ludlow, CA",
+    "magnitude": 2.6,
+    "time": 1796274826790,
+    "depth": 1.92,
+    "significance": 104,
+    "alert": "none"
+  },
+  {
+    "place": "11 km WNW of Cobb, CA",
+    "magnitude": 0.37,
+    "time": 1796274731130,
+    "depth": 1.71000003814697,
+    "significance": 2,
+    "alert": "none"
+  },
+  {
+    "place": "9 km E of Ridgecrest, CA",
+    "magnitude": 1.08,
+    "time": 1796273764320,
+    "depth": 4.88,
+    "significance": 18,
+    "alert": "none"
+  },
+  {
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "magnitude": 2.7,
+    "time": 1796273131705,
+    "depth": 15.5,
+    "significance": 112,
+    "alert": "none"
+  },
+  {
+    "place": "219 km WSW of Adak, Alaska",
+    "magnitude": 3,
+    "time": 1796272935297,
+    "depth": 57.1,
+    "significance": 138,
+    "alert": "none"
+  },
+  {
+    "place": "8 km NW of The Geysers, CA",
+    "magnitude": 0.4,
+    "time": 1796272676540,
+    "depth": 0.850000023841858,
+    "significance": 2,
+    "alert": "none"
+  },
+  {
+    "place": "23 km NE of Arvin, CA",
+    "magnitude": 1.26,
+    "time": 1796272541540,
+    "depth": 6.69,
+    "significance": 24,
+    "alert": "none"
+  },
+  {
+    "place": "7 km SE of Gardendale, Texas",
+    "magnitude": 1,
+    "time": 1796272258284,
+    "depth": 8.4717,
+    "significance": 15,
+    "alert": "none"
+  },
+  {
+    "place": "89 km SSE of Sand Point, Alaska",
+    "magnitude": 3.1,
+    "time": 1796271636551,
+    "depth": 0,
+    "significance": 148,
+    "alert": "none"
+  },
+  {
+    "place": "114 km SSE of Sand Point, Alaska",
+    "magnitude": 2.8,
+    "time": 1796271611917,
+    "depth": 30.3,
+    "significance": 121,
+    "alert": "none"
+  },
+  {
+    "place": "38 km NNE of Amboy, Washington",
+    "magnitude": 0.48,
+    "time": 1796271553090,
+    "depth": 6.13,
+    "significance": 4,
+    "alert": "none"
+  },
+  {
+    "place": "262 km SW of Adak, Alaska",
+    "magnitude": 3.3,
+    "time": 1796271066760,
+    "depth": 5,
+    "significance": 168,
+    "alert": "none"
+  },
+  {
+    "place": "0 km SSE of Honmachi, Japan",
+    "magnitude": 4.4,
+    "time": 1796270508513,
+    "depth": 10,
+    "significance": 298,
+    "alert": "none"
+  },
+  {
+    "place": "12 km S of Clam Gulch, Alaska",
+    "magnitude": 1.9,
+    "time": 1796269773414,
+    "depth": 68.6,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "95 km SSE of Sand Point, Alaska",
+    "magnitude": 3.1,
+    "time": 1796269672969,
+    "depth": 24.5,
+    "significance": 148,
+    "alert": "none"
+  },
+  {
+    "place": "14 km NNE of Ashford, Washington",
+    "magnitude": -0.16,
+    "time": 1796269666330,
+    "depth": 11.52,
+    "significance": 0,
+    "alert": "none"
+  },
+  {
+    "place": "85 km NNW of Karluk, Alaska",
+    "magnitude": 1.5,
+    "time": 1796269395883,
+    "depth": 2.8,
+    "significance": 35,
+    "alert": "none"
+  },
+  {
+    "place": "1 km WSW of Indios, Puerto Rico",
+    "magnitude": 2.34,
+    "time": 1796269282120,
+    "depth": 12.46,
+    "significance": 84,
+    "alert": "none"
+  },
+  {
+    "place": "66 km S of Perryville, Alaska",
+    "magnitude": 2.8,
+    "time": 1796269053812,
+    "depth": 22.9,
+    "significance": 121,
+    "alert": "none"
+  },
+  {
+    "place": "5 km SE of Maria Antonia, Puerto Rico",
+    "magnitude": 2.21,
+    "time": 1796268053720,
+    "depth": 11.6,
+    "significance": 75,
+    "alert": "none"
+  },
+  {
+    "place": "19 km SW of Ocotillo Wells, CA",
+    "magnitude": 1,
+    "time": 1796267473400,
+    "depth": 7.03,
+    "significance": 15,
+    "alert": "none"
+  },
+  {
+    "place": "83 km ENE of Lime Village, Alaska",
+    "magnitude": 2,
+    "time": 1796267180616,
+    "depth": 6.5,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "5 km NW of Pinnacles, CA",
+    "magnitude": 1.98,
+    "time": 1796266996550,
+    "depth": 4.76000022888184,
+    "significance": 60,
+    "alert": "none"
+  },
+  {
+    "place": "southeast of Easter Island",
+    "magnitude": 5.6,
+    "time": 1796266625510,
+    "depth": 10,
+    "significance": 482,
+    "alert": "green"
+  },
+  {
+    "place": "69 km ENE of Atka, Alaska",
+    "magnitude": 2.5,
+    "time": 1796265891127,
+    "depth": 9.058,
+    "significance": 96,
+    "alert": "none"
+  },
+  {
+    "place": "23 km SW of Oranjestad, Bonaire, Saint Eustatius and Saba ",
+    "magnitude": 4.3,
+    "time": 1796265683855,
+    "depth": 145.644,
+    "significance": 285,
+    "alert": "none"
+  },
+  {
+    "place": "16 km ENE of Tilden, Texas",
+    "magnitude": 1.8,
+    "time": 1796265512292,
+    "depth": 7.6136,
+    "significance": 50,
+    "alert": "none"
+  },
+  {
+    "place": "0 km NNW of The Geysers, CA",
+    "magnitude": 1.29,
+    "time": 1796265131940,
+    "depth": 1.02999997138977,
+    "significance": 26,
+    "alert": "none"
+  },
+  {
+    "place": "42 km WSW of Petersville, Alaska",
+    "magnitude": 2.1,
+    "time": 1796264965671,
+    "depth": 96.4,
+    "significance": 68,
+    "alert": "none"
+  },
+  {
+    "place": "48 km NNE of Eimeo, Australia",
+    "magnitude": 4.9,
+    "time": 1796264486119,
+    "depth": 10,
+    "significance": 381,
+    "alert": "none"
+  },
+  {
+    "place": "47 km N of Valdez, Alaska",
+    "magnitude": 1.9,
+    "time": 1796264304886,
+    "depth": 27.8,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "68 km WNW of Happy Valley, Alaska",
+    "magnitude": 1.9,
+    "time": 1796263587794,
+    "depth": 125.7,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "49 km N of Valdez, Alaska",
+    "magnitude": 1.7,
+    "time": 1796262584222,
+    "depth": 38.2,
+    "significance": 44,
+    "alert": "none"
+  },
+  {
+    "place": "39 km ESE of Malaga, New Mexico",
+    "magnitude": 1.5,
+    "time": 1796262108272,
+    "depth": 7.9327,
+    "significance": 35,
+    "alert": "none"
+  },
+  {
+    "place": "298 km ESE of Attu Station, Alaska",
+    "magnitude": 3.3,
+    "time": 1796261988643,
+    "depth": 2.9,
+    "significance": 168,
+    "alert": "none"
+  },
+  {
+    "place": "14 km SW of Olancha, CA",
+    "magnitude": 1.22,
+    "time": 1796261436340,
+    "depth": 9.66,
+    "significance": 23,
+    "alert": "none"
+  },
+  {
+    "place": "92 km ESE of King Salmon, Alaska",
+    "magnitude": 1.4,
+    "time": 1796261409175,
+    "depth": 8.8,
+    "significance": 30,
+    "alert": "none"
+  },
+  {
+    "place": "15 km E of Fox, Alaska",
+    "magnitude": 1.6,
+    "time": 1796260527401,
+    "depth": 0,
+    "significance": 39,
+    "alert": "none"
+  },
+  {
+    "place": "10 km WNW of Salamatof, Alaska",
+    "magnitude": 2.7,
+    "time": 1796259833506,
+    "depth": 74.1,
+    "significance": 112,
+    "alert": "none"
+  },
+  {
+    "place": "25 km W of Puerto Madero, Mexico",
+    "magnitude": 4.4,
+    "time": 1796259748334,
+    "depth": 69.317,
+    "significance": 298,
+    "alert": "none"
+  },
+  {
+    "place": "2 km WNW of Touchet, Washington",
+    "magnitude": 0.8,
+    "time": 1796259368120,
+    "depth": 16.56,
+    "significance": 10,
+    "alert": "none"
+  },
+  {
+    "place": "39 km NE of Big Bear City, CA",
+    "magnitude": 1.64,
+    "time": 1796258951220,
+    "depth": 2.15,
+    "significance": 41,
+    "alert": "none"
+  },
+  {
+    "place": "49 km WNW of Ninilchik, Alaska",
+    "magnitude": 1.7,
+    "time": 1796258773554,
+    "depth": 99.2,
+    "significance": 44,
+    "alert": "none"
+  },
+  {
+    "place": "90 km NW of Yakutat, Alaska",
+    "magnitude": 2.6,
+    "time": 1796258588241,
+    "depth": 1.6,
+    "significance": 104,
+    "alert": "none"
+  },
+  {
+    "place": "22 km W of Garden City, Texas",
+    "magnitude": 1.2,
+    "time": 1796257863405,
+    "depth": 7.0068,
+    "significance": 22,
+    "alert": "none"
+  },
+  {
+    "place": "65 km WNW of Aleneva, Alaska",
+    "magnitude": 2.4,
+    "time": 1796257782432,
+    "depth": 65.7,
+    "significance": 89,
+    "alert": "none"
+  },
+  {
+    "place": "66 km N of Petersville, Alaska",
+    "magnitude": 1.9,
+    "time": 1796257623005,
+    "depth": 109.4,
+    "significance": 56,
+    "alert": "none"
+  },
+  {
+    "place": "79 km SSE of King Cove, Alaska",
+    "magnitude": 2.7,
+    "time": 1796257088794,
+    "depth": 10,
+    "significance": 112,
+    "alert": "none"
+  },
+  {
+    "place": "271 km ESE of Attu Station, Alaska",
+    "magnitude": 3.5,
+    "time": 1796256957282,
+    "depth": 8.426,
+    "significance": 188,
+    "alert": "none"
+  },
+  {
+    "place": "14 km SSE of Stanton, Texas",
+    "magnitude": 1.5,
+    "time": 1796256809120,
+    "depth": 8.667,
+    "significance": 35,
+    "alert": "none"
+  },
+  {
+    "place": "3 km NNW of The Geysers, CA",
+    "magnitude": 0.75,
+    "time": 1796256699180,
+    "depth": 1.57000005245209,
+    "significance": 9,
+    "alert": "none"
+  },
+  {
+    "place": "91 km SW of Atka, Alaska",
+    "magnitude": 3.7,
+    "time": 1796256664974,
+    "depth": 33.207,
+    "significance": 211,
+    "alert": "none"
+  },
+  {
+    "place": "96 km ESE of McCarthy, Alaska",
+    "magnitude": 2,
+    "time": 1796256309955,
+    "depth": 8.6,
+    "significance": 62,
+    "alert": "none"
+  },
+  {
+    "place": "2 km SW of Pāhala, Hawaii",
+    "magnitude": 2.2,
+    "time": 1796256076440,
+    "depth": 35.2400016784668,
+    "significance": 74,
+    "alert": "none"
+  },
+  {
+    "place": "27 km WSW of Salcha, Alaska",
+    "magnitude": 1,
+    "time": 1796255428919,
+    "depth": 26.7,
+    "significance": 15,
+    "alert": "none"
+  },
+  {
+    "place": "south of the Kermadec Islands",
+    "magnitude": 4.5,
+    "time": 1796255251948,
+    "depth": 105.948,
+    "significance": 312,
+    "alert": "none"
+  }
+]
