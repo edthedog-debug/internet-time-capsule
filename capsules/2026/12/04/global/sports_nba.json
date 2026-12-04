@@ -1,0 +1,26 @@
+[
+  {
+    "home": "Miami Heat",
+    "away": "Washington Wizards",
+    "home_score": "125",
+    "away_score": "121",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-04T00:30Z"
+  },
+  {
+    "home": "Chicago Bulls",
+    "away": "Cleveland Cavaliers",
+    "home_score": "104",
+    "away_score": "116",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-04T01:00Z"
+  },
+  {
+    "home": "Portland Trail Blazers",
+    "away": "Utah Jazz",
+    "home_score": "118",
+    "away_score": "109",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-04T03:00Z"
+  }
+]

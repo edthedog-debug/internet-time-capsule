@@ -1,0 +1,230 @@
+[
+  {
+    "title": "Couldn&#39;t RAID5 be more efficient?",
+    "score": 1,
+    "views": 39,
+    "answers": 0,
+    "tags": [
+      "raid"
+    ],
+    "link": "https://stackoverflow.com/questions/80020287/couldnt-raid5-be-more-efficient"
+  },
+  {
+    "title": "How to convert zeros in the data to null values?",
+    "score": -1,
+    "views": 34,
+    "answers": 0,
+    "tags": [
+      "google-sheets",
+      "google-sheets-formula",
+      "spreadsheet"
+    ],
+    "link": "https://stackoverflow.com/questions/80020289/how-to-convert-zeros-in-the-data-to-null-values"
+  },
+  {
+    "title": "How to accurately calculate daily maximum temperatures using the free 5-day/3-hour forecast API?",
+    "score": 0,
+    "views": 30,
+    "answers": 0,
+    "tags": [
+      "openweathermap"
+    ],
+    "link": "https://stackoverflow.com/questions/80020288/how-to-accurately-calculate-daily-maximum-temperatures-using-the-free-5-day-3-ho"
+  },
+  {
+    "title": "Chrome DevTools error &quot;Content Unavailable. Resource was not cached&quot; even after reload",
+    "score": -3,
+    "views": 55,
+    "answers": 0,
+    "tags": [
+      "javascript",
+      "google-chrome",
+      "google-chrome-devtools"
+    ],
+    "link": "https://stackoverflow.com/questions/80020280/chrome-devtools-error-content-unavailable-resource-was-not-cached-even-after"
+  },
+  {
+    "title": "How to set context in VS Code for Copilot",
+    "score": -1,
+    "views": 39,
+    "answers": 0,
+    "tags": [
+      "github-copilot"
+    ],
+    "link": "https://stackoverflow.com/questions/80020276/how-to-set-context-in-vs-code-for-copilot"
+  },
+  {
+    "title": "Spring Constructor Injection using C Namespace Fails with UnsatisfiedDependencyException",
+    "score": 1,
+    "views": 37,
+    "answers": 0,
+    "tags": [
+      "java",
+      "spring",
+      "dependency-injection",
+      "constructor-injection"
+    ],
+    "link": "https://stackoverflow.com/questions/80020282/spring-constructor-injection-using-c-namespace-fails-with-unsatisfieddependencye"
+  },
+  {
+    "title": "How to determine whether security.jwt.secret is used for JWT signing in a Spring Boot application?",
+    "score": 0,
+    "views": 58,
+    "answers": 1,
+    "tags": [
+      "spring",
+      "spring-boot",
+      "jwt"
+    ],
+    "link": "https://stackoverflow.com/questions/80020268/how-to-determine-whether-security-jwt-secret-is-used-for-jwt-signing-in-a-spring"
+  },
+  {
+    "title": "How to allow another directory path for an existing Docker/sbx sandbox?",
+    "score": 0,
+    "views": 55,
+    "answers": 0,
+    "tags": [
+      "docker"
+    ],
+    "link": "https://stackoverflow.com/questions/80020266/how-to-allow-another-directory-path-for-an-existing-docker-sbx-sandbox"
+  },
+  {
+    "title": "How does this code pass the tests? I hate AI, because it can&#39;t answer this question",
+    "score": -5,
+    "views": 240,
+    "answers": 1,
+    "tags": [
+      "java",
+      "recursion"
+    ],
+    "link": "https://stackoverflow.com/questions/80020238/how-does-this-code-pass-the-tests-i-hate-ai-because-it-cant-answer-this-quest"
+  },
+  {
+    "title": "The exact definition of &#39;relatively simple polygon&#39;",
+    "score": -3,
+    "views": 53,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "cgal"
+    ],
+    "link": "https://stackoverflow.com/questions/80020262/the-exact-definition-of-relatively-simple-polygon"
+  },
+  {
+    "title": "The command to globally uninstall &quot;bw&quot; from npm doesn&#39;t work",
+    "score": -5,
+    "views": 69,
+    "answers": 0,
+    "tags": [
+      "bash",
+      "npm"
+    ],
+    "link": "https://stackoverflow.com/questions/80020263/the-command-to-globally-uninstall-bw-from-npm-doesnt-work"
+  },
+  {
+    "title": "how to use the middleware.ts in next.js or I want to separate the seller portal from customer facing",
+    "score": -6,
+    "views": 131,
+    "answers": 0,
+    "tags": [
+      "advice"
+    ],
+    "link": "https://stackoverflow.com/questions/80020240/how-to-use-the-middleware-ts-in-next-js-or-i-want-to-separate-the-seller-portal"
+  },
+  {
+    "title": "I am not able to get this functions, please help explaining it",
+    "score": -15,
+    "views": 203,
+    "answers": 0,
+    "tags": [
+      "javascript"
+    ],
+    "link": "https://stackoverflow.com/questions/80020212/i-am-not-able-to-get-this-functions-please-help-explaining-it"
+  },
+  {
+    "title": "VdoCipher Android TV playback returns 2133 “Security checks failed”",
+    "score": 0,
+    "views": 67,
+    "answers": 0,
+    "tags": [
+      "android-tv"
+    ],
+    "link": "https://stackoverflow.com/questions/80020236/vdocipher-android-tv-playback-returns-2133-security-checks-failed"
+  },
+  {
+    "title": "Best practices for handling large screens / foldables in iOS WKWebView mobile-only apps (App Store Review compliance)",
+    "score": -3,
+    "views": 64,
+    "answers": 0,
+    "tags": [
+      "best-practices",
+      "css",
+      "ios",
+      "responsive-design",
+      "wkwebview"
+    ],
+    "link": "https://stackoverflow.com/questions/80020232/best-practices-for-handling-large-screens-foldables-in-ios-wkwebview-mobile-on"
+  },
+  {
+    "title": "Email OTP Style",
+    "score": -4,
+    "views": 104,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "html",
+      "css"
+    ],
+    "link": "https://stackoverflow.com/questions/80020205/email-otp-style"
+  },
+  {
+    "title": "Why does a pre-epoch ISO timestamp become positive at microsecond precision?",
+    "score": 3,
+    "views": 69,
+    "answers": 1,
+    "tags": [
+      "timestamp",
+      "precision",
+      "apache-iotdb",
+      "treemodel"
+    ],
+    "link": "https://stackoverflow.com/questions/80020202/why-does-a-pre-epoch-iso-timestamp-become-positive-at-microsecond-precision"
+  },
+  {
+    "title": "Why does scanning primary-key ranges return fewer rows than expected in Milvus 2.5.6?",
+    "score": 1,
+    "views": 84,
+    "answers": 0,
+    "tags": [
+      "python",
+      "database",
+      "primary-key",
+      "vector-database",
+      "milvus"
+    ],
+    "link": "https://stackoverflow.com/questions/80020201/why-does-scanning-primary-key-ranges-return-fewer-rows-than-expected-in-milvus-2"
+  },
+  {
+    "title": "Valid syntax on Windows, invalid syntax on Linux Mint",
+    "score": -4,
+    "views": 248,
+    "answers": 1,
+    "tags": [
+      "python",
+      "syntax-error"
+    ],
+    "link": "https://stackoverflow.com/questions/80020196/valid-syntax-on-windows-invalid-syntax-on-linux-mint"
+  },
+  {
+    "title": "Cancel Navigation Intent Not Working in Background / Locked Phone State",
+    "score": -3,
+    "views": 46,
+    "answers": 0,
+    "tags": [
+      "android",
+      "google-maps",
+      "android-background"
+    ],
+    "link": "https://stackoverflow.com/questions/80020230/cancel-navigation-intent-not-working-in-background-locked-phone-state"
+  }
+]
