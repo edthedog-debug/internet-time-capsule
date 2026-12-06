@@ -1,0 +1,242 @@
+[
+  {
+    "title": "How do I fix this triangle?",
+    "score": 1,
+    "views": 63,
+    "answers": 2,
+    "tags": [
+      "c#",
+      "math",
+      "rotation",
+      "vertices",
+      "raylib"
+    ],
+    "link": "https://stackoverflow.com/questions/80020504/how-do-i-fix-this-triangle"
+  },
+  {
+    "title": "How do I mitigate &quot;Got packet bigger than &#39;max_allowed_packet&#39; bytes&quot; in MySQL",
+    "score": 1,
+    "views": 33,
+    "answers": 1,
+    "tags": [
+      "mysql"
+    ],
+    "link": "https://stackoverflow.com/questions/80020502/how-do-i-mitigate-got-packet-bigger-than-max-allowed-packet-bytes-in-mysql"
+  },
+  {
+    "title": "update sort order by drag and drop not get web slower",
+    "score": -1,
+    "views": 27,
+    "answers": 0,
+    "tags": [
+      "express",
+      "next.js"
+    ],
+    "link": "https://stackoverflow.com/questions/80020496/update-sort-order-by-drag-and-drop-not-get-web-slower"
+  },
+  {
+    "title": "Does apple store search have a bug in exact name match?",
+    "score": -2,
+    "views": 39,
+    "answers": 0,
+    "tags": [
+      "ios",
+      "macos",
+      "search"
+    ],
+    "link": "https://stackoverflow.com/questions/80020495/does-apple-store-search-have-a-bug-in-exact-name-match"
+  },
+  {
+    "title": "How can a C program read a user&#39;s last login time on Debian 13 (trixie), where lastlog is no longer shipped?",
+    "score": 0,
+    "views": 82,
+    "answers": 0,
+    "tags": [
+      "c",
+      "linux",
+      "debian"
+    ],
+    "link": "https://stackoverflow.com/questions/80020492/how-can-a-c-program-read-a-users-last-login-time-on-debian-13-trixie-where-l"
+  },
+  {
+    "title": "Invalid threads when calling join method",
+    "score": 1,
+    "views": 96,
+    "answers": 1,
+    "tags": [
+      "c++",
+      "multithreading"
+    ],
+    "link": "https://stackoverflow.com/questions/80020466/invalid-threads-when-calling-join-method"
+  },
+  {
+    "title": "UIAccess not enabled when UAC is enabled",
+    "score": 0,
+    "views": 49,
+    "answers": 1,
+    "tags": [
+      "c++",
+      "uac"
+    ],
+    "link": "https://stackoverflow.com/questions/80020488/uiaccess-not-enabled-when-uac-is-enabled"
+  },
+  {
+    "title": "How can i optimize this bubble sort?",
+    "score": -1,
+    "views": 172,
+    "answers": 2,
+    "tags": [
+      "assembly",
+      "x86-64",
+      "nasm",
+      "bubble-sort",
+      "micro-optimization"
+    ],
+    "link": "https://stackoverflow.com/questions/80020474/how-can-i-optimize-this-bubble-sort"
+  },
+  {
+    "title": "Why does Python 3.7+ treat a module as a function in this specific case?",
+    "score": 4,
+    "views": 229,
+    "answers": 2,
+    "tags": [
+      "python"
+    ],
+    "link": "https://stackoverflow.com/questions/80020441/why-does-python-3-7-treat-a-module-as-a-function-in-this-specific-case"
+  },
+  {
+    "title": "Passing string from configue/makefile to include directive",
+    "score": 0,
+    "views": 96,
+    "answers": 1,
+    "tags": [
+      "c++",
+      "autotools"
+    ],
+    "link": "https://stackoverflow.com/questions/80020467/passing-string-from-configue-makefile-to-include-directive"
+  },
+  {
+    "title": "GAS scripts not being recognized by button in Google Sheets",
+    "score": -2,
+    "views": 40,
+    "answers": 1,
+    "tags": [
+      "google-sheets",
+      "google-apps-script",
+      "button"
+    ],
+    "link": "https://stackoverflow.com/questions/80020471/gas-scripts-not-being-recognized-by-button-in-google-sheets"
+  },
+  {
+    "title": "Execvp call gcc memory leak",
+    "score": 8,
+    "views": 227,
+    "answers": 2,
+    "tags": [
+      "c",
+      "gcc",
+      "memory-leaks",
+      "fork",
+      "execvp"
+    ],
+    "link": "https://stackoverflow.com/questions/80020409/execvp-call-gcc-memory-leak"
+  },
+  {
+    "title": "More performant algorithm to find the distance between land and water on a list of lists in python",
+    "score": 3,
+    "views": 248,
+    "answers": 2,
+    "tags": [
+      "python",
+      "algorithm"
+    ],
+    "link": "https://stackoverflow.com/questions/80020399/more-performant-algorithm-to-find-the-distance-between-land-and-water-on-a-list"
+  },
+  {
+    "title": "Convert ARM64 assembly to C",
+    "score": -6,
+    "views": 133,
+    "answers": 0,
+    "tags": [
+      "tooling-recommendation",
+      "c++",
+      "c",
+      "arm64",
+      "decompiler"
+    ],
+    "link": "https://stackoverflow.com/questions/80020461/convert-arm64-assembly-to-c"
+  },
+  {
+    "title": "Why assert_never() raises but assert_type() doesn&#39;t",
+    "score": 3,
+    "views": 175,
+    "answers": 2,
+    "tags": [
+      "python",
+      "python-typing"
+    ],
+    "link": "https://stackoverflow.com/questions/80020376/why-assert-never-raises-but-assert-type-doesnt"
+  },
+  {
+    "title": "&quot;Apologies, you do not have permission to view drafts.&quot;",
+    "score": -10,
+    "views": 80,
+    "answers": 0,
+    "tags": [
+      "wordpress",
+      "elementor"
+    ],
+    "link": "https://stackoverflow.com/questions/80020468/apologies-you-do-not-have-permission-to-view-drafts"
+  },
+  {
+    "title": "I am using TagLib with C++ and every single file has an empty/no image embedded?",
+    "score": -2,
+    "views": 70,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "image",
+      "file",
+      "taglib"
+    ],
+    "link": "https://stackoverflow.com/questions/80020458/i-am-using-taglib-with-c-and-every-single-file-has-an-empty-no-image-embedded"
+  },
+  {
+    "title": "Constants in C++ in 26",
+    "score": -4,
+    "views": 164,
+    "answers": 4,
+    "tags": [
+      "best-practices",
+      "c++",
+      "c++26"
+    ],
+    "link": "https://stackoverflow.com/questions/80020417/constants-in-c-in-26"
+  },
+  {
+    "title": "Python/Qt OK button for multiline input w/no mouse",
+    "score": -5,
+    "views": 88,
+    "answers": 1,
+    "tags": [
+      "advice",
+      "qt",
+      "pyqt"
+    ],
+    "link": "https://stackoverflow.com/questions/80020453/python-qt-ok-button-for-multiline-input-w-no-mouse"
+  },
+  {
+    "title": "Python Rich library: cannot access local variable &#39;table&#39; where it is not associated with a value",
+    "score": 0,
+    "views": 282,
+    "answers": 1,
+    "tags": [
+      "python",
+      "scope",
+      "global-variables",
+      "local-variables",
+      "rich"
+    ],
+    "link": "https://stackoverflow.com/questions/80020392/python-rich-library-cannot-access-local-variable-table-where-it-is-not-associ"
+  }
+]
