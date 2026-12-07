@@ -1,0 +1,26 @@
+[
+  {
+    "home": "Everton",
+    "away": "Fulham",
+    "home_score": "2",
+    "away_score": "2",
+    "status": "STATUS_FULL_TIME",
+    "date": "2026-12-06T14:00Z"
+  },
+  {
+    "home": "Newcastle United",
+    "away": "Sunderland",
+    "home_score": "0",
+    "away_score": "1",
+    "status": "STATUS_FULL_TIME",
+    "date": "2026-12-06T14:00Z"
+  },
+  {
+    "home": "Tottenham Hotspur",
+    "away": "Arsenal",
+    "home_score": "1",
+    "away_score": "1",
+    "status": "STATUS_FULL_TIME",
+    "date": "2026-12-06T16:30Z"
+  }
+]
