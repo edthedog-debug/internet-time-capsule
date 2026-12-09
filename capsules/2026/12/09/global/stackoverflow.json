@@ -1,0 +1,243 @@
+[
+  {
+    "title": "Why does `pd.col(&quot;date&quot;).max() - pd.col(&quot;date&quot;)` return `NotImplemented` in `DataFrame.assign()`?",
+    "score": 2,
+    "views": 121,
+    "answers": 1,
+    "tags": [
+      "python",
+      "pandas"
+    ],
+    "link": "https://stackoverflow.com/questions/80021063/why-does-pd-coldate-max-pd-coldate-return-notimplemented-in-dat"
+  },
+  {
+    "title": "if idf=log(5/5) = 0, in this case can we evaluate the score of this chunk based on its TF(t,d)",
+    "score": -2,
+    "views": 42,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "search-engine",
+      "rag"
+    ],
+    "link": "https://stackoverflow.com/questions/80021069/if-idf-log5-5-0-in-this-case-can-we-evaluate-the-score-of-this-chunk-based"
+  },
+  {
+    "title": "Fossil equivalent to git reset --hard HEAD~1",
+    "score": 0,
+    "views": 30,
+    "answers": 0,
+    "tags": [
+      "fossil"
+    ],
+    "link": "https://stackoverflow.com/questions/80021073/fossil-equivalent-to-git-reset-hard-head1"
+  },
+  {
+    "title": "Why does a left join to customer attributes duplicate orders and inflate the total amount?",
+    "score": 0,
+    "views": 33,
+    "answers": 0,
+    "tags": [
+      "join",
+      "left-join",
+      "dolphindb"
+    ],
+    "link": "https://stackoverflow.com/questions/80021075/why-does-a-left-join-to-customer-attributes-duplicate-orders-and-inflate-the-tot"
+  },
+  {
+    "title": "NestJS Oracle Query Returns Fewer Records Than Expected When Using Multiple Join",
+    "score": 0,
+    "views": 25,
+    "answers": 0,
+    "tags": [
+      "node.js",
+      "oracle-database"
+    ],
+    "link": "https://stackoverflow.com/questions/80021071/nestjs-oracle-query-returns-fewer-records-than-expected-when-using-multiple-join"
+  },
+  {
+    "title": "Why does a tree-model - 1mo cutoff stop one day before the 30-day cutoff?",
+    "score": 0,
+    "views": 94,
+    "answers": 0,
+    "tags": [
+      "time-series",
+      "apache-iotdb",
+      "treemodel"
+    ],
+    "link": "https://stackoverflow.com/questions/80021059/why-does-a-tree-model-1mo-cutoff-stop-one-day-before-the-30-day-cutoff"
+  },
+  {
+    "title": "SSMA Extension Pack for Oracle not compatible with ODBC 18",
+    "score": -1,
+    "views": 51,
+    "answers": 0,
+    "tags": [
+      "sql-server",
+      "ssl-certificate",
+      "odbc",
+      "database-migration",
+      "sql-server-2019"
+    ],
+    "link": "https://stackoverflow.com/questions/80021056/ssma-extension-pack-for-oracle-not-compatible-with-odbc-18"
+  },
+  {
+    "title": "Off coding : nlohmann library not found. are there ways to serialize/deserialize JSON text without nlohmann json",
+    "score": -4,
+    "views": 87,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "json",
+      "visual-studio"
+    ],
+    "link": "https://stackoverflow.com/questions/80021054/off-coding-nlohmann-library-not-found-are-there-ways-to-serialize-deserialize"
+  },
+  {
+    "title": "How should I send high-volume email from Salesforce beyond the daily limits while keeping activity on records?",
+    "score": -4,
+    "views": 38,
+    "answers": 0,
+    "tags": [
+      "tooling-recommendation",
+      "salesforce",
+      "salesforce-marketing-cloud"
+    ],
+    "link": "https://stackoverflow.com/questions/80021055/how-should-i-send-high-volume-email-from-salesforce-beyond-the-daily-limits-whil"
+  },
+  {
+    "title": "What is the preferred way to write a case-based assignment?",
+    "score": 0,
+    "views": 146,
+    "answers": 3,
+    "tags": [
+      "best-practices",
+      "python"
+    ],
+    "link": "https://stackoverflow.com/questions/80021036/what-is-the-preferred-way-to-write-a-case-based-assignment"
+  },
+  {
+    "title": "Tips on optimizing point slope functions on contour points",
+    "score": 0,
+    "views": 107,
+    "answers": 0,
+    "tags": [
+      "best-practices",
+      "python",
+      "image",
+      "opencv",
+      "image-processing"
+    ],
+    "link": "https://stackoverflow.com/questions/80021043/tips-on-optimizing-point-slope-functions-on-contour-points"
+  },
+  {
+    "title": "Why does a calibration reading change when I cast it to INT32?",
+    "score": -1,
+    "views": 41,
+    "answers": 0,
+    "tags": [
+      "time-series",
+      "apache-iotdb",
+      "tablemodel"
+    ],
+    "link": "https://stackoverflow.com/questions/80021042/why-does-a-calibration-reading-change-when-i-cast-it-to-int32"
+  },
+  {
+    "title": "ZSHRC resourcing hangs when containing &#39;antigen theme xxx&#39;",
+    "score": -1,
+    "views": 1007,
+    "answers": 0,
+    "tags": [
+      "shell",
+      "themes",
+      "oh-my-zsh",
+      "zshrc"
+    ],
+    "link": "https://stackoverflow.com/questions/80021025/zshrc-resourcing-hangs-when-containing-antigen-theme-xxx"
+  },
+  {
+    "title": "Need to fix error &quot;System.Drawing.Common is not supported on this platform&quot; when migrating from .NET Framework to .NET Core",
+    "score": -1,
+    "views": 116,
+    "answers": 1,
+    "tags": [
+      "c#",
+      ".net-core",
+      ".net-8.0"
+    ],
+    "link": "https://stackoverflow.com/questions/80021002/need-to-fix-error-system-drawing-common-is-not-supported-on-this-platform-when"
+  },
+  {
+    "title": "Why does a correlated scalar subquery run 10,000 times for just 10 distinct keys in PolarDB for PostgreSQL 18?",
+    "score": 0,
+    "views": 77,
+    "answers": 0,
+    "tags": [
+      "postgresql",
+      "polardb"
+    ],
+    "link": "https://stackoverflow.com/questions/80021034/why-does-a-correlated-scalar-subquery-run-10-000-times-for-just-10-distinct-keys"
+  },
+  {
+    "title": "Replace ISBN with ISBN + link in HTML files",
+    "score": -2,
+    "views": 99,
+    "answers": 2,
+    "tags": [
+      "arrays",
+      "regex",
+      "string",
+      "perl",
+      "isbn"
+    ],
+    "link": "https://stackoverflow.com/questions/80021021/replace-isbn-with-isbn-link-in-html-files"
+  },
+  {
+    "title": "Why is my mmap() call giving me a &quot;Bad file descriptor&quot; error?",
+    "score": 6,
+    "views": 279,
+    "answers": 1,
+    "tags": [
+      "c",
+      "linux"
+    ],
+    "link": "https://stackoverflow.com/questions/80020884/why-is-my-mmap-call-giving-me-a-bad-file-descriptor-error"
+  },
+  {
+    "title": "Why `lazy from ... import` returns non-lazy names when done after an eager import?",
+    "score": 0,
+    "views": 103,
+    "answers": 1,
+    "tags": [
+      "python",
+      "python-import",
+      "lazy-loading",
+      "python-3.15"
+    ],
+    "link": "https://stackoverflow.com/questions/80020978/why-lazy-from-import-returns-non-lazy-names-when-done-after-an-eager-impor"
+  },
+  {
+    "title": "curve_fit() arguments explanation",
+    "score": -8,
+    "views": 76,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "python",
+      "scipy",
+      "curve-fitting"
+    ],
+    "link": "https://stackoverflow.com/questions/80021024/curve-fit-arguments-explanation"
+  },
+  {
+    "title": "How to display running time of each test file",
+    "score": 1,
+    "views": 60,
+    "answers": 2,
+    "tags": [
+      "sbt",
+      "scalatest"
+    ],
+    "link": "https://stackoverflow.com/questions/80020974/how-to-display-running-time-of-each-test-file"
+  }
+]
