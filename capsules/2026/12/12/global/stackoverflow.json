@@ -1,0 +1,238 @@
+[
+  {
+    "title": "After the first element, other elements get put twice in the array (using fgets() and sscanf())",
+    "score": 0,
+    "views": 19,
+    "answers": 0,
+    "tags": [
+      "c",
+      "scanf",
+      "fgets"
+    ],
+    "link": "https://stackoverflow.com/questions/80022702/after-the-first-element-other-elements-get-put-twice-in-the-array-using-fgets"
+  },
+  {
+    "title": "PyQt6 QFileDialog is very laggy on linux",
+    "score": 0,
+    "views": 49,
+    "answers": 0,
+    "tags": [
+      "python",
+      "pyqt6",
+      "kde-plasma",
+      "python-3.11"
+    ],
+    "link": "https://stackoverflow.com/questions/80022696/pyqt6-qfiledialog-is-very-laggy-on-linux"
+  },
+  {
+    "title": "How can I facilitate opt-in dependencies in my Node.js project?",
+    "score": 0,
+    "views": 27,
+    "answers": 0,
+    "tags": [
+      "node.js",
+      "npm"
+    ],
+    "link": "https://stackoverflow.com/questions/80022695/how-can-i-facilitate-opt-in-dependencies-in-my-node-js-project"
+  },
+  {
+    "title": "How to calculate image breakpoint in CSS or JavaScript?",
+    "score": 2,
+    "views": 92,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "html",
+      "css",
+      "responsive-design"
+    ],
+    "link": "https://stackoverflow.com/questions/80022671/how-to-calculate-image-breakpoint-in-css-or-javascript"
+  },
+  {
+    "title": "How to properly implement interruptible waits and sleeps in an OS kernel?",
+    "score": 3,
+    "views": 48,
+    "answers": 0,
+    "tags": [
+      "operating-system",
+      "scheduler",
+      "scheduling",
+      "osdev"
+    ],
+    "link": "https://stackoverflow.com/questions/80022685/how-to-properly-implement-interruptible-waits-and-sleeps-in-an-os-kernel"
+  },
+  {
+    "title": "How do I run libreoffice on a 1366x768 display",
+    "score": -4,
+    "views": 47,
+    "answers": 0,
+    "tags": [
+      "libreoffice"
+    ],
+    "link": "https://stackoverflow.com/questions/80022681/how-do-i-run-libreoffice-on-a-1366x768-display"
+  },
+  {
+    "title": "firejail can&#39;t clone when run from PHP",
+    "score": 1,
+    "views": 44,
+    "answers": 0,
+    "tags": [
+      "php",
+      "linux"
+    ],
+    "link": "https://stackoverflow.com/questions/80022682/firejail-cant-clone-when-run-from-php"
+  },
+  {
+    "title": "Passing arguments through objects",
+    "score": -2,
+    "views": 59,
+    "answers": 0,
+    "tags": [
+      "python",
+      "oop"
+    ],
+    "link": "https://stackoverflow.com/questions/80022676/passing-arguments-through-objects"
+  },
+  {
+    "title": "Flutter SDK fails to initialize on Windows 11 due to Windows Device Guard blocking Dart",
+    "score": -8,
+    "views": 54,
+    "answers": 0,
+    "tags": [
+      "flutter",
+      "dart",
+      "installation",
+      "sdk",
+      "windows-11"
+    ],
+    "link": "https://stackoverflow.com/questions/80022666/flutter-sdk-fails-to-initialize-on-windows-11-due-to-windows-device-guard-blocki"
+  },
+  {
+    "title": "How to download m3u8 but Missing Key-Pair-Id query parameter or cookie value",
+    "score": -6,
+    "views": 48,
+    "answers": 0,
+    "tags": [
+      "m3u8"
+    ],
+    "link": "https://stackoverflow.com/questions/80022667/how-to-download-m3u8-but-missing-key-pair-id-query-parameter-or-cookie-value"
+  },
+  {
+    "title": "How to design a flex/grid layout with aligned and content fitting columns?",
+    "score": 3,
+    "views": 277,
+    "answers": 1,
+    "tags": [
+      "html",
+      "css",
+      "flexbox",
+      "css-grid"
+    ],
+    "link": "https://stackoverflow.com/questions/80022654/how-to-design-a-flex-grid-layout-with-aligned-and-content-fitting-columns"
+  },
+  {
+    "title": "Count consecutive values in a row, streak not broken by missing values",
+    "score": 6,
+    "views": 159,
+    "answers": 3,
+    "tags": [
+      "r",
+      "na"
+    ],
+    "link": "https://stackoverflow.com/questions/80022608/count-consecutive-values-in-a-row-streak-not-broken-by-missing-values"
+  },
+  {
+    "title": "Remove - only within captured group of complete ISBN 10 or 13",
+    "score": 0,
+    "views": 89,
+    "answers": 2,
+    "tags": [
+      "regex",
+      "perl",
+      "isbn"
+    ],
+    "link": "https://stackoverflow.com/questions/80022646/remove-only-within-captured-group-of-complete-isbn-10-or-13"
+  },
+  {
+    "title": "How to code my recreation of Conway&#39;s Game of Life in LIBGDX to check its neighbours and apply the rules?",
+    "score": -2,
+    "views": 89,
+    "answers": 0,
+    "tags": [
+      "java",
+      "arrays",
+      "libgdx",
+      "conways-game-of-life"
+    ],
+    "link": "https://stackoverflow.com/questions/80022645/how-to-code-my-recreation-of-conways-game-of-life-in-libgdx-to-check-its-neighb"
+  },
+  {
+    "title": "How to check if the nth row of pixels in a Picture is transparent?",
+    "score": 4,
+    "views": 104,
+    "answers": 3,
+    "tags": [
+      "haskell",
+      "bitmap",
+      "rendering",
+      "gloss",
+      "juicy-pixels"
+    ],
+    "link": "https://stackoverflow.com/questions/80022607/how-to-check-if-the-nth-row-of-pixels-in-a-picture-is-transparent"
+  },
+  {
+    "title": "UK VISA RULES 2027 January Implementation",
+    "score": -9,
+    "views": 101,
+    "answers": 0,
+    "tags": [
+      "advice"
+    ],
+    "link": "https://stackoverflow.com/questions/80022639/uk-visa-rules-2027-january-implementation"
+  },
+  {
+    "title": "How to use 2d arrays to draw shapes in libgdx?",
+    "score": -5,
+    "views": 135,
+    "answers": 1,
+    "tags": [
+      "java",
+      "arrays",
+      "libgdx"
+    ],
+    "link": "https://stackoverflow.com/questions/80022621/how-to-use-2d-arrays-to-draw-shapes-in-libgdx"
+  },
+  {
+    "title": "Deleting the literal gateway.* route also removes sibling routes",
+    "score": 1,
+    "views": 49,
+    "answers": 1,
+    "tags": [
+      "apache-iotdb",
+      "tablemodel"
+    ],
+    "link": "https://stackoverflow.com/questions/80022642/deleting-the-literal-gateway-route-also-removes-sibling-routes"
+  },
+  {
+    "title": "What are the difference between wcstok and wcscspn for scanning a sentence in C?",
+    "score": 7,
+    "views": 247,
+    "answers": 2,
+    "tags": [
+      "c",
+      "c-strings"
+    ],
+    "link": "https://stackoverflow.com/questions/80022405/what-are-the-difference-between-wcstok-and-wcscspn-for-scanning-a-sentence-in-c"
+  },
+  {
+    "title": "Windows Ribbon Framework (IUIFramework): combo box ItemsSource collection rejected with E_NOINTERFACE",
+    "score": 2,
+    "views": 80,
+    "answers": 1,
+    "tags": [
+      "c++",
+      "windows"
+    ],
+    "link": "https://stackoverflow.com/questions/80022571/windows-ribbon-framework-iuiframework-combo-box-itemssource-collection-reject"
+  }
+]
