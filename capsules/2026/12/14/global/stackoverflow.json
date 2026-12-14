@@ -1,0 +1,242 @@
+[
+  {
+    "title": "How to reliably map pinned annotation coordinates across responsive viewports?",
+    "score": -3,
+    "views": 52,
+    "answers": 0,
+    "tags": [
+      "javascript",
+      "dom",
+      "web-applications",
+      "css-selectors",
+      "browser-extension"
+    ],
+    "link": "https://stackoverflow.com/questions/80022962/how-to-reliably-map-pinned-annotation-coordinates-across-responsive-viewports"
+  },
+  {
+    "title": "Import Contacts framework fails for macOS App when in Xcode Workspace",
+    "score": 0,
+    "views": 28,
+    "answers": 0,
+    "tags": [
+      "swift",
+      "xcode",
+      "macos",
+      "contacts-framework"
+    ],
+    "link": "https://stackoverflow.com/questions/80022957/import-contacts-framework-fails-for-macos-app-when-in-xcode-workspace"
+  },
+  {
+    "title": "Recommdendations regarding using the most efficient version of C++",
+    "score": -4,
+    "views": 55,
+    "answers": 0,
+    "tags": [
+      "best-practices"
+    ],
+    "link": "https://stackoverflow.com/questions/80022953/recommdendations-regarding-using-the-most-efficient-version-of-c"
+  },
+  {
+    "title": "Is there any legitimate way to obtain free code-signing certificates for desktop applications across Windows, macOS and Linux?",
+    "score": -3,
+    "views": 51,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "javascript",
+      "electron",
+      "electron-builder",
+      "ca"
+    ],
+    "link": "https://stackoverflow.com/questions/80022954/is-there-any-legitimate-way-to-obtain-free-code-signing-certificates-for-desktop"
+  },
+  {
+    "title": "Does new_menu() support windows?",
+    "score": -1,
+    "views": 49,
+    "answers": 0,
+    "tags": [
+      "c",
+      "linux",
+      "ncurses"
+    ],
+    "link": "https://stackoverflow.com/questions/80022949/does-new-menu-support-windows"
+  },
+  {
+    "title": "Burp Suite - [Guice/MissingConstructor]",
+    "score": -4,
+    "views": 34,
+    "answers": 0,
+    "tags": [
+      "security",
+      "burp"
+    ],
+    "link": "https://stackoverflow.com/questions/80022956/burp-suite-guice-missingconstructor"
+  },
+  {
+    "title": "3d Solid in C# tooling advice",
+    "score": -3,
+    "views": 95,
+    "answers": 0,
+    "tags": [
+      "tooling-recommendation",
+      "3d",
+      "solid"
+    ],
+    "link": "https://stackoverflow.com/questions/80022923/3d-solid-in-c-tooling-advice"
+  },
+  {
+    "title": "Multi-tenant Rails + PostgreSQL: Separate template tables vs. reusing tenant master tables (is_template / organization_id = NULL)?",
+    "score": -7,
+    "views": 80,
+    "answers": 1,
+    "tags": [
+      "best-practices",
+      "ruby-on-rails",
+      "postgresql",
+      "activerecord",
+      "ruby-on-rails-5"
+    ],
+    "link": "https://stackoverflow.com/questions/80022927/multi-tenant-rails-postgresql-separate-template-tables-vs-reusing-tenant-mas"
+  },
+  {
+    "title": "Unable to access framework assets from the app",
+    "score": 0,
+    "views": 60,
+    "answers": 0,
+    "tags": [
+      "ios",
+      "swift",
+      "xcode",
+      "frameworks",
+      "assets"
+    ],
+    "link": "https://stackoverflow.com/questions/80022932/unable-to-access-framework-assets-from-the-app"
+  },
+  {
+    "title": "Does Google Cloud Datastream execute TABLESAMPLE queries during SQL Server CDC?",
+    "score": 0,
+    "views": 121,
+    "answers": 0,
+    "tags": [
+      "google-cloud-platform",
+      "google-bigquery",
+      "change-data-capture",
+      "google-datastream"
+    ],
+    "link": "https://stackoverflow.com/questions/80022913/does-google-cloud-datastream-execute-tablesample-queries-during-sql-server-cdc"
+  },
+  {
+    "title": "Libcurl callback compatible with redirections",
+    "score": 4,
+    "views": 142,
+    "answers": 3,
+    "tags": [
+      "c",
+      "libcurl"
+    ],
+    "link": "https://stackoverflow.com/questions/80022885/libcurl-callback-compatible-with-redirections"
+  },
+  {
+    "title": "Airflow Bug in version 3.3.2",
+    "score": -6,
+    "views": 50,
+    "answers": 0,
+    "tags": [
+      "airflow"
+    ],
+    "link": "https://stackoverflow.com/questions/80022922/airflow-bug-in-version-3-3-2"
+  },
+  {
+    "title": "COUNT_TIME(*) keeps counting a timestamp after its aligned sensor is deleted",
+    "score": 3,
+    "views": 81,
+    "answers": 1,
+    "tags": [
+      "apache-iotdb",
+      "treemodel"
+    ],
+    "link": "https://stackoverflow.com/questions/80022889/count-time-keeps-counting-a-timestamp-after-its-aligned-sensor-is-deleted"
+  },
+  {
+    "title": "Guidance Required: Direct Database-Level Migration from Keycloak to WSO2 Identity Server 7.3.0 Using SQL Scripts",
+    "score": -6,
+    "views": 101,
+    "answers": 0,
+    "tags": [
+      "postgresql",
+      "wso2",
+      "migration",
+      "keycloak"
+    ],
+    "link": "https://stackoverflow.com/questions/80022916/guidance-required-direct-database-level-migration-from-keycloak-to-wso2-identit"
+  },
+  {
+    "title": "How can I forward-fill NULL temperatures per device without using another device&#39;s readings?",
+    "score": 1,
+    "views": 73,
+    "answers": 1,
+    "tags": [
+      "sql",
+      "time-series",
+      "dolphindb"
+    ],
+    "link": "https://stackoverflow.com/questions/80022900/how-can-i-forward-fill-null-temperatures-per-device-without-using-another-device"
+  },
+  {
+    "title": "Swap attribute without using temporary variable, where attribute name is dynamic",
+    "score": 7,
+    "views": 249,
+    "answers": 2,
+    "tags": [
+      "python",
+      "attributes"
+    ],
+    "link": "https://stackoverflow.com/questions/80022880/swap-attribute-without-using-temporary-variable-where-attribute-name-is-dynamic"
+  },
+  {
+    "title": "How to get live location of a user",
+    "score": -3,
+    "views": 257,
+    "answers": 0,
+    "tags": [
+      "python"
+    ],
+    "link": "https://stackoverflow.com/questions/80022890/how-to-get-live-location-of-a-user"
+  },
+  {
+    "title": "Can anyone tell me why isn&#39;t my code working?",
+    "score": -5,
+    "views": 232,
+    "answers": 0,
+    "tags": [
+      "python",
+      "web-scraping"
+    ],
+    "link": "https://stackoverflow.com/questions/80022853/can-anyone-tell-me-why-isnt-my-code-working"
+  },
+  {
+    "title": "How can I move a CharacterBody3D in the direction that it&#39;s facing (including upwards)? (Godot .NET 4.8)",
+    "score": 2,
+    "views": 92,
+    "answers": 1,
+    "tags": [
+      "c#",
+      "3d",
+      "godot",
+      "godot4"
+    ],
+    "link": "https://stackoverflow.com/questions/80022882/how-can-i-move-a-characterbody3d-in-the-direction-that-its-facing-including-up"
+  },
+  {
+    "title": "PHP mysqli prepared statement yields a result in one script file but not in another",
+    "score": 1,
+    "views": 75,
+    "answers": 0,
+    "tags": [
+      "php",
+      "mysqli"
+    ],
+    "link": "https://stackoverflow.com/questions/80022875/php-mysqli-prepared-statement-yields-a-result-in-one-script-file-but-not-in-anot"
+  }
+]
