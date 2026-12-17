@@ -1,0 +1,240 @@
+[
+  {
+    "title": "Unable to Extract Text Under &lt;div&gt;",
+    "score": 1,
+    "views": 33,
+    "answers": 1,
+    "tags": [
+      "python",
+      "html",
+      "web-scraping",
+      "gazpacho"
+    ],
+    "link": "https://stackoverflow.com/questions/80023471/unable-to-extract-text-under-div"
+  },
+  {
+    "title": "How to add a Rust GPUI datatable to a gridlayout?",
+    "score": 0,
+    "views": 28,
+    "answers": 0,
+    "tags": [
+      "rust",
+      "gpui"
+    ],
+    "link": "https://stackoverflow.com/questions/80023470/how-to-add-a-rust-gpui-datatable-to-a-gridlayout"
+  },
+  {
+    "title": "Error retrieving sql_variant value in SQL Server",
+    "score": -3,
+    "views": 28,
+    "answers": 0,
+    "tags": [
+      "sql-server",
+      "odbc"
+    ],
+    "link": "https://stackoverflow.com/questions/80023467/error-retrieving-sql-variant-value-in-sql-server"
+  },
+  {
+    "title": "How do l register in a site that has already closed",
+    "score": -6,
+    "views": 70,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "google-apps-script",
+      "google-workspace"
+    ],
+    "link": "https://stackoverflow.com/questions/80023458/how-do-l-register-in-a-site-that-has-already-closed"
+  },
+  {
+    "title": "How do I actually use ucontext_t in linux?",
+    "score": 0,
+    "views": 51,
+    "answers": 0,
+    "tags": [
+      "c",
+      "coroutine",
+      "ucontext"
+    ],
+    "link": "https://stackoverflow.com/questions/80023457/how-do-i-actually-use-ucontext-t-in-linux"
+  },
+  {
+    "title": "Correctly tag rows, cols in JavaScript and CSS grid",
+    "score": -3,
+    "views": 49,
+    "answers": 0,
+    "tags": [
+      "javascript",
+      "css"
+    ],
+    "link": "https://stackoverflow.com/questions/80023452/correctly-tag-rows-cols-in-javascript-and-css-grid"
+  },
+  {
+    "title": "Single monolith vs. modular monolithic backend with 3 separate frontends to reduce server costs?",
+    "score": -4,
+    "views": 45,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "architecture"
+    ],
+    "link": "https://stackoverflow.com/questions/80023455/single-monolith-vs-modular-monolithic-backend-with-3-separate-frontends-to-redu"
+  },
+  {
+    "title": "C re-linking and recompiling project",
+    "score": 0,
+    "views": 41,
+    "answers": 0,
+    "tags": [
+      "c",
+      "emulation",
+      "reverse-engineering"
+    ],
+    "link": "https://stackoverflow.com/questions/80023450/c-re-linking-and-recompiling-project"
+  },
+  {
+    "title": "How to reliably fetch all incoming Microsoft 365 mailbox emails without missing any (including body and attachments)?",
+    "score": -6,
+    "views": 49,
+    "answers": 0,
+    "tags": [
+      "java",
+      "spring",
+      "spring-boot",
+      "microservices",
+      "spring-kafka"
+    ],
+    "link": "https://stackoverflow.com/questions/80023451/how-to-reliably-fetch-all-incoming-microsoft-365-mailbox-emails-without-missing"
+  },
+  {
+    "title": "Proper syntax for AC_DEFINE_UNQUOTED",
+    "score": 0,
+    "views": 96,
+    "answers": 1,
+    "tags": [
+      "autotools"
+    ],
+    "link": "https://stackoverflow.com/questions/80023437/proper-syntax-for-ac-define-unquoted"
+  },
+  {
+    "title": "SliderInput automatically returns to initial selection",
+    "score": 2,
+    "views": 85,
+    "answers": 1,
+    "tags": [
+      "r",
+      "shiny",
+      "reactive"
+    ],
+    "link": "https://stackoverflow.com/questions/80023433/sliderinput-automatically-returns-to-initial-selection"
+  },
+  {
+    "title": "ORA-41986 when running DBMS_OGA.BELLMAN_FORD",
+    "score": 2,
+    "views": 51,
+    "answers": 1,
+    "tags": [
+      "oracle-database",
+      "graph-theory",
+      "property-graph",
+      "oracle-graph"
+    ],
+    "link": "https://stackoverflow.com/questions/80023431/ora-41986-when-running-dbms-oga-bellman-ford"
+  },
+  {
+    "title": "How to containerize ASP.NET Core Web API application?",
+    "score": -5,
+    "views": 81,
+    "answers": 0,
+    "tags": [
+      "docker",
+      "asp.net-core-webapi",
+      ".net-11.0"
+    ],
+    "link": "https://stackoverflow.com/questions/80023429/how-to-containerize-asp-net-core-web-api-application"
+  },
+  {
+    "title": "How can I get each frame of a black-and-white video as ASCII text?",
+    "score": -5,
+    "views": 160,
+    "answers": 0,
+    "tags": [
+      "c",
+      "video",
+      "ascii",
+      "ascii-art"
+    ],
+    "link": "https://stackoverflow.com/questions/80023420/how-can-i-get-each-frame-of-a-black-and-white-video-as-ascii-text"
+  },
+  {
+    "title": "Can I omit tracking branch&#39;s prefix in git commands/branches?",
+    "score": 2,
+    "views": 81,
+    "answers": 2,
+    "tags": [
+      "git"
+    ],
+    "link": "https://stackoverflow.com/questions/80023407/can-i-omit-tracking-branchs-prefix-in-git-commands-branches"
+  },
+  {
+    "title": "Comparing strings from multiple columns to a specific string",
+    "score": 2,
+    "views": 114,
+    "answers": 1,
+    "tags": [
+      "r",
+      "dplyr"
+    ],
+    "link": "https://stackoverflow.com/questions/80023397/comparing-strings-from-multiple-columns-to-a-specific-string"
+  },
+  {
+    "title": "Compiletime vs. runtime evaluation for (non-)constexpr variables",
+    "score": 6,
+    "views": 308,
+    "answers": 4,
+    "tags": [
+      "c++",
+      "c++11",
+      "compiler-optimization",
+      "constexpr"
+    ],
+    "link": "https://stackoverflow.com/questions/80023324/compiletime-vs-runtime-evaluation-for-non-constexpr-variables"
+  },
+  {
+    "title": "Unified checkout does not recognize test Discover card number",
+    "score": -8,
+    "views": 51,
+    "answers": 0,
+    "tags": [
+      "cybersource"
+    ],
+    "link": "https://stackoverflow.com/questions/80023428/unified-checkout-does-not-recognize-test-discover-card-number"
+  },
+  {
+    "title": "has_many_and_belongs_to_many relation returns `No Association` error",
+    "score": -3,
+    "views": 41,
+    "answers": 1,
+    "tags": [
+      "ruby-on-rails",
+      "ruby",
+      "activerecord",
+      "associations"
+    ],
+    "link": "https://stackoverflow.com/questions/80023409/has-many-and-belongs-to-many-relation-returns-no-association-error"
+  },
+  {
+    "title": "16-bit x86 Assembly program gets stuck while searching through memory segments",
+    "score": -6,
+    "views": 85,
+    "answers": 0,
+    "tags": [
+      "assembly",
+      "x86",
+      "nasm",
+      "dos",
+      "real-mode"
+    ],
+    "link": "https://stackoverflow.com/questions/80023418/16-bit-x86-assembly-program-gets-stuck-while-searching-through-memory-segments"
+  }
+]
