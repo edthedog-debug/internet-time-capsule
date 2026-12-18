@@ -1,0 +1,248 @@
+[
+  {
+    "title": "How Can I Efficently Calculate Intersections Between Infinite Volumes",
+    "score": 1,
+    "views": 27,
+    "answers": 0,
+    "tags": [
+      "algorithm",
+      "performance",
+      "data-structures",
+      "geometry"
+    ],
+    "link": "https://stackoverflow.com/questions/80023671/how-can-i-efficently-calculate-intersections-between-infinite-volumes"
+  },
+  {
+    "title": "H_lp me rewrite text properly, check if it is true for data analisys",
+    "score": -2,
+    "views": 17,
+    "answers": 0,
+    "tags": [
+      "python",
+      "data-analysis"
+    ],
+    "link": "https://stackoverflow.com/questions/80023669/h-lp-me-rewrite-text-properly-check-if-it-is-true-for-data-analisys"
+  },
+  {
+    "title": "How can I get pooled proportions of a variable (vaccine brand) for a subgroup (no. of doses given) in a meta-analysis of proportions?",
+    "score": 0,
+    "views": 12,
+    "answers": 0,
+    "tags": [
+      "r",
+      "metadata",
+      "metafor",
+      "meta-analysis"
+    ],
+    "link": "https://stackoverflow.com/questions/80023668/how-can-i-get-pooled-proportions-of-a-variable-vaccine-brand-for-a-subgroup-n"
+  },
+  {
+    "title": "Why is there a scrollbar even though the content of the page fits on the screen?",
+    "score": 3,
+    "views": 31,
+    "answers": 1,
+    "tags": [
+      "html",
+      "css"
+    ],
+    "link": "https://stackoverflow.com/questions/80023659/why-is-there-a-scrollbar-even-though-the-content-of-the-page-fits-on-the-screen"
+  },
+  {
+    "title": "SQL Server MERGE fails with error 8672 when migrating Oracle data synchronization logic",
+    "score": 1,
+    "views": 17,
+    "answers": 0,
+    "tags": [
+      "sql-server"
+    ],
+    "link": "https://stackoverflow.com/questions/80023661/sql-server-merge-fails-with-error-8672-when-migrating-oracle-data-synchronizatio"
+  },
+  {
+    "title": "Word interop paste command failing in .Net 10",
+    "score": 0,
+    "views": 54,
+    "answers": 0,
+    "tags": [
+      "c#",
+      ".net",
+      "exception",
+      "office-interop"
+    ],
+    "link": "https://stackoverflow.com/questions/80023652/word-interop-paste-command-failing-in-net-10"
+  },
+  {
+    "title": "Adding content directly to log file error",
+    "score": 3,
+    "views": 127,
+    "answers": 1,
+    "tags": [
+      "powershell",
+      "error-handling",
+      "logfile"
+    ],
+    "link": "https://stackoverflow.com/questions/80023640/adding-content-directly-to-log-file-error"
+  },
+  {
+    "title": "How the event log and event log source should be specified?",
+    "score": 0,
+    "views": 70,
+    "answers": 1,
+    "tags": [
+      "c#",
+      "dependency-injection",
+      ".net-9.0",
+      "ilogger"
+    ],
+    "link": "https://stackoverflow.com/questions/80023620/how-the-event-log-and-event-log-source-should-be-specified"
+  },
+  {
+    "title": "Why is the ucontex abi not working for me?",
+    "score": 2,
+    "views": 84,
+    "answers": 1,
+    "tags": [
+      "c",
+      "coroutine",
+      "ucontext"
+    ],
+    "link": "https://stackoverflow.com/questions/80023627/why-is-the-ucontex-abi-not-working-for-me"
+  },
+  {
+    "title": "How to place value labels above each bar in a grouped bar chart (pandas unstack + matplotlib)?",
+    "score": 2,
+    "views": 114,
+    "answers": 2,
+    "tags": [
+      "python",
+      "matplotlib",
+      "bar-chart",
+      "data-analysis"
+    ],
+    "link": "https://stackoverflow.com/questions/80023629/how-to-place-value-labels-above-each-bar-in-a-grouped-bar-chart-pandas-unstack"
+  },
+  {
+    "title": "How to locally host a web app on an iPad?",
+    "score": -3,
+    "views": 116,
+    "answers": 1,
+    "tags": [
+      "ipad",
+      "web-applications",
+      "localhost",
+      "hosting"
+    ],
+    "link": "https://stackoverflow.com/questions/80023619/how-to-locally-host-a-web-app-on-an-ipad"
+  },
+  {
+    "title": "Unity mechanic where if the wall is touching a player and pressing g the player goes up",
+    "score": -4,
+    "views": 64,
+    "answers": 0,
+    "tags": [
+      "c#",
+      "unity-game-engine"
+    ],
+    "link": "https://stackoverflow.com/questions/80023634/unity-mechanic-where-if-the-wall-is-touching-a-player-and-pressing-g-the-player"
+  },
+  {
+    "title": "Not able to process labelled character variable - Can&#39;t combine &lt;labelled&gt; and &lt;character&gt;",
+    "score": 4,
+    "views": 129,
+    "answers": 2,
+    "tags": [
+      "r",
+      "gtsummary",
+      "hmisc",
+      "vctrs"
+    ],
+    "link": "https://stackoverflow.com/questions/80023583/not-able-to-process-labelled-character-variable-cant-combine-labelled-and"
+  },
+  {
+    "title": "Ocr is not returning the correct value",
+    "score": -4,
+    "views": 118,
+    "answers": 0,
+    "tags": [
+      "python",
+      "ocr",
+      "python-tesseract"
+    ],
+    "link": "https://stackoverflow.com/questions/80023623/ocr-is-not-returning-the-correct-value"
+  },
+  {
+    "title": "PostgreSQL COALESCE fails with a type mismatch after migrating Oracle NVL queries",
+    "score": 4,
+    "views": 114,
+    "answers": 3,
+    "tags": [
+      "postgresql",
+      "oracle-database",
+      "oracle19c",
+      "coalesce",
+      "nvl"
+    ],
+    "link": "https://stackoverflow.com/questions/80023487/postgresql-coalesce-fails-with-a-type-mismatch-after-migrating-oracle-nvl-querie"
+  },
+  {
+    "title": "Primitive(&quot;@&quot;) error when using stat_density_2d()",
+    "score": 2,
+    "views": 77,
+    "answers": 0,
+    "tags": [
+      "r",
+      "ggplot2"
+    ],
+    "link": "https://stackoverflow.com/questions/80023616/primitive-error-when-using-stat-density-2d"
+  },
+  {
+    "title": "Need help interpreting a few things regarding array pointers",
+    "score": -6,
+    "views": 96,
+    "answers": 0,
+    "tags": [
+      "c",
+      "pointers",
+      "multidimensional-array",
+      "pointer-arithmetic"
+    ],
+    "link": "https://stackoverflow.com/questions/80023612/need-help-interpreting-a-few-things-regarding-array-pointers"
+  },
+  {
+    "title": "How to generate JPA from a database using Hibernate Tools",
+    "score": 0,
+    "views": 50,
+    "answers": 0,
+    "tags": [
+      "java",
+      "hibernate",
+      "gradle"
+    ],
+    "link": "https://stackoverflow.com/questions/80023618/how-to-generate-jpa-from-a-database-using-hibernate-tools"
+  },
+  {
+    "title": "I am struggling with whether to use i &lt; j or i &lt;= j",
+    "score": -9,
+    "views": 102,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "if-statement",
+      "conditional-statements",
+      "binary-search"
+    ],
+    "link": "https://stackoverflow.com/questions/80023603/i-am-struggling-with-whether-to-use-i-j-or-i-j"
+  },
+  {
+    "title": "Is it good practice to delete the const rvalue constructor by default?",
+    "score": 2,
+    "views": 187,
+    "answers": 1,
+    "tags": [
+      "advice",
+      "c++",
+      "design-patterns",
+      "move-semantics"
+    ],
+    "link": "https://stackoverflow.com/questions/80023569/is-it-good-practice-to-delete-the-const-rvalue-constructor-by-default"
+  }
+]

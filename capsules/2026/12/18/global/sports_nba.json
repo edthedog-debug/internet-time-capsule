@@ -1,0 +1,26 @@
+[
+  {
+    "home": "Indiana Pacers",
+    "away": "Portland Trail Blazers",
+    "home_score": "100",
+    "away_score": "108",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-18T00:00Z"
+  },
+  {
+    "home": "Philadelphia 76ers",
+    "away": "Dallas Mavericks",
+    "home_score": "111",
+    "away_score": "108",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-18T00:00Z"
+  },
+  {
+    "home": "Denver Nuggets",
+    "away": "Atlanta Hawks",
+    "home_score": "91",
+    "away_score": "91",
+    "status": "STATUS_IN_PROGRESS",
+    "date": "2026-12-18T02:00Z"
+  }
+]
