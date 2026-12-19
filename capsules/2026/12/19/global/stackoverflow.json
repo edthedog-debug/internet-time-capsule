@@ -1,0 +1,234 @@
+[
+  {
+    "title": "Odin sized variable types",
+    "score": -4,
+    "views": 133,
+    "answers": 1,
+    "tags": [
+      "best-practices",
+      "odin"
+    ],
+    "link": "https://stackoverflow.com/questions/80023802/odin-sized-variable-types"
+  },
+  {
+    "title": "Zustand vs Redux Toolkit for a Large-Scale Enterprise React Native Application: Which Is Better for Long-Term Scalability?",
+    "score": -6,
+    "views": 63,
+    "answers": 0,
+    "tags": [
+      "redux-toolkit",
+      "zustand"
+    ],
+    "link": "https://stackoverflow.com/questions/80023800/zustand-vs-redux-toolkit-for-a-large-scale-enterprise-react-native-application"
+  },
+  {
+    "title": "Expo vs React Native CLI for a Large-Scale Enterprise Retail Application: Is Migration Worth It?",
+    "score": -6,
+    "views": 45,
+    "answers": 0,
+    "tags": [
+      "reactjs",
+      "react-native",
+      "expo"
+    ],
+    "link": "https://stackoverflow.com/questions/80023798/expo-vs-react-native-cli-for-a-large-scale-enterprise-retail-application-is-mig"
+  },
+  {
+    "title": "Strange error message with function returning a module type in OCAML",
+    "score": 2,
+    "views": 76,
+    "answers": 1,
+    "tags": [
+      "ocaml"
+    ],
+    "link": "https://stackoverflow.com/questions/80023777/strange-error-message-with-function-returning-a-module-type-in-ocaml"
+  },
+  {
+    "title": "When can there be multiple GdkDisplays?",
+    "score": -1,
+    "views": 82,
+    "answers": 1,
+    "tags": [
+      "gdk"
+    ],
+    "link": "https://stackoverflow.com/questions/80023786/when-can-there-be-multiple-gdkdisplays"
+  },
+  {
+    "title": "Composite IN query using sql() no longer works",
+    "score": 2,
+    "views": 136,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "node.js",
+      "postgresql",
+      "postgres.js"
+    ],
+    "link": "https://stackoverflow.com/questions/80023760/composite-in-query-using-sql-no-longer-works"
+  },
+  {
+    "title": "SSIS package error when moving a file C# &quot;the directory is not empty.&quot;",
+    "score": -4,
+    "views": 87,
+    "answers": 0,
+    "tags": [
+      "c#",
+      "ssis"
+    ],
+    "link": "https://stackoverflow.com/questions/80023754/ssis-package-error-when-moving-a-file-c-the-directory-is-not-empty"
+  },
+  {
+    "title": "OwnMates aka OM, which technology using for real time translation?",
+    "score": -6,
+    "views": 105,
+    "answers": 0,
+    "tags": [
+      "tooling-recommendation",
+      "artificial-intelligence"
+    ],
+    "link": "https://stackoverflow.com/questions/80023782/ownmates-aka-om-which-technology-using-for-real-time-translation"
+  },
+  {
+    "title": "Why does Wispr Flow transcribe speech but fail to paste into Antigravity CLI in the VS Code terminal on Windows?",
+    "score": -3,
+    "views": 93,
+    "answers": 1,
+    "tags": [
+      "vs-code",
+      "keyboard-shortcuts"
+    ],
+    "link": "https://stackoverflow.com/questions/80023767/why-does-wispr-flow-transcribe-speech-but-fail-to-paste-into-antigravity-cli-in"
+  },
+  {
+    "title": "MS Access database to web conversion",
+    "score": -8,
+    "views": 80,
+    "answers": 0,
+    "tags": [
+      "best-practices",
+      "ms-access",
+      "claude-code"
+    ],
+    "link": "https://stackoverflow.com/questions/80023762/ms-access-database-to-web-conversion"
+  },
+  {
+    "title": "How to automatically adjust R Shiny sliderInput range by date column and variable selected",
+    "score": 0,
+    "views": 100,
+    "answers": 1,
+    "tags": [
+      "r",
+      "shiny",
+      "slider"
+    ],
+    "link": "https://stackoverflow.com/questions/80023743/how-to-automatically-adjust-r-shiny-sliderinput-range-by-date-column-and-variabl"
+  },
+  {
+    "title": "How do you keep Linux /home, /tmp, and shared NAS from filling up?",
+    "score": -7,
+    "views": 145,
+    "answers": 0,
+    "tags": [
+      "linux",
+      "automation",
+      "filesystems",
+      "nas"
+    ],
+    "link": "https://stackoverflow.com/questions/80023756/how-do-you-keep-linux-home-tmp-and-shared-nas-from-filling-up"
+  },
+  {
+    "title": "How do you decide where to start when building a software project from scratch?",
+    "score": -9,
+    "views": 115,
+    "answers": 0,
+    "tags": [
+      "software-design",
+      "project-management"
+    ],
+    "link": "https://stackoverflow.com/questions/80023755/how-do-you-decide-where-to-start-when-building-a-software-project-from-scratch"
+  },
+  {
+    "title": "Spring Web RestControllerAdvice/ExceptionHandler finer-grained handler specifications",
+    "score": -2,
+    "views": 103,
+    "answers": 1,
+    "tags": [
+      "java",
+      "spring-mvc"
+    ],
+    "link": "https://stackoverflow.com/questions/80023705/spring-web-restcontrolleradvice-exceptionhandler-finer-grained-handler-specifica"
+  },
+  {
+    "title": "Apple Universal Links SWCERR00303 TLS error on Delphi WebBroker (Indy TIdServerIOHandlerSSLOpenSSL)",
+    "score": 2,
+    "views": 153,
+    "answers": 0,
+    "tags": [
+      "iphone",
+      "delphi",
+      "indy",
+      "indy10",
+      "webbroker"
+    ],
+    "link": "https://stackoverflow.com/questions/80023728/apple-universal-links-swcerr00303-tls-error-on-delphi-webbroker-indy-tidserveri"
+  },
+  {
+    "title": "Repeated pump queries keep paying a schema-fetch cost on a template-backed device",
+    "score": 0,
+    "views": 164,
+    "answers": 1,
+    "tags": [
+      "performance",
+      "apache-iotdb",
+      "treemodel"
+    ],
+    "link": "https://stackoverflow.com/questions/80023687/repeated-pump-queries-keep-paying-a-schema-fetch-cost-on-a-template-backed-devic"
+  },
+  {
+    "title": "Adding content directly to log file error",
+    "score": 3,
+    "views": 189,
+    "answers": 2,
+    "tags": [
+      "powershell",
+      "error-handling",
+      "logfile"
+    ],
+    "link": "https://stackoverflow.com/questions/80023640/adding-content-directly-to-log-file-error"
+  },
+  {
+    "title": "MERGE fails with error 8672 when migrating Oracle data synchronization logic",
+    "score": 2,
+    "views": 141,
+    "answers": 2,
+    "tags": [
+      "sql",
+      "sql-server"
+    ],
+    "link": "https://stackoverflow.com/questions/80023661/merge-fails-with-error-8672-when-migrating-oracle-data-synchronization-logic"
+  },
+  {
+    "title": "Statements where the subject has no prefix ignored when reading JSON-LD",
+    "score": 1,
+    "views": 45,
+    "answers": 0,
+    "tags": [
+      "jena",
+      "json-ld"
+    ],
+    "link": "https://stackoverflow.com/questions/80023753/statements-where-the-subject-has-no-prefix-ignored-when-reading-json-ld"
+  },
+  {
+    "title": "Gmail ignores my whole &lt;style&gt; block when it contains @font-face with unicode-range",
+    "score": 0,
+    "views": 115,
+    "answers": 1,
+    "tags": [
+      "css",
+      "gmail",
+      "html-email",
+      "font-face"
+    ],
+    "link": "https://stackoverflow.com/questions/80023725/gmail-ignores-my-whole-style-block-when-it-contains-font-face-with-unicode-ra"
+  }
+]
