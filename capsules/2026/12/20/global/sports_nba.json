@@ -1,0 +1,34 @@
+[
+  {
+    "home": "Charlotte Hornets",
+    "away": "Portland Trail Blazers",
+    "home_score": "108",
+    "away_score": "119",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-19T23:00Z"
+  },
+  {
+    "home": "Atlanta Hawks",
+    "away": "Orlando Magic",
+    "home_score": "99",
+    "away_score": "91",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-20T00:00Z"
+  },
+  {
+    "home": "Dallas Mavericks",
+    "away": "Chicago Bulls",
+    "home_score": "128",
+    "away_score": "107",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-20T01:00Z"
+  },
+  {
+    "home": "Denver Nuggets",
+    "away": "Los Angeles Lakers",
+    "home_score": "74",
+    "away_score": "76",
+    "status": "STATUS_IN_PROGRESS",
+    "date": "2026-12-20T02:00Z"
+  }
+]

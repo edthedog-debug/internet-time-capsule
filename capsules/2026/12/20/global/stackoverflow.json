@@ -1,0 +1,238 @@
+[
+  {
+    "title": "Why does a tree-model `SESSION` aggregate merge independent sparse measurement timelines?",
+    "score": 0,
+    "views": 28,
+    "answers": 1,
+    "tags": [
+      "time-series",
+      "apache-iotdb"
+    ],
+    "link": "https://stackoverflow.com/questions/80023921/why-does-a-tree-model-session-aggregate-merge-independent-sparse-measurement-t"
+  },
+  {
+    "title": "How to make 2 structs that have overloads for each other",
+    "score": -1,
+    "views": 21,
+    "answers": 0,
+    "tags": [
+      "c++"
+    ],
+    "link": "https://stackoverflow.com/questions/80023925/how-to-make-2-structs-that-have-overloads-for-each-other"
+  },
+  {
+    "title": "Why does filtering `ROW_NUMBER()` to `rn = 1` return the wrong inspection row in Apache IoTDB table model?",
+    "score": 1,
+    "views": 26,
+    "answers": 0,
+    "tags": [
+      "time-series",
+      "apache-iotdb"
+    ],
+    "link": "https://stackoverflow.com/questions/80023920/why-does-filtering-row-number-to-rn-1-return-the-wrong-inspection-row-in"
+  },
+  {
+    "title": "&quot;Strings concatenated from constant expressions&quot; vs &quot;Strings computed by concatenation&quot; vs &quot;Strings that are the values of constant expressions&quot;",
+    "score": 0,
+    "views": 58,
+    "answers": 1,
+    "tags": [
+      "java",
+      "string",
+      "terminology",
+      "jls",
+      "constant-expression"
+    ],
+    "link": "https://stackoverflow.com/questions/80023917/strings-concatenated-from-constant-expressions-vs-strings-computed-by-concate"
+  },
+  {
+    "title": "NeoForge 1.21.1 Gradle sync fails with &quot;Failed to execute tool&quot;",
+    "score": 1,
+    "views": 45,
+    "answers": 0,
+    "tags": [
+      "java",
+      "minecraft"
+    ],
+    "link": "https://stackoverflow.com/questions/80023895/neoforge-1-21-1-gradle-sync-fails-with-failed-to-execute-tool"
+  },
+  {
+    "title": "Unable to retrieve JSON data in PHP",
+    "score": -5,
+    "views": 86,
+    "answers": 0,
+    "tags": [
+      "php",
+      "json"
+    ],
+    "link": "https://stackoverflow.com/questions/80023897/unable-to-retrieve-json-data-in-php"
+  },
+  {
+    "title": "Explain Error when Adding User Controller In Devise",
+    "score": -5,
+    "views": 49,
+    "answers": 1,
+    "tags": [
+      "ruby-on-rails",
+      "devise"
+    ],
+    "link": "https://stackoverflow.com/questions/80023901/explain-error-when-adding-user-controller-in-devise"
+  },
+  {
+    "title": "Order Block Alert",
+    "score": -6,
+    "views": 86,
+    "answers": 0,
+    "tags": [
+      "pine-script",
+      "pine-script-v5"
+    ],
+    "link": "https://stackoverflow.com/questions/80023902/order-block-alert"
+  },
+  {
+    "title": "In CsvHelper v34, can a CsvRecordMap omit some fields",
+    "score": 0,
+    "views": 81,
+    "answers": 1,
+    "tags": [
+      "c#",
+      ".net",
+      "csvhelper",
+      "csvhelperv34"
+    ],
+    "link": "https://stackoverflow.com/questions/80023876/in-csvhelper-v34-can-a-csvrecordmap-omit-some-fields"
+  },
+  {
+    "title": "Set Up Polymorphic Association on has_many Ruby On Rail",
+    "score": 0,
+    "views": 71,
+    "answers": 1,
+    "tags": [
+      "ruby-on-rails",
+      "database",
+      "activerecord"
+    ],
+    "link": "https://stackoverflow.com/questions/80023867/set-up-polymorphic-association-on-has-many-ruby-on-rail"
+  },
+  {
+    "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
+    "score": -4,
+    "views": 118,
+    "answers": 0,
+    "tags": [
+      "python",
+      "flutter",
+      "large-language-model",
+      "geonames"
+    ],
+    "link": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi"
+  },
+  {
+    "title": "In CsvHelper v34, can the writer omit writing the final newline",
+    "score": 2,
+    "views": 59,
+    "answers": 1,
+    "tags": [
+      "c#",
+      ".net",
+      "csvhelper",
+      "csvhelperv34"
+    ],
+    "link": "https://stackoverflow.com/questions/80023873/in-csvhelper-v34-can-the-writer-omit-writing-the-final-newline"
+  },
+  {
+    "title": "Is there a unistd.h for NASM anywhere?",
+    "score": 1,
+    "views": 93,
+    "answers": 0,
+    "tags": [
+      "linux",
+      "nasm"
+    ],
+    "link": "https://stackoverflow.com/questions/80023881/is-there-a-unistd-h-for-nasm-anywhere"
+  },
+  {
+    "title": "Can I run a program with a different version of glibc without recompiling it?",
+    "score": -3,
+    "views": 83,
+    "answers": 0,
+    "tags": [
+      "linux",
+      "ubuntu",
+      "glibc",
+      "dynamic-linking"
+    ],
+    "link": "https://stackoverflow.com/questions/80023865/can-i-run-a-program-with-a-different-version-of-glibc-without-recompiling-it"
+  },
+  {
+    "title": "Starting downvoting questions that does not interest me",
+    "score": -22,
+    "views": 182,
+    "answers": 0,
+    "tags": [
+      "best-practices",
+      "metaprogramming"
+    ],
+    "link": "https://stackoverflow.com/questions/80023870/starting-downvoting-questions-that-does-not-interest-me"
+  },
+  {
+    "title": "I have some problems with numpy.concatenate : TypeError: only integer scalar arrays can be converted to a scalar index",
+    "score": 1,
+    "views": 184,
+    "answers": 1,
+    "tags": [
+      "python",
+      "arrays",
+      "numpy"
+    ],
+    "link": "https://stackoverflow.com/questions/80023845/i-have-some-problems-with-numpy-concatenate-typeerror-only-integer-scalar-arr"
+  },
+  {
+    "title": "Simple property binding",
+    "score": -1,
+    "views": 50,
+    "answers": 0,
+    "tags": [
+      "angular",
+      "data-binding"
+    ],
+    "link": "https://stackoverflow.com/questions/80023864/simple-property-binding"
+  },
+  {
+    "title": "How to transition from networking basics to hands-on cybersecurity as a 2nd-year CS student?",
+    "score": -9,
+    "views": 102,
+    "answers": 0,
+    "tags": [
+      "security",
+      "network-programming"
+    ],
+    "link": "https://stackoverflow.com/questions/80023838/how-to-transition-from-networking-basics-to-hands-on-cybersecurity-as-a-2nd-year"
+  },
+  {
+    "title": "Every time I try to run the code there is one problem not making the code work",
+    "score": -5,
+    "views": 75,
+    "answers": 0,
+    "tags": [
+      "android",
+      "ios",
+      "flutter"
+    ],
+    "link": "https://stackoverflow.com/questions/80023836/every-time-i-try-to-run-the-code-there-is-one-problem-not-making-the-code-work"
+  },
+  {
+    "title": "Apple Universal Links SWCERR00303 TLS error on Delphi WebBroker (Indy TIdServerIOHandlerSSLOpenSSL)",
+    "score": 2,
+    "views": 194,
+    "answers": 1,
+    "tags": [
+      "iphone",
+      "delphi",
+      "indy",
+      "indy10",
+      "webbroker"
+    ],
+    "link": "https://stackoverflow.com/questions/80023728/apple-universal-links-swcerr00303-tls-error-on-delphi-webbroker-indy-tidserveri"
+  }
+]
