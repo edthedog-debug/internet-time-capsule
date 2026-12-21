@@ -1,0 +1,42 @@
+[
+  {
+    "home": "Rayo Vallecano",
+    "away": "Málaga",
+    "home_score": "3",
+    "away_score": "2",
+    "status": "STATUS_FULL_TIME",
+    "date": "2026-12-20T13:00Z"
+  },
+  {
+    "home": "Celta Vigo",
+    "away": "Atlético Madrid",
+    "home_score": "0",
+    "away_score": "2",
+    "status": "STATUS_FULL_TIME",
+    "date": "2026-12-20T15:15Z"
+  },
+  {
+    "home": "Alavés",
+    "away": "Elche",
+    "home_score": "2",
+    "away_score": "0",
+    "status": "STATUS_FULL_TIME",
+    "date": "2026-12-20T17:30Z"
+  },
+  {
+    "home": "Getafe",
+    "away": "Levante",
+    "home_score": "1",
+    "away_score": "0",
+    "status": "STATUS_FULL_TIME",
+    "date": "2026-12-20T17:30Z"
+  },
+  {
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "home_score": "0",
+    "away_score": "3",
+    "status": "STATUS_FULL_TIME",
+    "date": "2026-12-20T20:00Z"
+  }
+]

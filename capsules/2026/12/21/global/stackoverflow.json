@@ -1,0 +1,239 @@
+[
+  {
+    "title": "SQL Server BIGNIT conversion causes arithemetic overflow after migrating Oracle NUMBER columns",
+    "score": -1,
+    "views": 16,
+    "answers": 0,
+    "tags": [
+      "sql-server"
+    ],
+    "link": "https://stackoverflow.com/questions/80024025/sql-server-bignit-conversion-causes-arithemetic-overflow-after-migrating-oracle"
+  },
+  {
+    "title": "Compute a five-minute baseline before each alarm",
+    "score": 0,
+    "views": 14,
+    "answers": 0,
+    "tags": [
+      "sql",
+      "join",
+      "dolphindb"
+    ],
+    "link": "https://stackoverflow.com/questions/80024024/compute-a-five-minute-baseline-before-each-alarm"
+  },
+  {
+    "title": "PostgreSQL pagination returns inconsistent pages when ORDER BY column has duplicate values",
+    "score": 3,
+    "views": 41,
+    "answers": 1,
+    "tags": [
+      "postgresql"
+    ],
+    "link": "https://stackoverflow.com/questions/80024023/postgresql-pagination-returns-inconsistent-pages-when-order-by-column-has-duplic"
+  },
+  {
+    "title": "Why did my runtime always disconnects in colab with this RVC code?",
+    "score": -4,
+    "views": 37,
+    "answers": 0,
+    "tags": [
+      "python",
+      "google-colaboratory"
+    ],
+    "link": "https://stackoverflow.com/questions/80024022/why-did-my-runtime-always-disconnects-in-colab-with-this-rvc-code"
+  },
+  {
+    "title": "How to deserialize a JSON object with arbitrary property names for values with a chiefly uniform structure using Newtonsoft?",
+    "score": -2,
+    "views": 180,
+    "answers": 2,
+    "tags": [
+      "c#",
+      "json.net",
+      ".net-9.0"
+    ],
+    "link": "https://stackoverflow.com/questions/80024002/how-to-deserialize-a-json-object-with-arbitrary-property-names-for-values-with-a"
+  },
+  {
+    "title": "Why no reflection in clang?",
+    "score": -9,
+    "views": 239,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "gcc",
+      "clang",
+      "clang++"
+    ],
+    "link": "https://stackoverflow.com/questions/80024010/why-no-reflection-in-clang"
+  },
+  {
+    "title": "sliderTextInput is not showing proper &quot;Choices&quot; numeric or text values when only 1 choice is present",
+    "score": 0,
+    "views": 149,
+    "answers": 0,
+    "tags": [
+      "r",
+      "shiny",
+      "slider",
+      "reactive"
+    ],
+    "link": "https://stackoverflow.com/questions/80023990/slidertextinput-is-not-showing-proper-choices-numeric-or-text-values-when-only"
+  },
+  {
+    "title": "NetSuite FAM: assets with in-service dates before our first accounting period — OK to ignore the &quot;No accounting period found&quot; errors?",
+    "score": -4,
+    "views": 66,
+    "answers": 0,
+    "tags": [
+      "netsuite",
+      "accounting"
+    ],
+    "link": "https://stackoverflow.com/questions/80024007/netsuite-fam-assets-with-in-service-dates-before-our-first-accounting-period"
+  },
+  {
+    "title": "Why may a preprocessor directive be used in a function declaration?",
+    "score": 1,
+    "views": 141,
+    "answers": 1,
+    "tags": [
+      "c",
+      "c-preprocessor"
+    ],
+    "link": "https://stackoverflow.com/questions/80023980/why-may-a-preprocessor-directive-be-used-in-a-function-declaration"
+  },
+  {
+    "title": "How can i have a condition or function with javascript redirect to another page when met within google sites",
+    "score": -3,
+    "views": 108,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "google-sites"
+    ],
+    "link": "https://stackoverflow.com/questions/80023987/how-can-i-have-a-condition-or-function-with-javascript-redirect-to-another-page"
+  },
+  {
+    "title": "Why does the Dart formatter behave differently on Ubuntu compared to Windows in VS Code?",
+    "score": 1,
+    "views": 79,
+    "answers": 0,
+    "tags": [
+      "flutter",
+      "dart",
+      "vs-code",
+      "ubuntu",
+      "formatting"
+    ],
+    "link": "https://stackoverflow.com/questions/80024001/why-does-the-dart-formatter-behave-differently-on-ubuntu-compared-to-windows-in"
+  },
+  {
+    "title": "Why does normalising a quaternion inside the solve_ivp right-hand side increase the attitude error?",
+    "score": -1,
+    "views": 121,
+    "answers": 0,
+    "tags": [
+      "python",
+      "scipy",
+      "ode",
+      "quaternions",
+      "numerical-integration"
+    ],
+    "link": "https://stackoverflow.com/questions/80023961/why-does-normalising-a-quaternion-inside-the-solve-ivp-right-hand-side-increase"
+  },
+  {
+    "title": "&quot;Strings concatenated from constant expressions&quot; vs &quot;Strings computed by concatenation&quot; vs &quot;Strings that are the values of constant expressions&quot;",
+    "score": 0,
+    "views": 140,
+    "answers": 2,
+    "tags": [
+      "java",
+      "string",
+      "terminology",
+      "jls",
+      "constant-expression"
+    ],
+    "link": "https://stackoverflow.com/questions/80023917/strings-concatenated-from-constant-expressions-vs-strings-computed-by-concate"
+  },
+  {
+    "title": "AmbiguousImplementationException on get_AllowedTymeds when use Copy&amp;Paste in TextBox (.NET10 WPF)",
+    "score": 1,
+    "views": 105,
+    "answers": 1,
+    "tags": [
+      "c#",
+      "wpf",
+      "copy-paste"
+    ],
+    "link": "https://stackoverflow.com/questions/80023974/ambiguousimplementationexception-on-get-allowedtymeds-when-use-copypaste-in-tex"
+  },
+  {
+    "title": "How do I turn off logging in Hunchentoot on Common Lisp?",
+    "score": -3,
+    "views": 84,
+    "answers": 0,
+    "tags": [
+      "common-lisp",
+      "hunchentoot"
+    ],
+    "link": "https://stackoverflow.com/questions/80023988/how-do-i-turn-off-logging-in-hunchentoot-on-common-lisp"
+  },
+  {
+    "title": "How to create a summarized experiment from coldata and counts",
+    "score": 0,
+    "views": 83,
+    "answers": 0,
+    "tags": [
+      "r",
+      "bioconductor"
+    ],
+    "link": "https://stackoverflow.com/questions/80023986/how-to-create-a-summarized-experiment-from-coldata-and-counts"
+  },
+  {
+    "title": "Two columns with grid to set images",
+    "score": 2,
+    "views": 107,
+    "answers": 1,
+    "tags": [
+      "html",
+      "css",
+      "grid"
+    ],
+    "link": "https://stackoverflow.com/questions/80023973/two-columns-with-grid-to-set-images"
+  },
+  {
+    "title": "Automate running multiple Python scripts in order on Windows",
+    "score": -4,
+    "views": 176,
+    "answers": 1,
+    "tags": [
+      "advice",
+      "python",
+      "windows",
+      "automation"
+    ],
+    "link": "https://stackoverflow.com/questions/80023929/automate-running-multiple-python-scripts-in-order-on-windows"
+  },
+  {
+    "title": "Window lose focus when opened after double tap event",
+    "score": 1,
+    "views": 78,
+    "answers": 2,
+    "tags": [
+      "c#",
+      "winui-3"
+    ],
+    "link": "https://stackoverflow.com/questions/80023954/window-lose-focus-when-opened-after-double-tap-event"
+  },
+  {
+    "title": "Passing arguments to widgets in tkinter",
+    "score": -5,
+    "views": 106,
+    "answers": 0,
+    "tags": [
+      "python",
+      "tkinter"
+    ],
+    "link": "https://stackoverflow.com/questions/80023971/passing-arguments-to-widgets-in-tkinter"
+  }
+]
