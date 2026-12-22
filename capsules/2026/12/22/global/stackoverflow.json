@@ -1,0 +1,232 @@
+[
+  {
+    "title": "Can PolarDB binlogs be integrated with Flink?",
+    "score": 0,
+    "views": 17,
+    "answers": 0,
+    "tags": [
+      "apache-flink",
+      "change-data-capture",
+      "polardb",
+      "binlog"
+    ],
+    "link": "https://stackoverflow.com/questions/80024168/can-polardb-binlogs-be-integrated-with-flink"
+  },
+  {
+    "title": "SQL Server trigger produces different audit results after migrating MySQL row-level triggers",
+    "score": 2,
+    "views": 37,
+    "answers": 0,
+    "tags": [
+      "mysql",
+      "sql-server-2022"
+    ],
+    "link": "https://stackoverflow.com/questions/80024161/sql-server-trigger-produces-different-audit-results-after-migrating-mysql-row-le"
+  },
+  {
+    "title": "How to append 2 half blocks with different color with crossterm",
+    "score": 0,
+    "views": 66,
+    "answers": 1,
+    "tags": [
+      "rust",
+      "crossterm"
+    ],
+    "link": "https://stackoverflow.com/questions/80024163/how-to-append-2-half-blocks-with-different-color-with-crossterm"
+  },
+  {
+    "title": "Rex | How to focus a new session created progromatically",
+    "score": -3,
+    "views": 26,
+    "answers": 0,
+    "tags": [
+      "lua",
+      "rex"
+    ],
+    "link": "https://stackoverflow.com/questions/80024162/rex-how-to-focus-a-new-session-created-progromatically"
+  },
+  {
+    "title": "0.0.0.0 or Tailscale/LAN?",
+    "score": -5,
+    "views": 58,
+    "answers": 0,
+    "tags": [
+      "best-practices",
+      "server",
+      "lan",
+      "tailscale"
+    ],
+    "link": "https://stackoverflow.com/questions/80024155/0-0-0-0-or-tailscale-lan"
+  },
+  {
+    "title": "yfinance is inconsistent with (yesterday&#39;s) OHLC data",
+    "score": 1,
+    "views": 57,
+    "answers": 0,
+    "tags": [
+      "python",
+      "yfinance"
+    ],
+    "link": "https://stackoverflow.com/questions/80024149/yfinance-is-inconsistent-with-yesterdays-ohlc-data"
+  },
+  {
+    "title": "Request counts over ten-minute windows stepped by one minute",
+    "score": -1,
+    "views": 22,
+    "answers": 0,
+    "tags": [
+      "group-by",
+      "rolling-computation",
+      "dolphindb"
+    ],
+    "link": "https://stackoverflow.com/questions/80024148/request-counts-over-ten-minute-windows-stepped-by-one-minute"
+  },
+  {
+    "title": "Monitored Memory Associated with GPU Retains Stale Value",
+    "score": 0,
+    "views": 88,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "linux",
+      "cuda",
+      "opencl",
+      "mmap"
+    ],
+    "link": "https://stackoverflow.com/questions/80024142/monitored-memory-associated-with-gpu-retains-stale-value"
+  },
+  {
+    "title": "Why am I getting `401 Invalid OAuth access token. null` after setting up Claude with an apiKeyHelper that talks to the keychain?",
+    "score": 0,
+    "views": 133,
+    "answers": 2,
+    "tags": [
+      "keychain",
+      "claude"
+    ],
+    "link": "https://stackoverflow.com/questions/80024136/why-am-i-getting-401-invalid-oauth-access-token-null-after-setting-up-claude"
+  },
+  {
+    "title": "I forget HOW to code - can anyone help me?",
+    "score": -8,
+    "views": 217,
+    "answers": 0,
+    "tags": [
+      "advice"
+    ],
+    "link": "https://stackoverflow.com/questions/80024132/i-forget-how-to-code-can-anyone-help-me"
+  },
+  {
+    "title": "Does Visual Studio have a XAML escaper?",
+    "score": -7,
+    "views": 122,
+    "answers": 0,
+    "tags": [
+      "c#",
+      "wpf",
+      "visual-studio",
+      "xaml",
+      "visual-studio-2026"
+    ],
+    "link": "https://stackoverflow.com/questions/80024125/does-visual-studio-have-a-xaml-escaper"
+  },
+  {
+    "title": "How to request Google Home Developer Console registration/access while it is &quot;not yet available for registration&quot;?",
+    "score": -3,
+    "views": 62,
+    "answers": 0,
+    "tags": [
+      "android",
+      "google-smart-home"
+    ],
+    "link": "https://stackoverflow.com/questions/80024131/how-to-request-google-home-developer-console-registration-access-while-it-is-no"
+  },
+  {
+    "title": "Recommendation for best way to use GitHub Copilot to generate code documentation for a .NET codebase",
+    "score": -10,
+    "views": 141,
+    "answers": 0,
+    "tags": [
+      "best-practices",
+      "c#",
+      "github-copilot"
+    ],
+    "link": "https://stackoverflow.com/questions/80024090/recommendation-for-best-way-to-use-github-copilot-to-generate-code-documentation"
+  },
+  {
+    "title": "How to add drag behavior on a scrollPane on JavaFX",
+    "score": 1,
+    "views": 131,
+    "answers": 1,
+    "tags": [
+      "java",
+      "javafx",
+      "scrollpane"
+    ],
+    "link": "https://stackoverflow.com/questions/80024106/how-to-add-drag-behavior-on-a-scrollpane-on-javafx"
+  },
+  {
+    "title": "How to work around Delphi 13 Smart Codeinsight Claude configuration bug that prevents using any Sonnet model newer than 4-6?",
+    "score": -4,
+    "views": 97,
+    "answers": 0,
+    "tags": [
+      "delphi",
+      "claude"
+    ],
+    "link": "https://stackoverflow.com/questions/80024119/how-to-work-around-delphi-13-smart-codeinsight-claude-configuration-bug-that-pre"
+  },
+  {
+    "title": "add a string in for loop beside each child",
+    "score": -6,
+    "views": 228,
+    "answers": 1,
+    "tags": [
+      "python"
+    ],
+    "link": "https://stackoverflow.com/questions/80024111/add-a-string-in-for-loop-beside-each-child"
+  },
+  {
+    "title": "PostgreSQL pagination returns inconsistent pages when ORDER BY column has duplicate values",
+    "score": 2,
+    "views": 207,
+    "answers": 4,
+    "tags": [
+      "postgresql"
+    ],
+    "link": "https://stackoverflow.com/questions/80024023/postgresql-pagination-returns-inconsistent-pages-when-order-by-column-has-duplic"
+  },
+  {
+    "title": "Transferring Data from Java to Python for Training ML Model",
+    "score": -10,
+    "views": 279,
+    "answers": 0,
+    "tags": [
+      "python",
+      "java",
+      "parquet"
+    ],
+    "link": "https://stackoverflow.com/questions/80024037/transferring-data-from-java-to-python-for-training-ml-model"
+  },
+  {
+    "title": "Compute a five-minute baseline before each alarm",
+    "score": -1,
+    "views": 130,
+    "answers": 1,
+    "tags": [
+      "join",
+      "dolphindb"
+    ],
+    "link": "https://stackoverflow.com/questions/80024024/compute-a-five-minute-baseline-before-each-alarm"
+  },
+  {
+    "title": "Simple property binding in a for loop",
+    "score": -5,
+    "views": 201,
+    "answers": 0,
+    "tags": [
+      "angular"
+    ],
+    "link": "https://stackoverflow.com/questions/80024091/simple-property-binding-in-a-for-loop"
+  }
+]
