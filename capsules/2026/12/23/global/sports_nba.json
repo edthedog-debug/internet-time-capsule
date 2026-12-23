@@ -1,0 +1,26 @@
+[
+  {
+    "home": "Washington Wizards",
+    "away": "Toronto Raptors",
+    "home_score": "109",
+    "away_score": "102",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-23T00:00Z"
+  },
+  {
+    "home": "Oklahoma City Thunder",
+    "away": "Detroit Pistons",
+    "home_score": "117",
+    "away_score": "127",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-23T01:00Z"
+  },
+  {
+    "home": "Golden State Warriors",
+    "away": "Dallas Mavericks",
+    "home_score": "58",
+    "away_score": "66",
+    "status": "STATUS_HALFTIME",
+    "date": "2026-12-23T03:30Z"
+  }
+]

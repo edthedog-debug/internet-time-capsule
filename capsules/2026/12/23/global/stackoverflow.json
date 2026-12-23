@@ -1,0 +1,243 @@
+[
+  {
+    "title": "Tesseract.js 7: how to improve accuracy on phone photos of business cards with Indian scripts (offline PWA)?",
+    "score": -2,
+    "views": 26,
+    "answers": 0,
+    "tags": [
+      "javascript",
+      "ocr",
+      "tesseract",
+      "tesseract.js"
+    ],
+    "link": "https://stackoverflow.com/questions/80024320/tesseract-js-7-how-to-improve-accuracy-on-phone-photos-of-business-cards-with-i"
+  },
+  {
+    "title": "How to enable the Apple Native CCID Driver?",
+    "score": 0,
+    "views": 15,
+    "answers": 0,
+    "tags": [
+      "macos"
+    ],
+    "link": "https://stackoverflow.com/questions/80024319/how-to-enable-the-apple-native-ccid-driver"
+  },
+  {
+    "title": "MongoDB nested array update overwrites fields in other array elements",
+    "score": 1,
+    "views": 39,
+    "answers": 1,
+    "tags": [
+      "mongodb"
+    ],
+    "link": "https://stackoverflow.com/questions/80024314/mongodb-nested-array-update-overwrites-fields-in-other-array-elements"
+  },
+  {
+    "title": "Can Flink CDC continue consuming data based on the binlog filename and position after a primary node failover in PolarDB MySQL 8.0?",
+    "score": 0,
+    "views": 22,
+    "answers": 0,
+    "tags": [
+      "mysql",
+      "apache-flink",
+      "change-data-capture",
+      "polardb",
+      "binlog"
+    ],
+    "link": "https://stackoverflow.com/questions/80024317/can-flink-cdc-continue-consuming-data-based-on-the-binlog-filename-and-position"
+  },
+  {
+    "title": "On UI Component Handoff Between Figma and App Clients",
+    "score": -1,
+    "views": 32,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "android",
+      "ios",
+      "figma"
+    ],
+    "link": "https://stackoverflow.com/questions/80024310/on-ui-component-handoff-between-figma-and-app-clients"
+  },
+  {
+    "title": "Can MySQL reduce row lock contention on hot-row updates the way PolarDB&#39;s &quot;hot row optimization&quot; does?",
+    "score": 1,
+    "views": 31,
+    "answers": 0,
+    "tags": [
+      "polardb"
+    ],
+    "link": "https://stackoverflow.com/questions/80024312/can-mysql-reduce-row-lock-contention-on-hot-row-updates-the-way-polardbs-hot-r"
+  },
+  {
+    "title": "window.AudioContextg.gain.setValueAtTime",
+    "score": -1,
+    "views": 31,
+    "answers": 0,
+    "tags": [
+      "tooling-recommendation",
+      "javascript"
+    ],
+    "link": "https://stackoverflow.com/questions/80024307/window-audiocontextg-gain-setvalueattime"
+  },
+  {
+    "title": "Postgres SQL query to unpack jsonb array into columns",
+    "score": 2,
+    "views": 79,
+    "answers": 1,
+    "tags": [
+      "postgresql",
+      "jsonb",
+      "jsonb-array-elements"
+    ],
+    "link": "https://stackoverflow.com/questions/80024304/postgres-sql-query-to-unpack-jsonb-array-into-columns"
+  },
+  {
+    "title": "nRF5340 custom board: receives and answers scan requests, but advertising is never seen by any phone/PC",
+    "score": -4,
+    "views": 57,
+    "answers": 0,
+    "tags": [
+      "bluetooth-lowenergy"
+    ],
+    "link": "https://stackoverflow.com/questions/80024301/nrf5340-custom-board-receives-and-answers-scan-requests-but-advertising-is-nev"
+  },
+  {
+    "title": "How to determine time &amp; space complexity for 2 backtracking solutions for a combination sum",
+    "score": -3,
+    "views": 78,
+    "answers": 0,
+    "tags": [
+      "python",
+      "recursion",
+      "time-complexity",
+      "backtracking",
+      "space-complexity"
+    ],
+    "link": "https://stackoverflow.com/questions/80024298/how-to-determine-time-space-complexity-for-2-backtracking-solutions-for-a-comb"
+  },
+  {
+    "title": "Converting bytearray to integer",
+    "score": 1,
+    "views": 139,
+    "answers": 1,
+    "tags": [
+      "python",
+      "bluetooth-lowenergy",
+      "esp32"
+    ],
+    "link": "https://stackoverflow.com/questions/80024290/converting-bytearray-to-integer"
+  },
+  {
+    "title": "How to implement IntoElement for Option&lt;String&gt; to satisfy trait error?",
+    "score": -3,
+    "views": 86,
+    "answers": 0,
+    "tags": [
+      "rust",
+      "sqlx",
+      "gpui"
+    ],
+    "link": "https://stackoverflow.com/questions/80024294/how-to-implement-intoelement-for-optionstring-to-satisfy-trait-error"
+  },
+  {
+    "title": "Why does my script using angr only try to input empty strings?",
+    "score": 5,
+    "views": 180,
+    "answers": 1,
+    "tags": [
+      "python",
+      "reverse-engineering",
+      "cracking",
+      "angr"
+    ],
+    "link": "https://stackoverflow.com/questions/80024259/why-does-my-script-using-angr-only-try-to-input-empty-strings"
+  },
+  {
+    "title": "Confusion about shared pointers and destructors",
+    "score": 1,
+    "views": 164,
+    "answers": 1,
+    "tags": [
+      "c++",
+      "inheritance",
+      "overriding",
+      "destructor",
+      "smart-pointers"
+    ],
+    "link": "https://stackoverflow.com/questions/80024258/confusion-about-shared-pointers-and-destructors"
+  },
+  {
+    "title": "Fast shutdown times out after upgrading PolarDB PostgreSQL 14 to PostgreSQL 16",
+    "score": 0,
+    "views": 158,
+    "answers": 1,
+    "tags": [
+      "postgresql",
+      "polardb"
+    ],
+    "link": "https://stackoverflow.com/questions/80024234/fast-shutdown-times-out-after-upgrading-polardb-postgresql-14-to-postgresql-16"
+  },
+  {
+    "title": "Minecraft Session Token Grabber",
+    "score": -13,
+    "views": 142,
+    "answers": 0,
+    "tags": [
+      "javascript",
+      "minecraft"
+    ],
+    "link": "https://stackoverflow.com/questions/80024287/minecraft-session-token-grabber"
+  },
+  {
+    "title": "MSVC emits only the first `_mm_prefetch` of a short loop: permitted optimization or a compiler bug?",
+    "score": 3,
+    "views": 99,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "visual-c++",
+      "compiler-optimization",
+      "intrinsics",
+      "prefetch"
+    ],
+    "link": "https://stackoverflow.com/questions/80024281/msvc-emits-only-the-first-mm-prefetch-of-a-short-loop-permitted-optimization"
+  },
+  {
+    "title": "What is preventing my Azure webapp from working properly?",
+    "score": -7,
+    "views": 120,
+    "answers": 0,
+    "tags": [
+      "javascript",
+      "html",
+      "node.js",
+      "azure"
+    ],
+    "link": "https://stackoverflow.com/questions/80024283/what-is-preventing-my-azure-webapp-from-working-properly"
+  },
+  {
+    "title": "Remove rows based on if they have 2 or more NA&#39;s across multiple timepoints",
+    "score": -2,
+    "views": 122,
+    "answers": 0,
+    "tags": [
+      "r"
+    ],
+    "link": "https://stackoverflow.com/questions/80024241/remove-rows-based-on-if-they-have-2-or-more-nas-across-multiple-timepoints"
+  },
+  {
+    "title": "Best approach to prevent duplicate inserts in SQL Server during concurrent executions - direct INSERT vs stored procedure?",
+    "score": -2,
+    "views": 227,
+    "answers": 1,
+    "tags": [
+      "best-practices",
+      "sql-server",
+      "concurrency",
+      "transactions",
+      "locking"
+    ],
+    "link": "https://stackoverflow.com/questions/80024185/best-approach-to-prevent-duplicate-inserts-in-sql-server-during-concurrent-execu"
+  }
+]
