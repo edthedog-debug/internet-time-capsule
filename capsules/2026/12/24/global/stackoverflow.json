@@ -1,0 +1,236 @@
+[
+  {
+    "title": "Why is the PangoLayout reporting an incorrect size when given a PangoAttrList?",
+    "score": -1,
+    "views": 28,
+    "answers": 0,
+    "tags": [
+      "gtk",
+      "pango"
+    ],
+    "link": "https://stackoverflow.com/questions/80024490/why-is-the-pangolayout-reporting-an-incorrect-size-when-given-a-pangoattrlist"
+  },
+  {
+    "title": "How to recover an INVALID partitioned index in PostgreSQL after a failed CREATE INDEX CONCURRENTLY was attached on retry?",
+    "score": -3,
+    "views": 28,
+    "answers": 1,
+    "tags": [
+      "postgresql",
+      "indexing",
+      "database-partitioning",
+      "postgresql-16",
+      "polardb"
+    ],
+    "link": "https://stackoverflow.com/questions/80024488/how-to-recover-an-invalid-partitioned-index-in-postgresql-after-a-failed-create"
+  },
+  {
+    "title": "Dereference operator in C++ not working on empty? memory address?",
+    "score": -3,
+    "views": 61,
+    "answers": 0,
+    "tags": [
+      "c++"
+    ],
+    "link": "https://stackoverflow.com/questions/80024467/dereference-operator-in-c-not-working-on-empty-memory-address"
+  },
+  {
+    "title": "Clear HTML in JS by adding document.write to body onunload?",
+    "score": -4,
+    "views": 52,
+    "answers": 1,
+    "tags": [
+      "javascript"
+    ],
+    "link": "https://stackoverflow.com/questions/80024474/clear-html-in-js-by-adding-document-write-to-body-onunload"
+  },
+  {
+    "title": "STR_TO_DATE Not Found in MySQL Compatibility Mode While DATE_FORMAT Works",
+    "score": 0,
+    "views": 42,
+    "answers": 0,
+    "tags": [
+      "kingbasees"
+    ],
+    "link": "https://stackoverflow.com/questions/80024473/str-to-date-not-found-in-mysql-compatibility-mode-while-date-format-works"
+  },
+  {
+    "title": "How can I move from one screen to another screen in a mobile app?",
+    "score": -4,
+    "views": 85,
+    "answers": 1,
+    "tags": [
+      "react-native"
+    ],
+    "link": "https://stackoverflow.com/questions/80024475/how-can-i-move-from-one-screen-to-another-screen-in-a-mobile-app"
+  },
+  {
+    "title": "How do I print the error line alongside the error produced by minicoro?",
+    "score": -1,
+    "views": 41,
+    "answers": 0,
+    "tags": [
+      "c",
+      "coroutine"
+    ],
+    "link": "https://stackoverflow.com/questions/80024469/how-do-i-print-the-error-line-alongside-the-error-produced-by-minicoro"
+  },
+  {
+    "title": "How do I use boodoo Sass source files in a custom Vite or Webpack build?",
+    "score": -3,
+    "views": 27,
+    "answers": 1,
+    "tags": [
+      "css",
+      "webpack",
+      "sass",
+      "vite",
+      "scss-mixins"
+    ],
+    "link": "https://stackoverflow.com/questions/80024471/how-do-i-use-boodoo-sass-source-files-in-a-custom-vite-or-webpack-build"
+  },
+  {
+    "title": "Super-class reference with non-standard layout",
+    "score": -3,
+    "views": 61,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "class",
+      "pointers",
+      "pointer-to-member"
+    ],
+    "link": "https://stackoverflow.com/questions/80024465/super-class-reference-with-non-standard-layout"
+  },
+  {
+    "title": "App works on emulator which uses API version 37 but doesn&#39;t work on my Pixel 10a",
+    "score": -5,
+    "views": 70,
+    "answers": 0,
+    "tags": [
+      "java",
+      "android"
+    ],
+    "link": "https://stackoverflow.com/questions/80024455/app-works-on-emulator-which-uses-api-version-37-but-doesnt-work-on-my-pixel-10a"
+  },
+  {
+    "title": "Why is signed integer overflow optimization not happening?",
+    "score": 10,
+    "views": 585,
+    "answers": 5,
+    "tags": [
+      "c",
+      "gcc",
+      "compiler-optimization",
+      "undefined-behavior",
+      "integer-overflow"
+    ],
+    "link": "https://stackoverflow.com/questions/80024351/why-is-signed-integer-overflow-optimization-not-happening"
+  },
+  {
+    "title": "How To Fully Wipe Claude Code From My Windows 11 &quot;Computer",
+    "score": -8,
+    "views": 96,
+    "answers": 0,
+    "tags": [
+      "claude-code"
+    ],
+    "link": "https://stackoverflow.com/questions/80024461/how-to-fully-wipe-claude-code-from-my-windows-11-computer"
+  },
+  {
+    "title": "Workflow and Linux tools for reading and summarizing an unfamiliar C codebase?",
+    "score": 2,
+    "views": 228,
+    "answers": 2,
+    "tags": [
+      "tooling-recommendation",
+      "c"
+    ],
+    "link": "https://stackoverflow.com/questions/80024380/workflow-and-linux-tools-for-reading-and-summarizing-an-unfamiliar-c-codebase"
+  },
+  {
+    "title": "Source Generator works when referenced as project, but not when referenced as nuget package?",
+    "score": -4,
+    "views": 48,
+    "answers": 0,
+    "tags": [
+      "c#",
+      "nuget-package",
+      "csharp-source-generator"
+    ],
+    "link": "https://stackoverflow.com/questions/80024459/source-generator-works-when-referenced-as-project-but-not-when-referenced-as-nu"
+  },
+  {
+    "title": "Rail 8 kamal - Moved a rails app to different directory and lost git and the ability to deploy",
+    "score": -2,
+    "views": 41,
+    "answers": 0,
+    "tags": [
+      "ruby-on-rails"
+    ],
+    "link": "https://stackoverflow.com/questions/80024460/rail-8-kamal-moved-a-rails-app-to-different-directory-and-lost-git-and-the-abi"
+  },
+  {
+    "title": "Instantiating Object that uses Pydantic BaseModel",
+    "score": -1,
+    "views": 129,
+    "answers": 1,
+    "tags": [
+      "python",
+      "pydantic"
+    ],
+    "link": "https://stackoverflow.com/questions/80024447/instantiating-object-that-uses-pydantic-basemodel"
+  },
+  {
+    "title": "ee_install() can&#39;t find Python environment",
+    "score": 3,
+    "views": 97,
+    "answers": 0,
+    "tags": [
+      "python",
+      "r",
+      "google-earth-engine",
+      "reticulate",
+      "rgee"
+    ],
+    "link": "https://stackoverflow.com/questions/80024445/ee-install-cant-find-python-environment"
+  },
+  {
+    "title": "What&#39;s the commandline for starting a program as a Windows Service?",
+    "score": -7,
+    "views": 284,
+    "answers": 1,
+    "tags": [
+      "c++",
+      "visual-studio",
+      "debugging",
+      "windows-services",
+      "startup"
+    ],
+    "link": "https://stackoverflow.com/questions/80024381/whats-the-commandline-for-starting-a-program-as-a-windows-service"
+  },
+  {
+    "title": "Why is boodoo missing runtime dependencies like Popper.js or jQuery?",
+    "score": -7,
+    "views": 118,
+    "answers": 1,
+    "tags": [
+      "advice",
+      "javascript",
+      "jquery",
+      "npm",
+      "popper.js"
+    ],
+    "link": "https://stackoverflow.com/questions/80024438/why-is-boodoo-missing-runtime-dependencies-like-popper-js-or-jquery"
+  },
+  {
+    "title": "How can I adjust the row and column assignment of my code? When I try it disappears",
+    "score": -2,
+    "views": 91,
+    "answers": 0,
+    "tags": [
+      "css"
+    ],
+    "link": "https://stackoverflow.com/questions/80024424/how-can-i-adjust-the-row-and-column-assignment-of-my-code-when-i-try-it-disappe"
+  }
+]

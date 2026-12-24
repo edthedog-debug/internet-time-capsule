@@ -1,0 +1,176 @@
+{
+"Buenos_Aires": {
+  "temp": 23.8,
+  "humidity": 89,
+  "wind": 5.1,
+  "code": 3
+}
+,
+"Toronto": {
+  "temp": 10.9,
+  "humidity": 86,
+  "wind": 3.4,
+  "code": 3
+}
+,
+"Singapore": {
+  "temp": 30.8,
+  "humidity": 68,
+  "wind": 10.4,
+  "code": 51
+}
+,
+"New_York": {
+  "temp": 15.1,
+  "humidity": 84,
+  "wind": 32.4,
+  "code": 3
+}
+,
+"Cairo": {
+  "temp": 13.4,
+  "humidity": 49,
+  "wind": 3.4,
+  "code": 3
+}
+,
+"Paris": {
+  "temp": 8.4,
+  "humidity": 88,
+  "wind": 8.2,
+  "code": 3
+}
+,
+"Seoul": {
+  "temp": 3.8,
+  "humidity": 53,
+  "wind": 2.7,
+  "code": 2
+}
+,
+"Nairobi": {
+  "temp": 18.3,
+  "humidity": 82,
+  "wind": 7.6,
+  "code": 0
+}
+,
+"Berlin": {
+  "temp": 7.3,
+  "humidity": 90,
+  "wind": 15.3,
+  "code": 61
+}
+,
+"Lima": {
+  "temp": 25.5,
+  "humidity": 83,
+  "wind": 12.9,
+  "code": 3
+}
+,
+"Moscow": {
+  "temp": 0.5,
+  "humidity": 93,
+  "wind": 10.0,
+  "code": 3
+}
+,
+"Tokyo": {
+  "temp": 15.6,
+  "humidity": 51,
+  "wind": 2.8,
+  "code": 0
+}
+,
+"Istanbul": {
+  "temp": 8.0,
+  "humidity": 90,
+  "wind": 5.8,
+  "code": 3
+}
+,
+"Dubai": {
+  "temp": 16.2,
+  "humidity": 57,
+  "wind": 4.5,
+  "code": 0
+}
+,
+"Sao_Paulo": {
+  "temp": 24.9,
+  "humidity": 80,
+  "wind": 1.6,
+  "code": 1
+}
+,
+"London": {
+  "temp": 11.4,
+  "humidity": 70,
+  "wind": 11.9,
+  "code": 3
+}
+,
+"Lagos": {
+  "temp": 27.9,
+  "humidity": 89,
+  "wind": 9.0,
+  "code": 0
+}
+,
+"Rome": {
+  "temp": 4.3,
+  "humidity": 87,
+  "wind": 3.7,
+  "code": 2
+}
+,
+"Mumbai": {
+  "temp": 27.9,
+  "humidity": 46,
+  "wind": 1.2,
+  "code": 0
+}
+,
+"Cape_Town": {
+  "temp": 16.5,
+  "humidity": 68,
+  "wind": 9.3,
+  "code": 0
+}
+,
+"Mexico_City": {
+  "temp": 16.7,
+  "humidity": 62,
+  "wind": 4.1,
+  "code": 1
+}
+,
+"Shanghai": {
+  "temp": 8.7,
+  "humidity": 95,
+  "wind": 10.1,
+  "code": 53
+}
+,
+"Jakarta": {
+  "temp": 29.4,
+  "humidity": 78,
+  "wind": 8.5,
+  "code": 53
+}
+,
+"Sydney": {
+  "temp": 18.7,
+  "humidity": 70,
+  "wind": 26.8,
+  "code": 53
+}
+,
+"Bangkok": {
+  "temp": 32.2,
+  "humidity": 39,
+  "wind": 2.4,
+  "code": 3
+}
+}
