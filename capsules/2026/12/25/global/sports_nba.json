@@ -1,0 +1,42 @@
+[
+  {
+    "home": "New York Knicks",
+    "away": "San Antonio Spurs",
+    "home_score": "0",
+    "away_score": "0",
+    "status": "STATUS_SCHEDULED",
+    "date": "2026-12-25T17:00Z"
+  },
+  {
+    "home": "Boston Celtics",
+    "away": "Miami Heat",
+    "home_score": "0",
+    "away_score": "0",
+    "status": "STATUS_SCHEDULED",
+    "date": "2026-12-25T19:30Z"
+  },
+  {
+    "home": "Los Angeles Lakers",
+    "away": "Philadelphia 76ers",
+    "home_score": "0",
+    "away_score": "0",
+    "status": "STATUS_SCHEDULED",
+    "date": "2026-12-25T22:00Z"
+  },
+  {
+    "home": "Minnesota Timberwolves",
+    "away": "Oklahoma City Thunder",
+    "home_score": "0",
+    "away_score": "0",
+    "status": "STATUS_SCHEDULED",
+    "date": "2026-12-26T01:00Z"
+  },
+  {
+    "home": "Golden State Warriors",
+    "away": "Denver Nuggets",
+    "home_score": "0",
+    "away_score": "0",
+    "status": "STATUS_SCHEDULED",
+    "date": "2026-12-26T03:30Z"
+  }
+]
