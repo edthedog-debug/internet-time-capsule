@@ -1,0 +1,243 @@
+[
+  {
+    "title": "How can I restrict a Google Apps Script to One Sheet, One Folder? e.g. One Small sandbox",
+    "score": -2,
+    "views": 24,
+    "answers": 0,
+    "tags": [
+      "google-sheets",
+      "google-apps-script",
+      "google-drive-api",
+      "google-sheets-api",
+      "sandbox"
+    ],
+    "link": "https://stackoverflow.com/questions/80024703/how-can-i-restrict-a-google-apps-script-to-one-sheet-one-folder-e-g-one-small"
+  },
+  {
+    "title": "Can not figure out how to connectet ir remote to bbc micro bit",
+    "score": -4,
+    "views": 55,
+    "answers": 0,
+    "tags": [
+      "bbc-microbit"
+    ],
+    "link": "https://stackoverflow.com/questions/80024698/can-not-figure-out-how-to-connectet-ir-remote-to-bbc-micro-bit"
+  },
+  {
+    "title": "Why does strncpy break inside a for-loop?",
+    "score": 9,
+    "views": 585,
+    "answers": 4,
+    "tags": [
+      "c",
+      "printf",
+      "c-strings",
+      "variable-length-array",
+      "strncpy"
+    ],
+    "link": "https://stackoverflow.com/questions/80024615/why-does-strncpy-break-inside-a-for-loop"
+  },
+  {
+    "title": "How can I find the largest element in an array using C?",
+    "score": -3,
+    "views": 267,
+    "answers": 3,
+    "tags": [
+      "arrays",
+      "c"
+    ],
+    "link": "https://stackoverflow.com/questions/80024660/how-can-i-find-the-largest-element-in-an-array-using-c"
+  },
+  {
+    "title": "How to bold a partial line of text in R Shiny renderPrint",
+    "score": 0,
+    "views": 77,
+    "answers": 1,
+    "tags": [
+      "r",
+      "shiny",
+      "font-style"
+    ],
+    "link": "https://stackoverflow.com/questions/80024694/how-to-bold-a-partial-line-of-text-in-r-shiny-renderprint"
+  },
+  {
+    "title": "can not load muse glimmer in localai server",
+    "score": -7,
+    "views": 52,
+    "answers": 0,
+    "tags": [
+      "localai",
+      "muse-glimmer"
+    ],
+    "link": "https://stackoverflow.com/questions/80024693/can-not-load-muse-glimmer-in-localai-server"
+  },
+  {
+    "title": "ID of last created Listing somehow increments when fetching it by its ID",
+    "score": 2,
+    "views": 95,
+    "answers": 1,
+    "tags": [
+      "sql",
+      "laravel",
+      "postgresql",
+      "testing"
+    ],
+    "link": "https://stackoverflow.com/questions/80024634/id-of-last-created-listing-somehow-increments-when-fetching-it-by-its-id"
+  },
+  {
+    "title": "How to test an error that is unreachable only because a database function guarantees valid data?",
+    "score": 0,
+    "views": 144,
+    "answers": 1,
+    "tags": [
+      ".net",
+      "postgresql",
+      "unit-testing",
+      "integration-testing"
+    ],
+    "link": "https://stackoverflow.com/questions/80024671/how-to-test-an-error-that-is-unreachable-only-because-a-database-function-guaran"
+  },
+  {
+    "title": "OpenCode 2.6.7 OAuth authentication fails with invalid_client against Stack Overflow for Agents MCP",
+    "score": -2,
+    "views": 159,
+    "answers": 0,
+    "tags": [
+      "windows",
+      "model-context-protocol",
+      "mcp-server"
+    ],
+    "link": "https://stackoverflow.com/questions/80024682/opencode-2-6-7-oauth-authentication-fails-with-invalid-client-against-stack-over"
+  },
+  {
+    "title": "OpenCode go or Open router 10$",
+    "score": -12,
+    "views": 173,
+    "answers": 0,
+    "tags": [
+      "tooling-recommendation",
+      "python",
+      "rust",
+      "artificial-intelligence",
+      "openrouter"
+    ],
+    "link": "https://stackoverflow.com/questions/80024681/opencode-go-or-open-router-10"
+  },
+  {
+    "title": "best practices for stra - java - Laod - Service",
+    "score": -8,
+    "views": 118,
+    "answers": 1,
+    "tags": [
+      "java"
+    ],
+    "link": "https://stackoverflow.com/questions/80024675/best-practices-for-stra-java-laod-service"
+  },
+  {
+    "title": "ADO.NET Kdbndp throws ArgumentOutOfRangeException when executing parameterizes queries",
+    "score": 2,
+    "views": 94,
+    "answers": 1,
+    "tags": [
+      "c#",
+      ".net",
+      "ado.net"
+    ],
+    "link": "https://stackoverflow.com/questions/80024607/ado-net-kdbndp-throws-argumentoutofrangeexception-when-executing-parameterizes-q"
+  },
+  {
+    "title": "Why does dialog::backdrop disappear immediately on close() despite transition-behavior: allow-discrete?",
+    "score": 2,
+    "views": 109,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "html",
+      "css-transitions"
+    ],
+    "link": "https://stackoverflow.com/questions/80024648/why-does-dialogbackdrop-disappear-immediately-on-close-despite-transition-be"
+  },
+  {
+    "title": "PyCharm doesn&#39;t display some part of a class documentation",
+    "score": -3,
+    "views": 256,
+    "answers": 1,
+    "tags": [
+      "python",
+      "pycharm"
+    ],
+    "link": "https://stackoverflow.com/questions/80024613/pycharm-doesnt-display-some-part-of-a-class-documentation"
+  },
+  {
+    "title": "Why does GCC optimize away signed integer overflow checks on x86-64?",
+    "score": -9,
+    "views": 154,
+    "answers": 0,
+    "tags": [
+      "c"
+    ],
+    "link": "https://stackoverflow.com/questions/80024637/why-does-gcc-optimize-away-signed-integer-overflow-checks-on-x86-64"
+  },
+  {
+    "title": "Does it make sense to be warned of &quot;‘&lt;unknown&gt;’ may be used uninitialized&quot;?",
+    "score": -1,
+    "views": 135,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "compiler-warnings",
+      "nvcc",
+      "unused-variables"
+    ],
+    "link": "https://stackoverflow.com/questions/80024635/does-it-make-sense-to-be-warned-of-unknown-may-be-used-uninitialized"
+  },
+  {
+    "title": "How should an allocator-aware container define a self-referential node pointer when using SoA layout allocation?",
+    "score": 1,
+    "views": 72,
+    "answers": 0,
+    "tags": [
+      "c++",
+      "c++11",
+      "containers",
+      "allocator",
+      "libc++"
+    ],
+    "link": "https://stackoverflow.com/questions/80024633/how-should-an-allocator-aware-container-define-a-self-referential-node-pointer-w"
+  },
+  {
+    "title": "node.js module to move the mouse that supports wayland, x11, and windows",
+    "score": -9,
+    "views": 140,
+    "answers": 0,
+    "tags": [
+      "tooling-recommendation",
+      "javascript",
+      "node.js"
+    ],
+    "link": "https://stackoverflow.com/questions/80024570/node-js-module-to-move-the-mouse-that-supports-wayland-x11-and-windows"
+  },
+  {
+    "title": "How to automatically calculate equipment loan due dates in MySQL?",
+    "score": -5,
+    "views": 132,
+    "answers": 0,
+    "tags": [
+      "mysql",
+      "calculated-columns",
+      "virtual-column"
+    ],
+    "link": "https://stackoverflow.com/questions/80024581/how-to-automatically-calculate-equipment-loan-due-dates-in-mysql"
+  },
+  {
+    "title": "How to add action listener to JComboBox",
+    "score": 1,
+    "views": 118,
+    "answers": 1,
+    "tags": [
+      "java",
+      "combobox"
+    ],
+    "link": "https://stackoverflow.com/questions/80024596/how-to-add-action-listener-to-jcombobox"
+  }
+]
