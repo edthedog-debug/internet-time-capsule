@@ -1,0 +1,242 @@
+[
+  {
+    "title": "How can I check whether an iText paragraph has a stroke color set?",
+    "score": 1,
+    "views": 15,
+    "answers": 0,
+    "tags": [
+      "java",
+      "itext7"
+    ],
+    "link": "https://stackoverflow.com/questions/80024918/how-can-i-check-whether-an-itext-paragraph-has-a-stroke-color-set"
+  },
+  {
+    "title": "Temml.js rendering of tagged equations: unable to get tag aligned to right end of block",
+    "score": 1,
+    "views": 11,
+    "answers": 0,
+    "tags": [
+      "mathml"
+    ],
+    "link": "https://stackoverflow.com/questions/80024921/temml-js-rendering-of-tagged-equations-unable-to-get-tag-aligned-to-right-end-o"
+  },
+  {
+    "title": "How do I make Chromium use the custom font I have on my website?",
+    "score": 0,
+    "views": 21,
+    "answers": 0,
+    "tags": [
+      "html",
+      "css",
+      "webfonts"
+    ],
+    "link": "https://stackoverflow.com/questions/80024914/how-do-i-make-chromium-use-the-custom-font-i-have-on-my-website"
+  },
+  {
+    "title": "Preventing volume controls from reaching guest os in vmware?",
+    "score": 0,
+    "views": 20,
+    "answers": 0,
+    "tags": [
+      "ubuntu",
+      "kde-plasma",
+      "vmware-workstation",
+      "vmware-tools"
+    ],
+    "link": "https://stackoverflow.com/questions/80024917/preventing-volume-controls-from-reaching-guest-os-in-vmware"
+  },
+  {
+    "title": "Why does MilvusClient.search_iterator() fail with VECTOR_BINARY when using a BIN_IVF_FLAT index?",
+    "score": 0,
+    "views": 17,
+    "answers": 0,
+    "tags": [
+      "python",
+      "numpy",
+      "binary",
+      "iterator",
+      "milvus"
+    ],
+    "link": "https://stackoverflow.com/questions/80024915/why-does-milvusclient-search-iterator-fail-with-vector-binary-when-using-a-bin"
+  },
+  {
+    "title": "Why does Milvus Lite raise ModuleNotFoundError for pkg_resources even though setuptools is installed?",
+    "score": 0,
+    "views": 14,
+    "answers": 1,
+    "tags": [
+      "python",
+      "database",
+      "pip",
+      "setuptools",
+      "milvus"
+    ],
+    "link": "https://stackoverflow.com/questions/80024916/why-does-milvus-lite-raise-modulenotfounderror-for-pkg-resources-even-though-set"
+  },
+  {
+    "title": "Pivot sensor readings into one column per sensor",
+    "score": 0,
+    "views": 26,
+    "answers": 0,
+    "tags": [
+      "panel",
+      "dolphindb"
+    ],
+    "link": "https://stackoverflow.com/questions/80024908/pivot-sensor-readings-into-one-column-per-sensor"
+  },
+  {
+    "title": "How to modify Python to recognise multi-line comment delimiters",
+    "score": -2,
+    "views": 97,
+    "answers": 0,
+    "tags": [
+      "python",
+      "abstract-syntax-tree",
+      "python-internals"
+    ],
+    "link": "https://stackoverflow.com/questions/80024898/how-to-modify-python-to-recognise-multi-line-comment-delimiters"
+  },
+  {
+    "title": "viscose underlining #include &lt;Arduino.h&gt; even though it compiles fine",
+    "score": -3,
+    "views": 49,
+    "answers": 0,
+    "tags": [
+      "vs-code",
+      "platformio"
+    ],
+    "link": "https://stackoverflow.com/questions/80024902/viscose-underlining-include-arduino-h-even-though-it-compiles-fine"
+  },
+  {
+    "title": "Why Delphi 64bit evaluates wrongly a NIL Object?",
+    "score": -2,
+    "views": 46,
+    "answers": 0,
+    "tags": [
+      "delphi",
+      "delphi-12-athens"
+    ],
+    "link": "https://stackoverflow.com/questions/80024899/why-delphi-64bit-evaluates-wrongly-a-nil-object"
+  },
+  {
+    "title": "When an Integer overflow happens in java, how is the number determined?",
+    "score": -3,
+    "views": 35,
+    "answers": 0,
+    "tags": [
+      "java",
+      "integer",
+      "long-integer",
+      "integer-overflow"
+    ],
+    "link": "https://stackoverflow.com/questions/80024897/when-an-integer-overflow-happens-in-java-how-is-the-number-determined"
+  },
+  {
+    "title": "How can I do the 2 step verification?",
+    "score": -6,
+    "views": 43,
+    "answers": 0,
+    "tags": [
+      "android"
+    ],
+    "link": "https://stackoverflow.com/questions/80024896/how-can-i-do-the-2-step-verification"
+  },
+  {
+    "title": "Java classloader for all classes in a jar",
+    "score": 0,
+    "views": 94,
+    "answers": 0,
+    "tags": [
+      "java",
+      "jar",
+      "classloader"
+    ],
+    "link": "https://stackoverflow.com/questions/80024886/java-classloader-for-all-classes-in-a-jar"
+  },
+  {
+    "title": "Is there a direct way to install specifically the Boost.Beast library? preferably without a C++ package manager",
+    "score": 1,
+    "views": 82,
+    "answers": 1,
+    "tags": [
+      "boost",
+      "package-managers",
+      "boost-beast"
+    ],
+    "link": "https://stackoverflow.com/questions/80024878/is-there-a-direct-way-to-install-specifically-the-boost-beast-library-preferabl"
+  },
+  {
+    "title": "If we declare int **p = malloc(sizeof(int *) * i), what is p + j and what is p[k] + j?",
+    "score": -4,
+    "views": 188,
+    "answers": 1,
+    "tags": [
+      "arrays",
+      "c",
+      "pointers",
+      "double-pointer"
+    ],
+    "link": "https://stackoverflow.com/questions/80024862/if-we-declare-int-p-mallocsizeofint-i-what-is-p-j-and-what-is-pk"
+  },
+  {
+    "title": "How do I detect a certin photon player clone and use a script in it for C# Unity?",
+    "score": -6,
+    "views": 59,
+    "answers": 0,
+    "tags": [
+      "c#",
+      "unity-game-engine",
+      "photon",
+      "photon-pun"
+    ],
+    "link": "https://stackoverflow.com/questions/80024885/how-do-i-detect-a-certin-photon-player-clone-and-use-a-script-in-it-for-c-unity"
+  },
+  {
+    "title": "Error when trying to play video with tkvideoplayer",
+    "score": 1,
+    "views": 132,
+    "answers": 1,
+    "tags": [
+      "python",
+      "tkinter",
+      "pyav"
+    ],
+    "link": "https://stackoverflow.com/questions/80024845/error-when-trying-to-play-video-with-tkvideoplayer"
+  },
+  {
+    "title": "Unexpected slowness of 16-bit memory operations comparing to 8-bit, 32-bit and 64-bit operations",
+    "score": 5,
+    "views": 218,
+    "answers": 1,
+    "tags": [
+      "c++",
+      "assembly",
+      "x86"
+    ],
+    "link": "https://stackoverflow.com/questions/80024850/unexpected-slowness-of-16-bit-memory-operations-comparing-to-8-bit-32-bit-and-6"
+  },
+  {
+    "title": "color rendering problem in desktop and phones",
+    "score": -6,
+    "views": 69,
+    "answers": 0,
+    "tags": [
+      "colors",
+      "rendering"
+    ],
+    "link": "https://stackoverflow.com/questions/80024883/color-rendering-problem-in-desktop-and-phones"
+  },
+  {
+    "title": "Conventions for putting version code + number into apk file name",
+    "score": -2,
+    "views": 123,
+    "answers": 1,
+    "tags": [
+      "best-practices",
+      "android",
+      "apk",
+      "filenames"
+    ],
+    "link": "https://stackoverflow.com/questions/80024821/conventions-for-putting-version-code-number-into-apk-file-name"
+  }
+]
