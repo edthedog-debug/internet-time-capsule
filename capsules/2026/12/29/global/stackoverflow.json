@@ -1,0 +1,235 @@
+[
+  {
+    "title": "How do I nest rounded corners so they align perfectly?",
+    "score": 0,
+    "views": 53,
+    "answers": 1,
+    "tags": [
+      "android",
+      "android-jetpack-compose",
+      "border",
+      "border-radius"
+    ],
+    "link": "https://stackoverflow.com/questions/80025065/how-do-i-nest-rounded-corners-so-they-align-perfectly"
+  },
+  {
+    "title": "Data redesign for aggregation",
+    "score": -2,
+    "views": 28,
+    "answers": 0,
+    "tags": [
+      "sql",
+      "tableau-api"
+    ],
+    "link": "https://stackoverflow.com/questions/80025063/data-redesign-for-aggregation"
+  },
+  {
+    "title": "vue + chartjs raises &quot;Missing ref owner&quot;",
+    "score": -2,
+    "views": 36,
+    "answers": 0,
+    "tags": [
+      "vue.js",
+      "chart.js",
+      "vue-chartjs"
+    ],
+    "link": "https://stackoverflow.com/questions/80025052/vue-chartjs-raises-missing-ref-owner"
+  },
+  {
+    "title": "Having trouble with mincoro&#39;s yield/resume",
+    "score": -3,
+    "views": 42,
+    "answers": 0,
+    "tags": [
+      "c",
+      "game-engine",
+      "coroutine"
+    ],
+    "link": "https://stackoverflow.com/questions/80025060/having-trouble-with-mincoros-yield-resume"
+  },
+  {
+    "title": "Why does unix_timestamp() still fail the IMMUTABLE check in a KingbaseES partition key after being redefined?",
+    "score": 2,
+    "views": 40,
+    "answers": 0,
+    "tags": [
+      "mysql",
+      "migration"
+    ],
+    "link": "https://stackoverflow.com/questions/80025056/why-does-unix-timestamp-still-fail-the-immutable-check-in-a-kingbasees-partiti"
+  },
+  {
+    "title": "libreoffice-calc Custom Function getData(?) and getFormula()",
+    "score": 0,
+    "views": 24,
+    "answers": 0,
+    "tags": [
+      "libreoffice-calc",
+      "basic"
+    ],
+    "link": "https://stackoverflow.com/questions/80025053/libreoffice-calc-custom-function-getdata-and-getformula"
+  },
+  {
+    "title": "How to render an AdaptiveIconDrawable monochrome in Jetpack Compose?",
+    "score": 0,
+    "views": 22,
+    "answers": 0,
+    "tags": [
+      "android",
+      "android-jetpack-compose"
+    ],
+    "link": "https://stackoverflow.com/questions/80025054/how-to-render-an-adaptiveicondrawable-monochrome-in-jetpack-compose"
+  },
+  {
+    "title": "Return all quote rows tied for the widest spread at each snapshot",
+    "score": 0,
+    "views": 20,
+    "answers": 0,
+    "tags": [
+      "sql",
+      "dolphindb"
+    ],
+    "link": "https://stackoverflow.com/questions/80025055/return-all-quote-rows-tied-for-the-widest-spread-at-each-snapshot"
+  },
+  {
+    "title": "How do I determine where a LazyLock&lt;Mutex&lt;SomeType&gt;&gt; lock is being held in Rust?",
+    "score": 1,
+    "views": 38,
+    "answers": 0,
+    "tags": [
+      "rust",
+      "gdb",
+      "lldb",
+      "actix-web"
+    ],
+    "link": "https://stackoverflow.com/questions/80025048/how-do-i-determine-where-a-lazylockmutexsometype-lock-is-being-held-in-rust"
+  },
+  {
+    "title": "I found &quot;hidden&quot; files in my C drive and they looked nefarious after a refresh and I saw under msinfo32 &quot;App Control for Business policies Enabled&quot;",
+    "score": -8,
+    "views": 66,
+    "answers": 0,
+    "tags": [
+      "powershell",
+      "remote-access",
+      "policy",
+      "reinstall"
+    ],
+    "link": "https://stackoverflow.com/questions/80025042/i-found-hidden-files-in-my-c-drive-and-they-looked-nefarious-after-a-refresh-a"
+  },
+  {
+    "title": "How do I help a user in my IOS app move their camera to take a photo of a specific item?",
+    "score": -3,
+    "views": 58,
+    "answers": 0,
+    "tags": [
+      "ios",
+      "swift",
+      "computer-vision",
+      "coreml"
+    ],
+    "link": "https://stackoverflow.com/questions/80025037/how-do-i-help-a-user-in-my-ios-app-move-their-camera-to-take-a-photo-of-a-specif"
+  },
+  {
+    "title": "Arch linux, River desktop, black screen besides cursor after login",
+    "score": -6,
+    "views": 48,
+    "answers": 0,
+    "tags": [
+      "linux"
+    ],
+    "link": "https://stackoverflow.com/questions/80025039/arch-linux-river-desktop-black-screen-besides-cursor-after-login"
+  },
+  {
+    "title": "How can I export a PDF link with null /XYZ coordinates to XFDF in iText for Java?",
+    "score": -7,
+    "views": 150,
+    "answers": 0,
+    "tags": [
+      "java",
+      "pdf",
+      "itext7"
+    ],
+    "link": "https://stackoverflow.com/questions/80024950/how-can-i-export-a-pdf-link-with-null-xyz-coordinates-to-xfdf-in-itext-for-java"
+  },
+  {
+    "title": "HTML/CSS Editing an SVG so that parts of it become radio buttons",
+    "score": 2,
+    "views": 168,
+    "answers": 1,
+    "tags": [
+      "html",
+      "css",
+      "svg"
+    ],
+    "link": "https://stackoverflow.com/questions/80024982/html-css-editing-an-svg-so-that-parts-of-it-become-radio-buttons"
+  },
+  {
+    "title": "&#39;git submodule update&#39; uses bitbucket.org instead of ssh.bitbucket.org",
+    "score": 2,
+    "views": 125,
+    "answers": 2,
+    "tags": [
+      "git",
+      "git-submodules"
+    ],
+    "link": "https://stackoverflow.com/questions/80024972/git-submodule-update-uses-bitbucket-org-instead-of-ssh-bitbucket-org"
+  },
+  {
+    "title": "Generating XML from a fixed template with dynamic and repeating sections",
+    "score": -2,
+    "views": 136,
+    "answers": 1,
+    "tags": [
+      "advice",
+      "java",
+      "xml",
+      "xml-parsing"
+    ],
+    "link": "https://stackoverflow.com/questions/80024992/generating-xml-from-a-fixed-template-with-dynamic-and-repeating-sections"
+  },
+  {
+    "title": "How can I create a mobile application and connect it to Telegram?",
+    "score": -6,
+    "views": 153,
+    "answers": 1,
+    "tags": [
+      "android"
+    ],
+    "link": "https://stackoverflow.com/questions/80025005/how-can-i-create-a-mobile-application-and-connect-it-to-telegram"
+  },
+  {
+    "title": "How can I check whether an iText paragraph has a stroke color set?",
+    "score": 0,
+    "views": 69,
+    "answers": 0,
+    "tags": [
+      "java",
+      "itext7"
+    ],
+    "link": "https://stackoverflow.com/questions/80024918/how-can-i-check-whether-an-itext-paragraph-has-a-stroke-color-set"
+  },
+  {
+    "title": "How do I make Chromium use the custom font I have on my website?",
+    "score": 3,
+    "views": 108,
+    "answers": 1,
+    "tags": [
+      "html",
+      "css",
+      "webfonts"
+    ],
+    "link": "https://stackoverflow.com/questions/80024914/how-do-i-make-chromium-use-the-custom-font-i-have-on-my-website"
+  },
+  {
+    "title": "ReferenceError: navigator is not defined",
+    "score": -6,
+    "views": 79,
+    "answers": 0,
+    "tags": [
+      "reactjs",
+      "typescript"
+    ],
+    "link": "https://stackoverflow.com/questions/80025000/referenceerror-navigator-is-not-defined"
+  }
+]
