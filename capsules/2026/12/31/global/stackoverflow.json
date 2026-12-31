@@ -1,0 +1,240 @@
+[
+  {
+    "title": "App cannot be accessed when ufw-docker allow dokploy-traefik is used",
+    "score": 0,
+    "views": 57,
+    "answers": 0,
+    "tags": [
+      "docker",
+      "traefik",
+      "ufw"
+    ],
+    "link": "https://stackoverflow.com/questions/80025420/app-cannot-be-accessed-when-ufw-docker-allow-dokploy-traefik-is-used"
+  },
+  {
+    "title": "Displaying a Temporal.Duration in &#39;h hours, m minutes, s.sss seconds&#39; format",
+    "score": 0,
+    "views": 53,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "temporal"
+    ],
+    "link": "https://stackoverflow.com/questions/80025406/displaying-a-temporal-duration-in-h-hours-m-minutes-s-sss-seconds-format"
+  },
+  {
+    "title": "How would I go about applying localStorage to this code to keep the theme applied over pages and reloads?",
+    "score": 3,
+    "views": 76,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "local-storage"
+    ],
+    "link": "https://stackoverflow.com/questions/80025408/how-would-i-go-about-applying-localstorage-to-this-code-to-keep-the-theme-applie"
+  },
+  {
+    "title": "Unable to remove references to avx code on CMakeLists",
+    "score": 0,
+    "views": 35,
+    "answers": 0,
+    "tags": [
+      "gcc",
+      "cmake",
+      "avx2"
+    ],
+    "link": "https://stackoverflow.com/questions/80025418/unable-to-remove-references-to-avx-code-on-cmakelists"
+  },
+  {
+    "title": "LiberNT blue screens in QEMU/KVM at HalAllocateAdapterChannel (STOP 0x1E / 0x7E) with default virt-manager devices",
+    "score": -3,
+    "views": 53,
+    "answers": 1,
+    "tags": [
+      "virtual-machine",
+      "qemu",
+      "kvm",
+      "react-os"
+    ],
+    "link": "https://stackoverflow.com/questions/80025412/libernt-blue-screens-in-qemu-kvm-at-halallocateadapterchannel-stop-0x1e-0x7e"
+  },
+  {
+    "title": "Rails and PostgreSQL UUID index failing controller tests intermittently",
+    "score": 1,
+    "views": 44,
+    "answers": 0,
+    "tags": [
+      "ruby-on-rails",
+      "postgresql",
+      "uuid"
+    ],
+    "link": "https://stackoverflow.com/questions/80025416/rails-and-postgresql-uuid-index-failing-controller-tests-intermittently"
+  },
+  {
+    "title": "How to detect when a cube is directly above another cube in Godot?",
+    "score": 0,
+    "views": 39,
+    "answers": 0,
+    "tags": [
+      "godot",
+      "gdscript",
+      "godot4"
+    ],
+    "link": "https://stackoverflow.com/questions/80025411/how-to-detect-when-a-cube-is-directly-above-another-cube-in-godot"
+  },
+  {
+    "title": "How to handle/create a browser and Nodejs compatible library which has imported nodejs utilities inside?",
+    "score": 1,
+    "views": 68,
+    "answers": 0,
+    "tags": [
+      "javascript",
+      "node.js",
+      "npm",
+      "package"
+    ],
+    "link": "https://stackoverflow.com/questions/80025404/how-to-handle-create-a-browser-and-nodejs-compatible-library-which-has-imported"
+  },
+  {
+    "title": "WASM Modules Running Out of Memory",
+    "score": 4,
+    "views": 66,
+    "answers": 0,
+    "tags": [
+      "java",
+      "bioinformatics",
+      "webassembly"
+    ],
+    "link": "https://stackoverflow.com/questions/80025401/wasm-modules-running-out-of-memory"
+  },
+  {
+    "title": "Google ads showing double conversions",
+    "score": -3,
+    "views": 69,
+    "answers": 0,
+    "tags": [
+      "google-ads-api"
+    ],
+    "link": "https://stackoverflow.com/questions/80025394/google-ads-showing-double-conversions"
+  },
+  {
+    "title": "Read blank field into python/pandas dataframe using read_fwf",
+    "score": 0,
+    "views": 117,
+    "answers": 1,
+    "tags": [
+      "python",
+      "pandas",
+      "string",
+      "read-fwf"
+    ],
+    "link": "https://stackoverflow.com/questions/80025391/read-blank-field-into-python-pandas-dataframe-using-read-fwf"
+  },
+  {
+    "title": "Modifying a struct inside of a struct - {error: invalid type argument of &#39;-&gt;&#39; (have &#39;date_t&#39;)}",
+    "score": 4,
+    "views": 152,
+    "answers": 2,
+    "tags": [
+      "c",
+      "pointers"
+    ],
+    "link": "https://stackoverflow.com/questions/80025338/modifying-a-struct-inside-of-a-struct-error-invalid-type-argument-of-h"
+  },
+  {
+    "title": "How can I know whether the C standard guarantees something my code relies on?",
+    "score": -4,
+    "views": 232,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "c"
+    ],
+    "link": "https://stackoverflow.com/questions/80025363/how-can-i-know-whether-the-c-standard-guarantees-something-my-code-relies-on"
+  },
+  {
+    "title": "StaticFileCache: encoding problem when 404 page is cached",
+    "score": -1,
+    "views": 83,
+    "answers": 1,
+    "tags": [
+      "typo3",
+      "typo3-extensions"
+    ],
+    "link": "https://stackoverflow.com/questions/80025313/staticfilecache-encoding-problem-when-404-page-is-cached"
+  },
+  {
+    "title": "Why does togglePopover() immediately reopen a popover=&quot;auto&quot; when clicking the toggle button?",
+    "score": 2,
+    "views": 73,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "html",
+      "dom-events",
+      "popover"
+    ],
+    "link": "https://stackoverflow.com/questions/80025376/why-does-togglepopover-immediately-reopen-a-popover-auto-when-clicking-the-t"
+  },
+  {
+    "title": "Git-native feature for the inverse of a submodule?",
+    "score": -4,
+    "views": 73,
+    "answers": 0,
+    "tags": [
+      "git",
+      "github",
+      "gitlab",
+      "bitbucket",
+      "git-submodules"
+    ],
+    "link": "https://stackoverflow.com/questions/80025385/git-native-feature-for-the-inverse-of-a-submodule"
+  },
+  {
+    "title": "Simplifying bitwise condition (~(A[i] ^ B)) &amp; B == B for an entire array in C++",
+    "score": 2,
+    "views": 295,
+    "answers": 2,
+    "tags": [
+      "c++",
+      "algorithm",
+      "bit-manipulation"
+    ],
+    "link": "https://stackoverflow.com/questions/80025259/simplifying-bitwise-condition-ai-b-b-b-for-an-entire-array-in-c"
+  },
+  {
+    "title": "Svelte global CSS issues",
+    "score": -1,
+    "views": 54,
+    "answers": 0,
+    "tags": [
+      "css",
+      "svelte",
+      "sveltekit"
+    ],
+    "link": "https://stackoverflow.com/questions/80025384/svelte-global-css-issues"
+  },
+  {
+    "title": "how to use multiple languages in java 21",
+    "score": -7,
+    "views": 153,
+    "answers": 1,
+    "tags": [
+      "java"
+    ],
+    "link": "https://stackoverflow.com/questions/80025305/how-to-use-multiple-languages-in-java-21"
+  },
+  {
+    "title": "Google Colab &quot;GapiError: The domain policy has disabled third-party Drive apps.&quot; when creating a new notebook",
+    "score": 0,
+    "views": 50,
+    "answers": 1,
+    "tags": [
+      "jupyter-notebook",
+      "google-drive-api",
+      "google-colaboratory",
+      "google-workspace"
+    ],
+    "link": "https://stackoverflow.com/questions/80025381/google-colab-gapierror-the-domain-policy-has-disabled-third-party-drive-apps"
+  }
+]

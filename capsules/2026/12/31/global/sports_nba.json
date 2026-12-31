@@ -1,0 +1,50 @@
+[
+  {
+    "home": "Detroit Pistons",
+    "away": "New Orleans Pelicans",
+    "home_score": "115",
+    "away_score": "97",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-31T00:00Z"
+  },
+  {
+    "home": "Toronto Raptors",
+    "away": "Washington Wizards",
+    "home_score": "113",
+    "away_score": "100",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-31T00:30Z"
+  },
+  {
+    "home": "Chicago Bulls",
+    "away": "Boston Celtics",
+    "home_score": "100",
+    "away_score": "115",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-31T01:00Z"
+  },
+  {
+    "home": "Phoenix Suns",
+    "away": "Philadelphia 76ers",
+    "home_score": "123",
+    "away_score": "117",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-31T02:00Z"
+  },
+  {
+    "home": "Utah Jazz",
+    "away": "New York Knicks",
+    "home_score": "111",
+    "away_score": "115",
+    "status": "STATUS_FINAL",
+    "date": "2026-12-31T02:00Z"
+  },
+  {
+    "home": "Golden State Warriors",
+    "away": "Houston Rockets",
+    "home_score": "92",
+    "away_score": "92",
+    "status": "STATUS_IN_PROGRESS",
+    "date": "2026-12-31T03:00Z"
+  }
+]

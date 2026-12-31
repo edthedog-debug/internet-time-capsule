@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Bitcoin",
+    "symbol": "btc",
+    "price": 51309,
+    "market_cap": 1032553765422,
+    "volume_24h": 31912671775,
+    "change_24h": 7.14276,
+    "market_cap_rank": 1
+  },
+  {
+    "name": "Ethereum",
+    "symbol": "eth",
+    "price": 1646.85,
+    "market_cap": 201496876357,
+    "volume_24h": 10832379575,
+    "change_24h": 6.75302,
+    "market_cap_rank": 2
+  },
+  {
+    "name": "Tether",
+    "symbol": "usdt",
+    "price": 0.999185,
+    "market_cap": 169332580064,
+    "volume_24h": 124748620297,
+    "change_24h": -0.00874,
+    "market_cap_rank": 3
+  },
+  {
+    "name": "USDC",
+    "symbol": "usdc",
+    "price": 0.999676,
+    "market_cap": 69033294225,
+    "volume_24h": 14345187477,
+    "change_24h": -0.00473,
+    "market_cap_rank": 4
+  },
+  {
+    "name": "BNB",
+    "symbol": "bnb",
+    "price": 477.92,
+    "market_cap": 62849893630,
+    "volume_24h": 596341539,
+    "change_24h": 5.0447,
+    "market_cap_rank": 5
+  },
+  {
+    "name": "XRP",
+    "symbol": "xrp",
+    "price": 0.769836,
+    "market_cap": 49074418572,
+    "volume_24h": 1247469363,
+    "change_24h": 2.91629,
+    "market_cap_rank": 6
+  },
+  {
+    "name": "Solana",
+    "symbol": "sol",
+    "price": 61.34,
+    "market_cap": 36613121914,
+    "volume_24h": 2458051551,
+    "change_24h": 3.85184,
+    "market_cap_rank": 7
+  },
+  {
+    "name": "Figure Heloc",
+    "symbol": "figr_heloc",
+    "price": 1.027,
+    "market_cap": 29761246243,
+    "volume_24h": 649648895,
+    "change_24h": -0.8111,
+    "market_cap_rank": 8
+  },
+  {
+    "name": "TRON",
+    "symbol": "trx",
+    "price": 0.286109,
+    "market_cap": 27211512142,
+    "volume_24h": 245888102,
+    "change_24h": 0.1295,
+    "market_cap_rank": 9
+  },
+  {
+    "name": "Zcash",
+    "symbol": "zec",
+    "price": 1034.22,
+    "market_cap": 17685883331,
+    "volume_24h": 1428711141,
+    "change_24h": 18.12511,
+    "market_cap_rank": 10
+  },
+  {
+    "name": "Hyperliquid",
+    "symbol": "hype",
+    "price": 69.82,
+    "market_cap": 16398672878,
+    "volume_24h": 975973000,
+    "change_24h": 7.19675,
+    "market_cap_rank": 11
+  },
+  {
+    "name": "LEO Token",
+    "symbol": "leo",
+    "price": 9.08,
+    "market_cap": 8349165836,
+    "volume_24h": 1130011,
+    "change_24h": 1.10522,
+    "market_cap_rank": 12
+  },
+  {
+    "name": "USDS",
+    "symbol": "usds",
+    "price": 1.0,
+    "market_cap": 7830537139,
+    "volume_24h": 158281389,
+    "change_24h": 0.02752,
+    "market_cap_rank": 13
+  },
+  {
+    "name": "Dogecoin",
+    "symbol": "doge",
+    "price": 0.04823298,
+    "market_cap": 7582445471,
+    "volume_24h": 426030067,
+    "change_24h": 4.9399,
+    "market_cap_rank": 14
+  },
+  {
+    "name": "Monero",
+    "symbol": "xmr",
+    "price": 396.7,
+    "market_cap": 7478127094,
+    "volume_24h": 47703402,
+    "change_24h": 0.75585,
+    "market_cap_rank": 15
+  },
+  {
+    "name": "WhiteBIT Coin",
+    "symbol": "wbt",
+    "price": 52.16,
+    "market_cap": 6178128016,
+    "volume_24h": 97216400,
+    "change_24h": 6.5377,
+    "market_cap_rank": 16
+  },
+  {
+    "name": "Chainlink",
+    "symbol": "link",
+    "price": 7.83,
+    "market_cap": 6093278918,
+    "volume_24h": 202422208,
+    "change_24h": 6.2942,
+    "market_cap_rank": 17
+  },
+  {
+    "name": "Cardano",
+    "symbol": "ada",
+    "price": 0.129699,
+    "market_cap": 4880235940,
+    "volume_24h": 360645964,
+    "change_24h": 5.99208,
+    "market_cap_rank": 18
+  },
+  {
+    "name": "Ethena USDe",
+    "symbol": "usde",
+    "price": 0.999666,
+    "market_cap": 4808102516,
+    "volume_24h": 37617064,
+    "change_24h": 0.0121,
+    "market_cap_rank": 19
+  },
+  {
+    "name": "Canton",
+    "symbol": "cc",
+    "price": 0.106367,
+    "market_cap": 4287582101,
+    "volume_24h": 29996823,
+    "change_24h": 13.07993,
+    "market_cap_rank": 20
+  },
+  {
+    "name": "Dai",
+    "symbol": "dai",
+    "price": 1.0,
+    "market_cap": 4275260121,
+    "volume_24h": 197274589,
+    "change_24h": 0.02649,
+    "market_cap_rank": 21
+  },
+  {
+    "name": "Stellar",
+    "symbol": "xlm",
+    "price": 0.110554,
+    "market_cap": 3955480278,
+    "volume_24h": 111327991,
+    "change_24h": 1.4536,
+    "market_cap_rank": 22
+  },
+  {
+    "name": "Bitcoin Cash",
+    "symbol": "bch",
+    "price": 190.89,
+    "market_cap": 3844155085,
+    "volume_24h": 99433231,
+    "change_24h": 6.48807,
+    "market_cap_rank": 23
+  },
+  {
+    "name": "NEAR Protocol",
+    "symbol": "near",
+    "price": 2.63,
+    "market_cap": 3456633230,
+    "volume_24h": 784383068,
+    "change_24h": 17.31648,
+    "market_cap_rank": 24
+  },
+  {
+    "name": "Litecoin",
+    "symbol": "ltc",
+    "price": 41.2,
+    "market_cap": 3213181395,
+    "volume_24h": 182871050,
+    "change_24h": 4.64889,
+    "market_cap_rank": 25
+  },
+  {
+    "name": "Ripple USD",
+    "symbol": "rlusd",
+    "price": 0.999941,
+    "market_cap": 3125210549,
+    "volume_24h": 357906610,
+    "change_24h": 0.01208,
+    "market_cap_rank": 26
+  },
+  {
+    "name": "Uniswap",
+    "symbol": "uni",
+    "price": 4.99,
+    "market_cap": 3019425387,
+    "volume_24h": 351052831,
+    "change_24h": 10.16776,
+    "market_cap_rank": 27
+  },
+  {
+    "name": "Tether Gold",
+    "symbol": "xaut",
+    "price": 3565.42,
+    "market_cap": 2884407310,
+    "volume_24h": 125758006,
+    "change_24h": 0.5569,
+    "market_cap_rank": 28
+  },
+  {
+    "name": "BlackRock USD Institutional Digital Liquidity Fund",
+    "symbol": "buidl",
+    "price": 1.0,
+    "market_cap": 2637559262,
+    "volume_24h": 0.0,
+    "change_24h": 0.0,
+    "market_cap_rank": 29
+  },
+  {
+    "name": "Avalanche",
+    "symbol": "avax",
+    "price": 5.76,
+    "market_cap": 2576096175,
+    "volume_24h": 143274127,
+    "change_24h": 4.79393,
+    "market_cap_rank": 30
+  }
+]
