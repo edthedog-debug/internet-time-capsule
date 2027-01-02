@@ -1,0 +1,237 @@
+[
+  {
+    "title": "Qt6 AppImage (OpenCloud Desktop) ignores dark theme on Xfce",
+    "score": 0,
+    "views": 18,
+    "answers": 1,
+    "tags": [
+      "qt",
+      "themes",
+      "xfce",
+      "appimage"
+    ],
+    "link": "https://stackoverflow.com/questions/80025663/qt6-appimage-opencloud-desktop-ignores-dark-theme-on-xfce"
+  },
+  {
+    "title": "Factoring semi-primes with/without GMP",
+    "score": 0,
+    "views": 14,
+    "answers": 0,
+    "tags": [
+      "benchmarking",
+      "factoring"
+    ],
+    "link": "https://stackoverflow.com/questions/80025666/factoring-semi-primes-with-without-gmp"
+  },
+  {
+    "title": "Recursion error in builtin python module copy?",
+    "score": 0,
+    "views": 20,
+    "answers": 0,
+    "tags": [
+      "python",
+      "recursion"
+    ],
+    "link": "https://stackoverflow.com/questions/80025662/recursion-error-in-builtin-python-module-copy"
+  },
+  {
+    "title": "What&#39;s the point of non_block socket in database design? How to use it?",
+    "score": 0,
+    "views": 86,
+    "answers": 0,
+    "tags": [
+      "advice",
+      "c",
+      "linux",
+      "database-design"
+    ],
+    "link": "https://stackoverflow.com/questions/80025653/whats-the-point-of-non-block-socket-in-database-design-how-to-use-it"
+  },
+  {
+    "title": "How to truncate text based off screen size?",
+    "score": 0,
+    "views": 51,
+    "answers": 1,
+    "tags": [
+      "flutter",
+      "dart"
+    ],
+    "link": "https://stackoverflow.com/questions/80025650/how-to-truncate-text-based-off-screen-size"
+  },
+  {
+    "title": "Is it possible to have .calls == 1 and .context == 2 in Jest mock functions?",
+    "score": 1,
+    "views": 125,
+    "answers": 1,
+    "tags": [
+      "jestjs"
+    ],
+    "link": "https://stackoverflow.com/questions/80025628/is-it-possible-to-have-calls-1-and-context-2-in-jest-mock-functions"
+  },
+  {
+    "title": "Python has stopped writing .pyc files",
+    "score": -3,
+    "views": 77,
+    "answers": 0,
+    "tags": [
+      "python",
+      "pycharm"
+    ],
+    "link": "https://stackoverflow.com/questions/80025643/python-has-stopped-writing-pyc-files"
+  },
+  {
+    "title": "Parsing pattern for C++ with multiple object subtypes",
+    "score": 0,
+    "views": 54,
+    "answers": 0,
+    "tags": [
+      "best-practices",
+      "c++",
+      "embedded"
+    ],
+    "link": "https://stackoverflow.com/questions/80025646/parsing-pattern-for-c-with-multiple-object-subtypes"
+  },
+  {
+    "title": "Comparing two solutions of Group Anagrams problem",
+    "score": -3,
+    "views": 36,
+    "answers": 0,
+    "tags": [
+      "best-practices",
+      "python",
+      "time-complexity",
+      "space-complexity"
+    ],
+    "link": "https://stackoverflow.com/questions/80025642/comparing-two-solutions-of-group-anagrams-problem"
+  },
+  {
+    "title": "Segmentation fault of unknown origin in C, most likely struct pointer",
+    "score": 3,
+    "views": 212,
+    "answers": 2,
+    "tags": [
+      "c",
+      "pointers",
+      "struct",
+      "segmentation-fault"
+    ],
+    "link": "https://stackoverflow.com/questions/80025605/segmentation-fault-of-unknown-origin-in-c-most-likely-struct-pointer"
+  },
+  {
+    "title": "Can an interrupted APIs Explorer call be verified without rerunning it?",
+    "score": 0,
+    "views": 36,
+    "answers": 0,
+    "tags": [
+      "google-apis-explorer"
+    ],
+    "link": "https://stackoverflow.com/questions/80025638/can-an-interrupted-apis-explorer-call-be-verified-without-rerunning-it"
+  },
+  {
+    "title": "What should printf(&quot;%a&quot;, 123456.7) produce?",
+    "score": -7,
+    "views": 198,
+    "answers": 3,
+    "tags": [
+      "floating-point",
+      "printf",
+      "glibc",
+      "c99",
+      "floating-point-conversion"
+    ],
+    "link": "https://stackoverflow.com/questions/80025592/what-should-printfa-123456-7-produce"
+  },
+  {
+    "title": "How to Send Multiple File Inputs (PHP) into a MySQL database?",
+    "score": -1,
+    "views": 155,
+    "answers": 0,
+    "tags": [
+      "php",
+      "mysql",
+      "file",
+      "input",
+      "foreach"
+    ],
+    "link": "https://stackoverflow.com/questions/80025614/how-to-send-multiple-file-inputs-php-into-a-mysql-database"
+  },
+  {
+    "title": "How to style all summary tags by opening only one details tag?",
+    "score": 2,
+    "views": 82,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "html",
+      "css"
+    ],
+    "link": "https://stackoverflow.com/questions/80025618/how-to-style-all-summary-tags-by-opening-only-one-details-tag"
+  },
+  {
+    "title": "Displaying Unicode characters equally in consola, Java",
+    "score": -4,
+    "views": 103,
+    "answers": 0,
+    "tags": [
+      "java",
+      "eclipse"
+    ],
+    "link": "https://stackoverflow.com/questions/80025620/displaying-unicode-characters-equally-in-consola-java"
+  },
+  {
+    "title": "When measuring sorting algorithm operations in JavaScript, should a swap count as one operation or two writes?",
+    "score": 0,
+    "views": 91,
+    "answers": 1,
+    "tags": [
+      "javascript",
+      "performance",
+      "sorting"
+    ],
+    "link": "https://stackoverflow.com/questions/80025591/when-measuring-sorting-algorithm-operations-in-javascript-should-a-swap-count-a"
+  },
+  {
+    "title": "HTML form not sending data",
+    "score": -6,
+    "views": 88,
+    "answers": 0,
+    "tags": [
+      "html",
+      "forms"
+    ],
+    "link": "https://stackoverflow.com/questions/80025613/html-form-not-sending-data"
+  },
+  {
+    "title": "How do I get the correct LINENO in a BASH trap when handling arithmetic errors?",
+    "score": 3,
+    "views": 121,
+    "answers": 1,
+    "tags": [
+      "bash"
+    ],
+    "link": "https://stackoverflow.com/questions/80025599/how-do-i-get-the-correct-lineno-in-a-bash-trap-when-handling-arithmetic-errors"
+  },
+  {
+    "title": "How do I rotate an image multiple times on hover?",
+    "score": 4,
+    "views": 164,
+    "answers": 1,
+    "tags": [
+      "html",
+      "css"
+    ],
+    "link": "https://stackoverflow.com/questions/80025563/how-do-i-rotate-an-image-multiple-times-on-hover"
+  },
+  {
+    "title": "Value combinations of generators inside generator",
+    "score": -4,
+    "views": 167,
+    "answers": 1,
+    "tags": [
+      "python",
+      "python-3.x",
+      "python-itertools"
+    ],
+    "link": "https://stackoverflow.com/questions/80025596/value-combinations-of-generators-inside-generator"
+  }
+]
